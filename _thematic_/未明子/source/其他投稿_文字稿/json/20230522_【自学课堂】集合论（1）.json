@@ -1,0 +1,7347 @@
+{
+ "file": "/home/user/未明子_转写/_wav/20230522_【自学课堂】集合论（1）.w0.wav",
+ "audio_sec": 7229.8,
+ "elapsed": 463.9,
+ "segments": [
+  {
+   "start": 1.07,
+   "text": "好了，我们开始讲结合论啊，结合论这个东西。"
+  },
+  {
+   "start": 4.65,
+   "text": "呃，我觉得它是一个数理逻辑和。"
+  },
+  {
+   "start": 8.68,
+   "text": "数学思维的一个。"
+  },
+  {
+   "start": 13.51,
+   "text": "呃基础性的一个。"
+  },
+  {
+   "start": 15.69,
+   "text": "一个比较基础的一个。"
+  },
+  {
+   "start": 17.55,
+   "text": "那我们直接来看好了。"
+  },
+  {
+   "start": 19.24,
+   "text": "然，我呃我们直接来看。"
+  },
+  {
+   "start": 21.8,
+   "text": "这个。"
+  },
+  {
+   "start": 23.37,
+   "text": "现在是对我们用的是这个。"
+  },
+  {
+   "start": 26.35,
+   "text": "这个托马斯这个这个挖毒一好还是这一河，我不知道不管了，反正是这个人呢。"
+  },
+  {
+   "start": 32.68,
+   "text": "比较流行的一个教材啊。"
+  },
+  {
+   "start": 35.47,
+   "text": "直接看第一张啊，第一张名字就叫ss呃集合。"
+  },
+  {
+   "start": 39.82,
+   "text": "呃，introduction tos结合的一个介绍啊。"
+  },
+  {
+   "start": 43.95,
+   "text": "导入导论啊。"
+  },
+  {
+   "start": 46.09,
+   "text": "The central concept of this book这本书的核心。"
+  },
+  {
+   "start": 50.73,
+   "text": "的一个概念啊就是。"
+  },
+  {
+   "start": 53.35,
+   "text": "集合一个集合，一个集子is at least on the surface extremely simple.它在表面上看，至少在表面上看是或者是极为简单的，非常简单的一个东西。 is any collection group or conlomerate conlomerate一个集合呢它是一个反正是一个collection。"
+  },
+  {
+   "start": 73.93,
+   "text": "一反正我中文也翻译成集合了，就是一个一个集中起来的1一堆东西，对不对？colloorrate一堆东西，或者说一个群啊，当然它都专门有群论的什么那个group theory of group什么what群论是用翻译是group吧，我记不得了。"
+  },
+  {
+   "start": 95.24,
+   "text": "呃，反正是反一一系列的东西，一个一个集集团的东西，一团东西啊都可以说是一个集合。so we have the set of all students registered at the呃c University of the New York in February1998。所以我们当然可以说有呃在。"
+  },
+  {
+   "start": 116.01,
+   "text": "。"
+  },
+  {
+   "start": 118.22,
+   "text": "february几月份我都不知道。"
+  },
+  {
+   "start": 123.82,
+   "text": "2月。"
+  },
+  {
+   "start": 126.47,
+   "text": "我没文化啊，我已经没文化到这种程度了。"
+  },
+  {
+   "start": 130.44,
+   "text": "是2月啊，我操呃，1998年2月的什么纽约大学的这个所有注册。"
+  },
+  {
+   "start": 138.79,
+   "text": "学生的这么一个集合，我们可以有啊，以及我们也可以有所有自然数的所有的一本啊自然偶数的一个集合。一本应该是偶数啊我们没文化啊啊，你可以原谅我是没文化的人啊啊。"
+  },
+  {
+   "start": 155.37,
+   "text": "偶数的啊偶数的。"
+  },
+  {
+   "start": 157.39,
+   "text": "然后我们也可以有这个在这个。"
+  },
+  {
+   "start": 161.9,
+   "text": "intheplan pile这个plan。"
+  },
+  {
+   "start": 165.93,
+   "text": "你 plan pie exactly。"
+  },
+  {
+   "start": 169.13,
+   "text": "在 two inches distinct from a given pointP。"
+  },
+  {
+   "start": 173.74,
+   "text": "我们也可以有这个在这个平面派上面的呃离一个给定的一个。"
+  },
+  {
+   "start": 182.95,
+   "text": "拍。"
+  },
+  {
+   "start": 185.1,
+   "text": "是平面的意思吗？应该是这个意思啊，就是我我们不是专门他妈的用数学系，就是平面啊在一个平面派上面的离一个给定的点P正好2英寸的。"
+  },
+  {
+   "start": 200.43,
+   "text": "你妈的这个虽然他念inch，但是他是英寸啊，非常有意思。你就相当于快学学英语的吧。"
+  },
+  {
+   "start": 208.11,
+   "text": "虽然它经硬尺，但是它是翻译成英寸，正好两英寸的呃所有的呃所有的点参们一个集合，以及我们也可以有所有的这个粉色大象的一个集合。"
+  },
+  {
+   "start": 220.14,
+   "text": "elephants,我操粉色大象all pink elephants."
+  },
+  {
+   "start": 224.71,
+   "text": "房间里的粉色大象不是只有一头吗？"
+  },
+  {
+   "start": 228.04,
+   "text": "当然它是什么？我们所有人都不能说，不是只有一头大象嘛？ss are not objects of the real world.那么。"
+  },
+  {
+   "start": 236.27,
+   "text": "这个集合不是现实世界的这个。"
+  },
+  {
+   "start": 239.95,
+   "text": "对象啊不是真不是真的东西，不是现实世界里面的那个呃对象了啊，它不是像这个桌子或者星星一样的东西。they are created by our mind.它是被我们的心智创造出来的，被脑子想出来的啊，头脑想出来的，而不是用手创造出来的。"
+  },
+  {
+   "start": 258.57,
+   "text": "然后一堆土豆呢，它不是一个土豆的集合。"
+  },
+  {
+   "start": 263.11,
+   "text": "呃。"
+  },
+  {
+   "start": 265.45,
+   "text": "所有在一滴水里面的。"
+  },
+  {
+   "start": 268.23,
+   "text": "那所有的水分子的这个集合呢也不是。"
+  },
+  {
+   "start": 272.17,
+   "text": "呃，这个水滴作为一个对象的这个水滴。"
+  },
+  {
+   "start": 276.11,
+   "text": "所以集合是个头脑想设想那个东西啊。"
+  },
+  {
+   "start": 278.99,
+   "text": "那个人类的心智呢，他获得了一种能力去。"
+  },
+  {
+   "start": 283.11,
+   "text": "抽象出啊，或者说去设像啊。"
+  },
+  {
+   "start": 287.15,
+   "text": "有许多许多有不同的东西。"
+  },
+  {
+   "start": 289.99,
+   "text": "在这个。"
+  },
+  {
+   "start": 291.31,
+   "text": "A variety of different objects来 being棒。"
+  },
+  {
+   "start": 295.15,
+   "text": "把很多不同的东西。"
+  },
+  {
+   "start": 297.03,
+   "text": "啊，把各式各样的不同的东西。"
+  },
+  {
+   "start": 299.79,
+   "text": "啊，确把他那个什么。"
+  },
+  {
+   "start": 302.51,
+   "text": "束缚在一起，捆绑在一块。"
+  },
+  {
+   "start": 304.68,
+   "text": "嗯。"
+  },
+  {
+   "start": 305.58,
+   "text": "通过某一个共同的一个特点啊，某一个。"
+  },
+  {
+   "start": 309.03,
+   "text": "共同的一个特点，可以把许多不同的东西给大。"
+  },
+  {
+   "start": 312.46,
+   "text": "给它放到一块来去设想它就是这种能力。"
+  },
+  {
+   "start": 316.78,
+   "text": "抽象出他们的共同点，然后说这些东西就是同。"
+  },
+  {
+   "start": 320.2,
+   "text": "同一个东西。"
+  },
+  {
+   "start": 321.55,
+   "text": "至少就就是来来。"
+  },
+  {
+   "start": 324.81,
+   "text": "来把它当做一个集合来把握。"
+  },
+  {
+   "start": 327.31,
+   "text": "ands to form a set of objectsin呃从而也就从而来。"
+  },
+  {
+   "start": 332.36,
+   "text": "形成一个。"
+  },
+  {
+   "start": 334.25,
+   "text": "拥有这个共同点的共同特点的各式各样的东西啊。"
+  },
+  {
+   "start": 339.15,
+   "text": "就是。"
+  },
+  {
+   "start": 340.2,
+   "text": "拥有这些共同点的，拥有这些属性的一个对象的一个集合啊，人类具有这这是一种观念的能力。就如说。"
+  },
+  {
+   "start": 348.84,
+   "text": "比如说把握集合的能力啊，是一种或者说通过事部的共同点把它从。"
+  },
+  {
+   "start": 355.18,
+   "text": "啊，就把它抽象出来，然后统一来把握，统色的来把握，这是观念能力。"
+  },
+  {
+   "start": 361.19,
+   "text": "那么这里所谓的这么一个共同的一个属性呢。"
+  },
+  {
+   "start": 365.64,
+   "text": "maybe nothing more than ability to think of these呃 objects together这个所谓的共同的属性，可能它没有共同属性，只不过是因为我把它当成。"
+  },
+  {
+   "start": 375.24,
+   "text": "啊，我把它一起来考虑啊。"
+  },
+  {
+   "start": 377.67,
+   "text": "一起来考虑当成这些东西，比如说。"
+  },
+  {
+   "start": 381.23,
+   "text": "你可以说随便弄几个东西，这些东西。"
+  },
+  {
+   "start": 384.78,
+   "text": "其实没有共同点，但是我就是把它一起来考虑。"
+  },
+  {
+   "start": 388.46,
+   "text": "就这些东西。"
+  },
+  {
+   "start": 390.22,
+   "text": "一起被我思考着来讲，这就是他们的。"
+  },
+  {
+   "start": 393.9,
+   "text": "这就是他们的共同点。那么这些东西就构成一个集合啊，the property in question may be nothing more than."
+  },
+  {
+   "start": 400.27,
+   "text": "The ability to think of these objects together."
+  },
+  {
+   "start": 403.24,
+   "text": "我所说的这个这些事物的一共同点可能什么都不是，而只是说我我现在能够把他们放到一起来考虑啊。"
+  },
+  {
+   "start": 410.15,
+   "text": "因此呢there is set呃 consist of exactly the number。"
+  },
+  {
+   "start": 414.47,
+   "text": "呃，。"
+  },
+  {
+   "start": 415.34,
+   "text": "所以呢可以存在一个集合它。"
+  },
+  {
+   "start": 418.35,
+   "text": "有。"
+  },
+  {
+   "start": 419.27,
+   "text": "下由下面这几个数，二7213、2934以及11000。"
+  },
+  {
+   "start": 425.19,
+   "text": "来组成。"
+  },
+  {
+   "start": 426.35,
+   "text": "尽管呢itit is hard to see what binds exactly these numbers together，尽管很难看出来。"
+  },
+  {
+   "start": 432.46,
+   "text": "他们这些树到底有什么共同点，对不对啊？很难看出来到底是什么？把这些数捆附到一块。"
+  },
+  {
+   "start": 439.18,
+   "text": "对不对？"
+  },
+  {
+   "start": 439.88,
+   "text": "就其实就是我把它捆附到一起，我把它作为一个整体来把握。除除此之外，这些要素之间没有啥共同点。"
+  },
+  {
+   "start": 447.21,
+   "text": "beside the fact that we除了我我仅仅是把这些数啊。"
+  },
+  {
+   "start": 452.2,
+   "text": "在我的头脑里面，把它弄到一起，collect，把它集中在一起。之外，这些数其实没有什么共同点。"
+  },
+  {
+   "start": 458.95,
+   "text": "没有什么东没有什么一个共同的一个属性。"
+  },
+  {
+   "start": 462.44,
+   "text": "那么。"
+  },
+  {
+   "start": 464.27,
+   "text": "哥哥。"
+  },
+  {
+   "start": 465.19,
+   "text": "格尔格这个。"
+  },
+  {
+   "start": 467.31,
+   "text": "这个他妈的念也什么不管了，反正就是康托了。康托康托极啊，你们这不有听懂，康托极就这么定义那个实数的。"
+  },
+  {
+   "start": 474.41,
+   "text": "那康托呢是一个德国德意志，然或日尔曼这个数数学家他。"
+  },
+  {
+   "start": 480.39,
+   "text": "建立起了这个用。"
+  },
+  {
+   "start": 482.67,
+   "text": "几张纸啊，in个serv paper又有一系列的论文。"
+  },
+  {
+   "start": 486.73,
+   "text": "啊，不是一张纸了，因为一系列论文。"
+  },
+  {
+   "start": 489.42,
+   "text": "啊，在。"
+  },
+  {
+   "start": 491.98,
+   "text": "19世纪的最后30年，发表了一系列论文建建立起了集合论呢。"
+  },
+  {
+   "start": 498.73,
+   "text": "他。"
+  },
+  {
+   "start": 499.5,
+   "text": "这样去表达啊，express这样把这件事情这样去表达。"
+  },
+  {
+   "start": 503.63,
+   "text": "就是。"
+  },
+  {
+   "start": 504.81,
+   "text": "什么。"
+  },
+  {
+   "start": 505.71,
+   "text": "啊，这个德文我就不练了啊，德文我就不练了，就是说它下面有翻译了。"
+  },
+  {
+   "start": 510.19,
+   "text": "就是说a set is a collection into a whole of。"
+  },
+  {
+   "start": 513.9,
+   "text": "definite distinct objects of our intuition。"
+  },
+  {
+   "start": 518.57,
+   "text": "呃，our thought一个集合呢，它就是一系列就是一组111个。"
+  },
+  {
+   "start": 525.16,
+   "text": "这个也翻译成集合，你知懂道吗？collection。"
+  },
+  {
+   "start": 528.01,
+   "text": "就是asseet，我就说asseet就是一个集合。"
+  },
+  {
+   "start": 530.95,
+   "text": "这个集合呢。"
+  },
+  {
+   "start": 532.33,
+   "text": "呃，他就是。"
+  },
+  {
+   "start": 534.31,
+   "text": "一整。"
+  },
+  {
+   "start": 535.27,
+   "text": "就是。"
+  },
+  {
+   "start": 536.3,
+   "text": "有。"
+  },
+  {
+   "start": 537.83,
+   "text": "我们的直观或我们的思想。"
+  },
+  {
+   "start": 540.55,
+   "text": "所把握到的啊。"
+  },
+  {
+   "start": 543.08,
+   "text": "啊，我们的直观对象和思想对象，而且它是definite是清楚的啊。"
+  },
+  {
+   "start": 548.87,
+   "text": "清楚的distinct也是在。"
+  },
+  {
+   "start": 551.43,
+   "text": "清晰的。"
+  },
+  {
+   "start": 552.97,
+   "text": "就是他。"
+  },
+  {
+   "start": 554.06,
+   "text": "他这个几个几个可以分开的啊，dedefinite就是它是清楚的清楚明白的。"
+  },
+  {
+   "start": 559.69,
+   "text": "这这in的就是他是。"
+  },
+  {
+   "start": 561.58,
+   "text": "这个意思还还包括他他妈的不会瞎变了啊，Din就是说他。"
+  },
+  {
+   "start": 565.96,
+   "text": "彼此之间不会不会搞混的。"
+  },
+  {
+   "start": 568.46,
+   "text": "的一些对象啊，我们的直观对象和我们的这个思维的对象，它形成了一个整体，形成了一个整体。"
+  },
+  {
+   "start": 574.57,
+   "text": "这个整体的这么一个集合，它就是一个asseset，就这个集合。"
+  },
+  {
+   "start": 578.57,
+   "text": "the objects are called elements of the system。那么。"
+  },
+  {
+   "start": 581.96,
+   "text": "这些对象呢就是被称作是这个集合的要素。"
+  },
+  {
+   "start": 586.51,
+   "text": "或者说他的他的里面的成员呢。"
+  },
+  {
+   "start": 590.06,
+   "text": "那 objectsject from which a given set is composed are called elements."
+  },
+  {
+   "start": 596.91,
+   "text": "啊，就是说。"
+  },
+  {
+   "start": 599.24,
+   "text": "一个给定的集合。"
+  },
+  {
+   "start": 602.22,
+   "text": "呃，他所有组成的那些对象啊，这对象组成了一个给定集合。这些这些对象呢。"
+  },
+  {
+   "start": 609.29,
+   "text": "啊，就被叫做要素，或者说这个。"
+  },
+  {
+   "start": 613.0,
+   "text": "这个集合的里面的要素，或者这个集合里面的这个成员。我 also say that they belong to that。我们也说这个。"
+  },
+  {
+   "start": 620.81,
+   "text": "这些对象或者这些要素呢属于这个集合。"
+  },
+  {
+   "start": 624.04,
+   "text": "浪 too。"
+  },
+  {
+   "start": 625.07,
+   "text": "In this book, we want to develop the theory of sets as a foundation for all the mathematical."
+  },
+  {
+   "start": 631.05,
+   "text": "com on啊，在这本书我们想要去。"
+  },
+  {
+   "start": 634.12,
+   "text": "发展这个集合的。"
+  },
+  {
+   "start": 636.14,
+   "text": "呃，集合的这个理论，发展这个集合论啊，把它作为一个其他数学。"
+  },
+  {
+   "start": 641.99,
+   "text": "呃，数学其他数学理论呢，display就是教条了。那其实数学学说的一个基础。因此呢。"
+  },
+  {
+   "start": 649.45,
+   "text": "我们在这里。"
+  },
+  {
+   "start": 650.95,
+   "text": "啊。"
+  },
+  {
+   "start": 651.63,
+   "text": "并不关心。"
+  },
+  {
+   "start": 653.39,
+   "text": "这个s of people啊，人或者说什么分子组成的集合，就他这我就说我在这里教的不是。"
+  },
+  {
+   "start": 661.29,
+   "text": "不是这个人类学，社会学，也不是这个物理学、化学，but only with sets of mathematical objects，而只是讨论啊。"
+  },
+  {
+   "start": 668.55,
+   "text": "这个数学对象的集合。"
+  },
+  {
+   "start": 671.5,
+   "text": "呃，比如说数了点啊，空间里面点了。"
+  },
+  {
+   "start": 675.24,
+   "text": "函数啦或者说集合本身的集合。"
+  },
+  {
+   "start": 678.31,
+   "text": "Actually, the first three concepts can be defined in set theory access with."
+  },
+  {
+   "start": 683.63,
+   "text": "tQ了pro。"
+  },
+  {
+   "start": 685.42,
+   "text": "那么事实上呢，就是说前面三类三个概念啊，就是说这个。"
+  },
+  {
+   "start": 690.41,
+   "text": "数了空间点了，函数呢都可以在集合论里面被定义成是什么？"
+  },
+  {
+   "start": 696.91,
+   "text": "啊，有特殊属性的啊。"
+  },
+  {
+   "start": 699.69,
+   "text": "特殊属性的一些集合。"
+  },
+  {
+   "start": 702.09,
+   "text": "所有东西都可以被定义成集合了。你简单来讲了，集合论就是说的数学数学对象、数学概念都可以被定义成集合了。 and we do that in the following。"
+  },
+  {
+   "start": 710.67,
+   "text": "ters然后我们会在后面几张做这件工作，so the only objects with which we are considered from now."
+  },
+  {
+   "start": 717.39,
+   "text": "啊所以我们现在。"
+  },
+  {
+   "start": 720.04,
+   "text": "我们继续下去。从现在开始，我们关心的唯一的对象就是集合。"
+  },
+  {
+   "start": 724.75,
+   "text": "For purpose of illustration, we talk about sets of numbers or points, even before those notions are exactly defined."
+  },
+  {
+   "start": 733.07,
+   "text": "但是为了就是说一个展示的一方面啊。"
+  },
+  {
+   "start": 736.62,
+   "text": "为了说明方便，我们会讨论这个。"
+  },
+  {
+   "start": 740.01,
+   "text": "呃，数级或者点级啊，我们会在。"
+  },
+  {
+   "start": 743.37,
+   "text": "树和。"
+  },
+  {
+   "start": 744.65,
+   "text": "比如说我们会在数和这个点被清楚的定义。"
+  },
+  {
+   "start": 750.09,
+   "text": "好之前。"
+  },
+  {
+   "start": 751.56,
+   "text": "出于这个说明的一个方便。"
+  },
+  {
+   "start": 753.77,
+   "text": "哇，我们。"
+  },
+  {
+   "start": 754.99,
+   "text": "我们会我们会我们还是会讨论到这个数籍或点击啊。"
+  },
+  {
+   "start": 759.47,
+   "text": "啊，We do that. however, only in examples, exercises and problems, not in the memory of我们这样做，就是说我们还没有定义清楚什么是数，什么是点，但是呢就已经开始用数级和点级了。"
+  },
+  {
+   "start": 773.55,
+   "text": "啊，但是呢他说我我我只会在例子里面在习题和这个要解决的问题里面，而不会在这个理论的主主体部分来这样做。因为这样做是赖皮的嘛，对不对？这样做是违规的，因为你还没定义好什么点。"
+  },
+  {
+   "start": 786.76,
+   "text": "什么是树，是不是？"
+  },
+  {
+   "start": 788.14,
+   "text": "你就已经说这数值下点级了，你不是说数和点本身可以定义成集合吗？"
+  },
+  {
+   "start": 793.45,
+   "text": "那你那你为什么先不先把这个数和点定义成集合，再讨论数这个点解？"
+  },
+  {
+   "start": 798.31,
+   "text": "他是说。"
+  },
+  {
+   "start": 799.27,
+   "text": "我。"
+  },
+  {
+   "start": 799.91,
+   "text": "这个有个先后次数问题，对不对？"
+  },
+  {
+   "start": 802.38,
+   "text": "呃，sets of mathematical。"
+  },
+  {
+   "start": 804.43,
+   "text": "那么就是说。"
+  },
+  {
+   "start": 806.35,
+   "text": "由数学对象所。"
+  },
+  {
+   "start": 808.68,
+   "text": "组成的这个集合啊如下啊举例如下。"
+  },
+  {
+   "start": 812.87,
+   "text": "就举几个例子，一个说叫做。"
+  },
+  {
+   "start": 814.79,
+   "text": "有所有的这个324的这个prime。"
+  },
+  {
+   "start": 819.24,
+   "text": "他的速数。"
+  },
+  {
+   "start": 820.91,
+   "text": "度数因子啊所组成的集合324。"
+  },
+  {
+   "start": 824.55,
+   "text": "也就比如说二了，324是几的倍数啊，三呢什么这屌东西了，prime。"
+  },
+  {
+   "start": 830.12,
+   "text": "这个这个这个这个翻译成什么？素树因子质因数了质因数。"
+  },
+  {
+   "start": 835.24,
+   "text": "然后那个the set of all numbersdiisible by zero啊，也就。"
+  },
+  {
+   "start": 843.05,
+   "text": "所有。"
+  },
+  {
+   "start": 845.39,
+   "text": "所有不能被零分的。"
+  },
+  {
+   "start": 847.91,
+   "text": "不对不对不对对。"
+  },
+  {
+   "start": 849.77,
+   "text": "这个divisible。"
+  },
+  {
+   "start": 851.5,
+   "text": "by zero可以被林整除的所有书啊。"
+  },
+  {
+   "start": 855.27,
+   "text": "啊。"
+  },
+  {
+   "start": 856.39,
+   "text": "那有有数个被，但是第二个集子是空级了，我操didible by zero他妈的就是没有了。"
+  },
+  {
+   "start": 863.24,
+   "text": "没有树可以被零整除。"
+  },
+  {
+   "start": 870.35,
+   "text": "明白吧？可被可以被零的marernthe set of呃 continuousre value的 functions on the。"
+  },
+  {
+   "start": 877.87,
+   "text": "interval这个什么。"
+  },
+  {
+   "start": 879.72,
+   "text": "呃。"
+  },
+  {
+   "start": 880.49,
+   "text": "zero to one啊，就从0到1这个区间的这个而且它是什么？"
+  },
+  {
+   "start": 886.22,
+   "text": "这个区间里面的。"
+  },
+  {
+   "start": 887.56,
+   "text": "所有。"
+  },
+  {
+   "start": 888.94,
+   "text": "这个real value的啊十函数，然后它是是那个被。"
+  },
+  {
+   "start": 895.85,
+   "text": "负值的有值有值域的，我操在里面的十函数了，我不知道是个real value的，反正就是。"
+  },
+  {
+   "start": 902.51,
+   "text": "在这个区间里面有定义的这个所有的函数啊，等等等the set of。"
+  },
+  {
+   "start": 908.3,
+   "text": "Es with majorax five and。"
+  },
+  {
+   "start": 913.03,
+   "text": "这是什么？"
+  },
+  {
+   "start": 915.69,
+   "text": "majorax。"
+  },
+  {
+   "start": 917.77,
+   "text": "曲线椭这个这个是椭圆曲线，我反正我不是学数学的，就当时学学的妈的学数学。"
+  },
+  {
+   "start": 925.9,
+   "text": "所有的椭圆。"
+  },
+  {
+   "start": 927.59,
+   "text": "majoraxfi and。"
+  },
+  {
+   "start": 932.55,
+   "text": "搜一下就知道这个东西几秒钟的事情。"
+  },
+  {
+   "start": 937.23,
+   "text": "呃。"
+  },
+  {
+   "start": 941.55,
+   "text": "没X就他的那个那个那个他的。"
+  },
+  {
+   "start": 945.35,
+   "text": "主主轴是5嘛？它那个有两两条轴嘛。"
+  },
+  {
+   "start": 951.72,
+   "text": "主轴是补主轴长就是椭圆椭圆曲线主轴长。"
+  },
+  {
+   "start": 957.0,
+   "text": "主轴尝试补这个是的。"
+  },
+  {
+   "start": 959.66,
+   "text": "Ecentricity。"
+  },
+  {
+   "start": 963.66,
+   "text": "他两两点距离。"
+  },
+  {
+   "start": 965.71,
+   "text": "是。"
+  },
+  {
+   "start": 966.67,
+   "text": "穿C。"
+  },
+  {
+   "start": 967.91,
+   "text": "这个是它的偏心率3。"
+  },
+  {
+   "start": 971.27,
+   "text": "离心率3啊离心率3离心率3，离心率是。"
+  },
+  {
+   "start": 975.21,
+   "text": "离兄弟是椭圆形的，什么比什么我记不得了。"
+  },
+  {
+   "start": 980.36,
+   "text": "椭圆离心率。"
+  },
+  {
+   "start": 981.74,
+   "text": "椭员的偏心率是。"
+  },
+  {
+   "start": 984.52,
+   "text": "动点到焦点的距离啊动点到焦点的距离到动点到准线的距离之比啊。"
+  },
+  {
+   "start": 989.71,
+   "text": "你我操我这椭圆起间多少年没学了，我记不得了。不好意思。然后第第五个例子，s of all sets whose elements are natural numbers less than20。"
+  },
+  {
+   "start": 999.11,
+   "text": "他的这个。"
+  },
+  {
+   "start": 1000.65,
+   "text": "一个集合，它是它由所有的集合组成。所以哪些集合呢？它。"
+  },
+  {
+   "start": 1006.22,
+   "text": "就是说。"
+  },
+  {
+   "start": 1008.11,
+   "text": "啊，它的自然数少于小于20的自然数。"
+  },
+  {
+   "start": 1011.95,
+   "text": "就是一个集合，它里面的要素是小于20自然数。"
+  },
+  {
+   "start": 1017.19,
+   "text": "只要它里面的要素是小于20的GR，那么类似这样的集合它。"
+  },
+  {
+   "start": 1021.67,
+   "text": "所有加起来的一个大的集合。"
+  },
+  {
+   "start": 1024.68,
+   "text": "那么ex of this and many other similar examples reveal set sets with which mathematicians work are relatively simple."
+  },
+  {
+   "start": 1034.15,
+   "text": "那么这样的这些例子呢和其他类似的例子呢，它。"
+  },
+  {
+   "start": 1037.8,
+   "text": "揭露了这个。"
+  },
+  {
+   "start": 1040.49,
+   "text": "呃。"
+  },
+  {
+   "start": 1042.47,
+   "text": "数学家他所处理的这些集合呢，它是相对简单的。they include a set of natural numbers and its various subset."
+  },
+  {
+   "start": 1051.91,
+   "text": "such as set of all prime numbers。"
+  },
+  {
+   "start": 1054.89,
+   "text": "那么。"
+  },
+  {
+   "start": 1055.75,
+   "text": "他们包含了他他就数学家引入了什么自然数集。"
+  },
+  {
+   "start": 1060.97,
+   "text": "和他的各式各样的子集，比如说这个。"
+  },
+  {
+   "start": 1065.39,
+   "text": "呃。"
+  },
+  {
+   "start": 1069.03,
+   "text": "包含不是他们引入，就他包含就是这些级的数学家。"
+  },
+  {
+   "start": 1073.42,
+   "text": "研究了这些集合呢。"
+  },
+  {
+   "start": 1075.24,
+   "text": "它包含了就比如说自然数级啊以及各项样子级。比如说这个所有的这个素数的这个集子。"
+  },
+  {
+   "start": 1081.51,
+   "text": "啊，as well as在了pars。"
+  },
+  {
+   "start": 1084.04,
+   "text": "呃，trareles呃以及这个二元数组的集合呢，三元数组集合呢以及一般意上的N元数组的集合。"
+  },
+  {
+   "start": 1094.09,
+   "text": "N tules他妈应该是N元数组的意思意思。"
+  },
+  {
+   "start": 1101.55,
+   "text": "人源有序族啊，他是有序族啊有序数族。"
+  },
+  {
+   "start": 1105.1,
+   "text": "一般意义上，但是这里应该没有是有序数字都有序了Aintegers integers and rational numbers can be defined using only such sets。"
+  },
+  {
+   "start": 1115.5,
+   "text": "然后那个。"
+  },
+  {
+   "start": 1118.57,
+   "text": "整数和有理数只能用。"
+  },
+  {
+   "start": 1121.07,
+   "text": "这些集合来定义啊，只能用这些集合来定义啊。"
+  },
+  {
+   "start": 1125.19,
+   "text": "Real numbers can then be defined as sets or sequences of rational numbers."
+  },
+  {
+   "start": 1130.41,
+   "text": "那么实数呢可以啊。"
+  },
+  {
+   "start": 1133.26,
+   "text": "接下来就可以用，你反正就是说。"
+  },
+  {
+   "start": 1136.11,
+   "text": "这个你整数和有理数定义好了，那么实数呢又可以用这个。"
+  },
+  {
+   "start": 1140.55,
+   "text": "呃，有理数来定义啊有理数来定义。"
+  },
+  {
+   "start": 1143.88,
+   "text": "啊有理数的一个sequences啊，它的这个。"
+  },
+  {
+   "start": 1148.62,
+   "text": "就可以用有理数的集合或者有理数的一个。"
+  },
+  {
+   "start": 1152.36,
+   "text": "sequences。"
+  },
+  {
+   "start": 1153.83,
+   "text": "树立啊。"
+  },
+  {
+   "start": 1154.99,
+   "text": "这个你翻译成什么？"
+  },
+  {
+   "start": 1157.32,
+   "text": "数的序列sacequences。"
+  },
+  {
+   "start": 1160.3,
+   "text": "就是蓄列呀。"
+  },
+  {
+   "start": 1162.15,
+   "text": "翻译人序列。"
+  },
+  {
+   "start": 1163.18,
+   "text": "呃，mathematic analysis deals with数学分析呢，它会处理那个实数级。"
+  },
+  {
+   "start": 1169.67,
+   "text": "嗯。"
+  },
+  {
+   "start": 1172.62,
+   "text": "以及实函数集啊，就是关于这个实数的函数的集合sets of older pairs of three numbers."
+  },
+  {
+   "start": 1180.75,
+   "text": "那么他都是一些。"
+  },
+  {
+   "start": 1182.35,
+   "text": "有序的实数队啊。"
+  },
+  {
+   "start": 1185.55,
+   "text": "的所组成的结合。and in some investigation, sets of functions以及在其他一些研究里面呢，它会是一些。"
+  },
+  {
+   "start": 1193.32,
+   "text": "函数的集合或者说是。"
+  },
+  {
+   "start": 1196.01,
+   "text": "呃，even or evens of sets of functions啊coned或者甚至会。"
+  },
+  {
+   "start": 1201.83,
+   "text": "会他们会研究这个。"
+  },
+  {
+   "start": 1204.17,
+   "text": "函数的集合的集合，but the working mathematician really encounters objects more thancomplic than that。但是一个。"
+  },
+  {
+   "start": 1212.11,
+   "text": "一个真的干活的就是一个工作的一个数学家呢，很少会遭遇到比这个函数的。"
+  },
+  {
+   "start": 1219.18,
+   "text": "集合的集合更更复杂的这种情况，更复杂的这些对象，更高阶的对象。perhaps it is not surprising that uncritical usage of remote from everyday experience made to contradiction."
+  },
+  {
+   "start": 1231.5,
+   "text": "呃。"
+  },
+  {
+   "start": 1232.91,
+   "text": "所以。"
+  },
+  {
+   "start": 1233.67,
+   "text": "啊，很有可能就是说。"
+  },
+  {
+   "start": 1236.11,
+   "text": "并不惊讶的是，如果对于这个集合。"
+  },
+  {
+   "start": 1239.43,
+   "text": "啊，你他用。"
+  },
+  {
+   "start": 1241.03,
+   "text": "是一个不加批判的用，就是不反思的去用集合的这个概念。"
+  },
+  {
+   "start": 1248.65,
+   "text": "啊，remoote from。"
+  },
+  {
+   "start": 1250.38,
+   "text": "啊，他远离了这个现实经验的去不加反思的去用这个集合的概念的话。"
+  },
+  {
+   "start": 1255.95,
+   "text": "呃，魅力 to啊。"
+  },
+  {
+   "start": 1258.19,
+   "text": "呃，contradictions就数学家一天到晚上其实研究的东西都是可以用集合来研究的。但是如果你对集合这概念不好好把它弄清楚的话。"
+  },
+  {
+   "start": 1266.25,
+   "text": "啊，的用法。"
+  },
+  {
+   "start": 1267.63,
+   "text": "如果不加一个批判的话，那可能就会导致矛盾啊。"
+  },
+  {
+   "start": 1270.89,
+   "text": "Consider for example, the set are of all those sets which are not elements of themselves。那么我们考虑一个例子，就是说假如有一个集合R啊。"
+  },
+  {
+   "start": 1283.37,
+   "text": "这个集合二呢是由。"
+  },
+  {
+   "start": 1285.77,
+   "text": "呃，许许多的集合组成的啊是个大集合，里面有很多小集合。"
+  },
+  {
+   "start": 1290.51,
+   "text": "哦，肉丝。"
+  },
+  {
+   "start": 1292.17,
+   "text": "sets which are not elements of themselves."
+  },
+  {
+   "start": 1298.76,
+   "text": "然后这些机合呢。"
+  },
+  {
+   "start": 1301.39,
+   "text": "不是他们自己的要素啊，those sets。"
+  },
+  {
+   "start": 1305.35,
+   "text": "就是说。"
+  },
+  {
+   "start": 1307.11,
+   "text": "什么样的集合会是R的这个R的这个。"
+  },
+  {
+   "start": 1311.53,
+   "text": "及呢就是说。"
+  },
+  {
+   "start": 1314.57,
+   "text": "只要他不是他自己的一个要素啊，他只只要这个这个集合不属于他自己，那他就是R的这个。"
+  },
+  {
+   "start": 1321.99,
+   "text": "他就那么二就由一切不。"
+  },
+  {
+   "start": 1325.16,
+   "text": "不是他自己的要素的集合。"
+  },
+  {
+   "start": 1328.68,
+   "text": "呃，素珊。"
+  },
+  {
+   "start": 1329.64,
+   "text": "，换句话说，R is set of all sets X such that X."
+  },
+  {
+   "start": 1334.41,
+   "text": "doesn't belong toX啊，就是说R就是。"
+  },
+  {
+   "start": 1337.55,
+   "text": "这么一个集合，它有所有的X不属于X的集合组成。"
+  },
+  {
+   "start": 1343.08,
+   "text": "这个这个玩意就读作belongs to啊。"
+  },
+  {
+   "start": 1345.9,
+   "text": "当然belongs to。"
+  },
+  {
+   "start": 1347.34,
+   "text": "这个does not belong to啊。"
+  },
+  {
+   "start": 1349.16,
+   "text": "let us now ask。"
+  },
+  {
+   "start": 1351.18,
+   "text": "这个这个就是属于标记啊，这就不属于标记啊。那让我们现在就是问啊，那么啊是否就是它有个自指射就会出现矛盾啊。"
+  },
+  {
+   "start": 1361.35,
+   "text": "let us now ask whether are belong to are啊。"
+  },
+  {
+   "start": 1364.91,
+   "text": "那就很矛盾了呀。"
+  },
+  {
+   "start": 1367.11,
+   "text": "啊，如果R属于二的话，那么。"
+  },
+  {
+   "start": 1370.06,
+   "text": "R is not an element of itself，那么R就不是它自己的。"
+  },
+  {
+   "start": 1374.63,
+   "text": "这不符合它定义的，对不对？如果R属于R，那么R就不不包括它自己啊，它就不是一个它自己的一个要素。because no element of r belongs to itself."
+  },
+  {
+   "start": 1387.63,
+   "text": "如果R属于二的话。"
+  },
+  {
+   "start": 1391.18,
+   "text": "它里面没有一个。"
+  },
+  {
+   "start": 1393.16,
+   "text": "X会属于他自己啊，所以R不属于areun contradiction接 for necessarily."
+  },
+  {
+   "start": 1398.25,
+   "text": "嗯，R that does not belong to."
+  },
+  {
+   "start": 1400.68,
+   "text": "啊，but then are is set which is not n如果这样搞的话，它R又变成R不属于R了，那就反过来这个R又。"
+  },
+  {
+   "start": 1408.65,
+   "text": "啊，又符合这个定义的。"
+  },
+  {
+   "start": 1411.69,
+   "text": "henR is set, which is not an element of itself and all success belong to all那这RU变得又属于R了。we conclude that."
+  },
+  {
+   "start": 1420.46,
+   "text": "这个我们又回到这个二属于二了，again a contradiction。"
+  },
+  {
+   "start": 1424.49,
+   "text": "这个东西。"
+  },
+  {
+   "start": 1425.61,
+   "text": "这个矛盾就就是字只是很矛盾啊，其实就是说辩证法里面一直会遭遇的啊，黑ker辩证法里面一直会这样遭遇的。"
+  },
+  {
+   "start": 1433.87,
+   "text": "the argument can be briefly。所以说集合论在一开始就和这个辩证法的。"
+  },
+  {
+   "start": 1439.98,
+   "text": "呃，逻辑是不一样的啊。"
+  },
+  {
+   "start": 1442.19,
+   "text": "这个辩证法逻辑学就已经不一样了。you understand因为结合论背后预设了一个数学体系，或者预预设了一个直观框架啊。"
+  },
+  {
+   "start": 1450.06,
+   "text": "呃，The argument can be briefly summarized as follows.那么这个论题呢可以简要的被概括如下。"
+  },
+  {
+   "start": 1458.19,
+   "text": "怎么定义2通过X属于2。如果。"
+  },
+  {
+   "start": 1462.54,
+   "text": "并且。"
+  },
+  {
+   "start": 1464.2,
+   "text": "当前紧张了，if and only if就当前紧张X部属X。那么。"
+  },
+  {
+   "start": 1468.81,
+   "text": "X属于2。"
+  },
+  {
+   "start": 1470.06,
+   "text": "那么现在考虑X等于2by definition of你加假假设二等于。"
+  },
+  {
+   "start": 1475.59,
+   "text": "X等于。"
+  },
+  {
+   "start": 1476.65,
+   "text": "就你不要把它变成两两层了，就变成变成一层的这种情况。那么按照定义的话。"
+  },
+  {
+   "start": 1482.06,
+   "text": "按照二的定义，R属于Rif and only ifR不属于R，它就是一个矛盾。"
+  },
+  {
+   "start": 1487.18,
+   "text": "上述这个。"
+  },
+  {
+   "start": 1488.75,
+   "text": "上述这个就是说你只要把它拍平就行了，直接就是二等于X的情况。"
+  },
+  {
+   "start": 1493.1,
+   "text": "那么就是。"
+  },
+  {
+   "start": 1494.54,
+   "text": "二属于二当前紧张，二不属于啊，那就是个矛盾了。a few。"
+  },
+  {
+   "start": 1498.7,
+   "text": "commentscom这个东西重音在前而在后啊。"
+  },
+  {
+   "start": 1503.24,
+   "text": "你妈逼呀，我操外国人为什么说的话还有他妈狗屎重音，重你妈我靠。"
+  },
+  {
+   "start": 1508.97,
+   "text": "念一下。"
+  },
+  {
+   "start": 1511.63,
+   "text": "托斯不要念了，我知道了。"
+  },
+  {
+   "start": 1515.24,
+   "text": "comd on somebodycomments啊 commentsments。"
+  },
+  {
+   "start": 1518.38,
+   "text": "呃，许多关于这个论题的讨论呢。"
+  },
+  {
+   "start": 1521.42,
+   "text": "呃，就过比如说这个傻逼罗素啊m be helpful，可能有点狗屁酒，其实屁酒都没有。首先there is nothing wrong with or beyond being a set of that."
+  },
+  {
+   "start": 1531.4,
+   "text": "呃，首先说一个二是一一组集合的集合呃。"
+  },
+  {
+   "start": 1536.68,
+   "text": "由由由集合组成的集合，这个没这个没什么问题。"
+  },
+  {
+   "start": 1540.17,
+   "text": "Mine sets whose elements are again says are legitimately employed in mathematics在数学当中，许多集合都是由。"
+  },
+  {
+   "start": 1548.62,
+   "text": "嗯。"
+  },
+  {
+   "start": 1549.42,
+   "text": "在数学当中，这是许多集合是本身。"
+  },
+  {
+   "start": 1552.65,
+   "text": "再一次是由他的要素又是集合，这个是在数学当中是。"
+  },
+  {
+   "start": 1557.32,
+   "text": "正当的被被援引的就是可以这么搞。"
+  },
+  {
+   "start": 1561.13,
+   "text": "那么C example1.1就比如说1.1里面的例子，1点1里面的这个例子啊这个。"
+  },
+  {
+   "start": 1566.95,
+   "text": "其实一点一里面每个例子都是啊，每个例子都是的。因为数学概念本身带在定义里面就集合and do not lead to a contradict并且。"
+  },
+  {
+   "start": 1575.63,
+   "text": "说一个集合会是集合的集合，这并不会导致矛盾啊。"
+  },
+  {
+   "start": 1579.53,
+   "text": "second ,it is easy to give examples of elements of on。那么第二其次呢很容易是给出一个。"
+  },
+  {
+   "start": 1588.01,
+   "text": "二的这个要素的这个例子。"
+  },
+  {
+   "start": 1590.86,
+   "text": "呃，举个例子，如果X是。"
+  },
+  {
+   "start": 1595.34,
+   "text": "呃。"
+  },
+  {
+   "start": 1596.01,
+   "text": "the set of all natural numbers，如果X是所有。"
+  },
+  {
+   "start": 1599.82,
+   "text": "自然数的一个集合。"
+  },
+  {
+   "start": 1601.51,
+   "text": "三数记。"
+  },
+  {
+   "start": 1602.73,
+   "text": "henX doesn't被当X啊。"
+  },
+  {
+   "start": 1609.07,
+   "text": "很很很正常吧。"
+  },
+  {
+   "start": 1611.91,
+   "text": "the set of all natural numbers is not a natural number啊，自然数集本身不是个自然数，它是个集合，对不？它不是它是个自然数。"
+  },
+  {
+   "start": 1620.39,
+   "text": "组成那个集合，它并不是自然数。"
+  },
+  {
+   "start": 1622.95,
+   "text": "And搜."
+  },
+  {
+   "start": 1624.2,
+   "text": "X belongs to all。"
+  },
+  {
+   "start": 1627.37,
+   "text": "但是如但是看你看你怎么构造这个自然数集，你知道吗？怎怎么构造自然数定义的？"
+  },
+  {
+   "start": 1633.74,
+   "text": "自然数在一标准结合论模型里面就就他妈的被定义成一个自然数，就被定义成一个层层套套的一个。"
+  },
+  {
+   "start": 1640.87,
+   "text": "一个一个集合层层套套。"
+  },
+  {
+   "start": 1643.21,
+   "text": "他有它多少层空极和和。"
+  },
+  {
+   "start": 1647.05,
+   "text": "我不知道你们的空就是零就是他妈的。"
+  },
+  {
+   "start": 1650.19,
+   "text": "通缉的集合。"
+  },
+  {
+   "start": 1651.59,
+   "text": "一个集合里面的要素是空集。"
+  },
+  {
+   "start": 1654.54,
+   "text": "是这样的吗？还是呃对，然后那个一是这个。"
+  },
+  {
+   "start": 1658.31,
+   "text": "这个这个。"
+  },
+  {
+   "start": 1660.49,
+   "text": "就是一个。"
+  },
+  {
+   "start": 1661.71,
+   "text": "就这成成套的操控号。"
+  },
+  {
+   "start": 1664.17,
+   "text": "层层套的他把就把零再再再并上一个那个空击。"
+  },
+  {
+   "start": 1669.39,
+   "text": "然后再套一个集合，临并这样一个空集，再套上一个集合。"
+  },
+  {
+   "start": 1673.83,
+   "text": "也就是说这个这个集合里面有零和一个空集。"
+  },
+  {
+   "start": 1677.8,
+   "text": "它质两，然后二的话就变成这个这个集合里面有一。"
+  },
+  {
+   "start": 1682.54,
+   "text": "再加上零，再加上一个空集的一个集合。"
+  },
+  {
+   "start": 1686.28,
+   "text": "那么这样搞的话，你你很难说这这是一种构造方式啊。你按照这种构造方式的话。"
+  },
+  {
+   "start": 1692.2,
+   "text": "你很难说这个自然所有自然数。"
+  },
+  {
+   "start": 1695.5,
+   "text": "急因为。"
+  },
+  {
+   "start": 1696.75,
+   "text": "懂吗？因为这个集合论里面就是说这是重复出现的，就是就。"
+  },
+  {
+   "start": 1700.68,
+   "text": "有老噻有了。"
+  },
+  {
+   "start": 1703.08,
+   "text": "呃，restand。"
+  },
+  {
+   "start": 1707.05,
+   "text": "看他怎么看它怎么定义啊，他反正他这以出了啊，那很明显就是所有自然我们头脑里面会认为所有自然数组成的一个集合，它并不是一个自然数，所以。"
+  },
+  {
+   "start": 1716.27,
+   "text": "自然数集并不属于自然数集本身，对不对？所以呢X是属于R的。"
+  },
+  {
+   "start": 1721.42,
+   "text": "啊，这个也没问题，这个第二步这构造也没有问题。那么第三步呢，it is not so easy to give examples of."
+  },
+  {
+   "start": 1728.78,
+   "text": "你说 belong就啊。"
+  },
+  {
+   "start": 1730.35,
+   "text": "但是这个却很不容易去。"
+  },
+  {
+   "start": 1732.75,
+   "text": "去给出一些例子。这些例子呢它不属于啊。"
+  },
+  {
+   "start": 1736.78,
+   "text": "不属于啊。"
+  },
+  {
+   "start": 1738.22,
+   "text": "but this is relevant，但是这不相干了。这个二不是说了吗？"
+  },
+  {
+   "start": 1741.99,
+   "text": "就是你X本身不是你自己的集合。"
+  },
+  {
+   "start": 1745.55,
+   "text": "你。"
+  },
+  {
+   "start": 1746.41,
+   "text": "X本身你不是你。"
+  },
+  {
+   "start": 1748.11,
+   "text": "如果你这个X不是你自己的。"
+  },
+  {
+   "start": 1751.34,
+   "text": "呃，这个要素的话，那你就属于2。"
+  },
+  {
+   "start": 1754.09,
+   "text": "但是你很难去设想一个X，它是他自己的要素。"
+  },
+  {
+   "start": 1758.89,
+   "text": "但是这好像是无关紧要的。"
+  },
+  {
+   "start": 1760.87,
+   "text": "这个就可疑的就是第三点，对不对？这整个关于R的这个定义，最可疑的就是第三点，你怎么去设想一个集合，他妈的他是他自己的要素。"
+  },
+  {
+   "start": 1770.92,
+   "text": "你有你本你找一个集合告诉我，他是他自己的要素。"
+  },
+  {
+   "start": 1776.65,
+   "text": "可能就只有人的主体性了，对不对？从哲学概念啊，就这毕竟是个有自制性嘛。"
+  },
+  {
+   "start": 1781.83,
+   "text": "self referred的嘛，selfcon嘛。"
+  },
+  {
+   "start": 1784.52,
+   "text": "自己包括自己，那只有人的主体主体性是这样的，或者某种置信官能或是这种模式，他可以回到他自身嘛。"
+  },
+  {
+   "start": 1791.59,
+   "text": "嗯，并且把自己囊舍在内的，去统彻到自身的。"
+  },
+  {
+   "start": 1795.47,
+   "text": "this is irrelevant那数学家想的操你妈哲学问题这么复杂，老子不想了。所以这第三点，我虽然找不到有哪个集合不属于这个R。"
+  },
+  {
+   "start": 1804.91,
+   "text": "或者说有哪个集合，他自己就是他自己的要素。"
+  },
+  {
+   "start": 1807.79,
+   "text": "但是呢不管了，对不对？"
+  },
+  {
+   "start": 1809.64,
+   "text": "forgoing argumentsments."
+  },
+  {
+   "start": 1811.34,
+   "text": "那么进一步的这个论题呢 will result in a contradiction, even if there were no sets which are elements of themselves."
+  },
+  {
+   "start": 1820.55,
+   "text": "呃，我的 result会。"
+  },
+  {
+   "start": 1823.98,
+   "text": "哦，否哥也就之前的之前那个论断，之前那个自相矛盾那个论断呢。"
+  },
+  {
+   "start": 1828.49,
+   "text": "就会。"
+  },
+  {
+   "start": 1831.08,
+   "text": "导致一个。"
+  },
+  {
+   "start": 1832.97,
+   "text": "导致一个矛盾啊，之前那个论题就会导致一个矛盾。"
+  },
+  {
+   "start": 1835.88,
+   "text": "呃，尽管there wereno sense。"
+  },
+  {
+   "start": 1838.38,
+   "text": "which are elements of themselves尽管不存在一些集合，他们是他们自己的要素。"
+  },
+  {
+   "start": 1844.94,
+   "text": "但是还是之前那个。"
+  },
+  {
+   "start": 1848.11,
+   "text": "它还是会产生矛盾啊plus。"
+  },
+  {
+   "start": 1850.57,
+   "text": "Candidate for set, which is an element of itself would be."
+  },
+  {
+   "start": 1854.22,
+   "text": "the set of all sets啊一个非常plusible。"
+  },
+  {
+   "start": 1858.79,
+   "text": "可以好，比较。"
+  },
+  {
+   "start": 1860.49,
+   "text": "你要。"
+  },
+  {
+   "start": 1861.51,
+   "text": "不要睡饱精水。"
+  },
+  {
+   "start": 1863.05,
+   "text": "大家比较公认的，或者大家比较容易提出来的，比较容易设想的一个较容易设想的这个翻译者。"
+  },
+  {
+   "start": 1869.93,
+   "text": "啊，看似合理的。"
+  },
+  {
+   "start": 1871.69,
+   "text": "啊，比较容易去想的，看似可信的吧，那个翻译成看似可信的。"
+  },
+  {
+   "start": 1875.5,
+   "text": "一个看似可信的一个候选。"
+  },
+  {
+   "start": 1878.28,
+   "text": "啊的一个自己是自己要素的集合，就是所有集合的集合，对不对？有所有集合组成这个这个集合，万级之吉是不是？"
+  },
+  {
+   "start": 1887.72,
+   "text": "万万级之急，包括他自己也是这个这个自己的要素嘛，他妈的说我我包括。"
+  },
+  {
+   "start": 1893.45,
+   "text": "就是说我是个。"
+  },
+  {
+   "start": 1895.24,
+   "text": "我包括所有的集合，我是一个集合，包括所有的集合。那这个里面所有的集合这个哦就就。"
+  },
+  {
+   "start": 1900.46,
+   "text": "这个哦本身带有自指射性，对不对？"
+  },
+  {
+   "start": 1903.5,
+   "text": "因为他自己也要算在内嘛，自止射性。"
+  },
+  {
+   "start": 1906.57,
+   "text": "那么就这个V这个集合。"
+  },
+  {
+   "start": 1908.46,
+   "text": "clely。"
+  },
+  {
+   "start": 1909.58,
+   "text": "V belongs toV啊，V属于B。但是呢the setup also lead to contradictions of its own in a more subtle way啊。"
+  },
+  {
+   "start": 1918.03,
+   "text": "但是呢这个万级之级它会导致一个矛盾啊。"
+  },
+  {
+   "start": 1921.61,
+   "text": "他自己。"
+  },
+  {
+   "start": 1923.18,
+   "text": "他本身会导这个矛盾啊。"
+  },
+  {
+   "start": 1925.58,
+   "text": "但是是一个更微妙的方式导致一个矛盾。他在在看见习题3.3和3.6。"
+  },
+  {
+   "start": 1931.27,
+   "text": "啊，那么这个东西我们到时候。"
+  },
+  {
+   "start": 1934.31,
+   "text": "实底3.33.6就会看到了，对卖关子啊。"
+  },
+  {
+   "start": 1937.45,
+   "text": "how do this contradiction resolve resolved?那么这上面上述矛盾如何被解决呢？we assume that we have a set up."
+  },
+  {
+   "start": 1945.55,
+   "text": "我们现在假设我们有一个集合啊。"
+  },
+  {
+   "start": 1948.01,
+   "text": "他会被定义成。"
+  },
+  {
+   "start": 1949.71,
+   "text": "defined as a set of all set，它被定义成是万级之极，which are not elements，不是不是，不是万级之极，它被定义为。"
+  },
+  {
+   "start": 1956.78,
+   "text": "这个二就是上面符合上述定义那个集合了，这个集合就是由所有的它不是自己的要素的。"
+  },
+  {
+   "start": 1964.46,
+   "text": "集合所构成的一个集合and derived a contradiction as。"
+  },
+  {
+   "start": 1969.64,
+   "text": "并且我们进行这样的一个假设之后呢就立刻推出了一个矛盾。这个矛盾是这个R的这个集合的定义的一个直接的一个后果。"
+  },
+  {
+   "start": 1979.18,
+   "text": "直接的一个推论，直接会导致这没毛。"
+  },
+  {
+   "start": 1982.41,
+   "text": "就是上面。"
+  },
+  {
+   "start": 1984.11,
+   "text": "说说过了，他就把这个过程重新说了一遍。"
+  },
+  {
+   "start": 1987.21,
+   "text": "this can only mean thatthere is no set satisfying the definition of all，那么这个只能表明呢。"
+  },
+  {
+   "start": 1994.92,
+   "text": "不存在。"
+  },
+  {
+   "start": 1996.3,
+   "text": "啊，符合R的这个定义的集合。"
+  },
+  {
+   "start": 1999.37,
+   "text": "in other words换句话说呢。"
+  },
+  {
+   "start": 2001.32,
+   "text": "This argument proves that there exist no set whose members would be precisely set."
+  },
+  {
+   "start": 2008.23,
+   "text": "The sets which are not elements of their of themselves."
+  },
+  {
+   "start": 2011.5,
+   "text": "换句话说就是说。"
+  },
+  {
+   "start": 2013.07,
+   "text": "上述的论论点，它证明了上面的这些论述呢，它证明了就是说。"
+  },
+  {
+   "start": 2019.63,
+   "text": "不存在。"
+  },
+  {
+   "start": 2021.0,
+   "text": "这样的集合这个集合呢它的。"
+  },
+  {
+   "start": 2024.94,
+   "text": "它的组成部分呢呃或者它的这个要素呢。"
+  },
+  {
+   "start": 2028.78,
+   "text": "恰恰就是。"
+  },
+  {
+   "start": 2030.51,
+   "text": "呃。"
+  },
+  {
+   "start": 2031.5,
+   "text": "就是不存在R了不存在二这样的集合了啊，这个证就已经证明了其实用闺律法证明。如果有R，他妈就矛盾了，所以不存在R了啊。"
+  },
+  {
+   "start": 2040.52,
+   "text": "不存在啊这个R就是说。"
+  },
+  {
+   "start": 2042.83,
+   "text": "呃，他的集合。"
+  },
+  {
+   "start": 2044.52,
+   "text": "他的这个。"
+  },
+  {
+   "start": 2045.71,
+   "text": "他的这个要素啊就是说。"
+  },
+  {
+   "start": 2047.59,
+   "text": "啊，不。"
+  },
+  {
+   "start": 2048.65,
+   "text": "是这样的集合，这些集合呢它不是它自身的要素。"
+  },
+  {
+   "start": 2053.0,
+   "text": "由这些集合组构成的这么一个。"
+  },
+  {
+   "start": 2055.82,
+   "text": "所构成这么一个集合，它不存在啊。"
+  },
+  {
+   "start": 2058.38,
+   "text": "the lesson contained inrussels这个。"
+  },
+  {
+   "start": 2062.54,
+   "text": "Rsele。"
+  },
+  {
+   "start": 2063.82,
+   "text": "呃，这个pardox and other similar的就帮就。"
+  },
+  {
+   "start": 2068.07,
+   "text": "这这个教训他就。"
+  },
+  {
+   "start": 2070.7,
+   "text": "这这一课或者说这个道理就包含在罗素的悖论啊，什么理发师悖论呢andother similar examples就是自只设悖论呢以及其他类似的一些例子当中。"
+  },
+  {
+   "start": 2081.1,
+   "text": "is that by merely defining a set, we do not prove its existence."
+  },
+  {
+   "start": 2089.71,
+   "text": "这这个道理就是说仅仅就是通过定义一个我们。"
+  },
+  {
+   "start": 2094.63,
+   "text": "我们。"
+  },
+  {
+   "start": 2096.2,
+   "text": "呃，we do not prove its existence."
+  },
+  {
+   "start": 2101.26,
+   "text": "就是您。"
+  },
+  {
+   "start": 2103.53,
+   "text": "如果你。"
+  },
+  {
+   "start": 2104.81,
+   "text": "就是说啊如果你仅仅。"
+  },
+  {
+   "start": 2108.91,
+   "text": "如果你只是定义一个集合，但是我们却不能证明它。"
+  },
+  {
+   "start": 2113.61,
+   "text": "啊，它的存在的时候啊。"
+  },
+  {
+   "start": 2119.47,
+   "text": "我说这个意思就是如果你仅仅是定义，如果你仅仅是定义一个集合。"
+  },
+  {
+   "start": 2124.39,
+   "text": "那么我们是不能够证明它的存在的啊，不能证明它的实存的。"
+  },
+  {
+   "start": 2129.03,
+   "text": "不能认为他实际上是在现实当中站得住脚的。"
+  },
+  {
+   "start": 2132.55,
+   "text": "就是说在罗素悖论和其他类似的例子里面。"
+  },
+  {
+   "start": 2135.79,
+   "text": "交给我们的一刻，就是说只去定义一个集合。"
+  },
+  {
+   "start": 2139.85,
+   "text": "这是不足以去证明它的实存的啊。"
+  },
+  {
+   "start": 2144.11,
+   "text": "定义的这个集合不代表你已经证明了它的实存，它能够站得住啊。simly, as by defininging aunicorn, we do nott prove thatunicorns exist.但是这里的这个这个例子啊。"
+  },
+  {
+   "start": 2155.24,
+   "text": "这个这个这个这个uniccon existenceist那个。"
+  },
+  {
+   "start": 2158.92,
+   "text": "9一家就可以说，操那。"
+  },
+  {
+   "start": 2161.07,
+   "text": "你集合和。"
+  },
+  {
+   "start": 2163.31,
+   "text": "你所设想的一个集合和独角兽是同一种东西吗？独角兽是有它表象化的，或者它有它的这个。"
+  },
+  {
+   "start": 2169.83,
+   "text": "有幻想性的。"
+  },
+  {
+   "start": 2171.08,
+   "text": "这也就是说数学家的哲学能力弱了，就不管了啊啊，他这傻逼了，我操。"
+  },
+  {
+   "start": 2176.52,
+   "text": "whateverthere are properties which do not define sets."
+  },
+  {
+   "start": 2183.11,
+   "text": "就是说存在一些属性，它并不能够来用来定义。"
+  },
+  {
+   "start": 2188.3,
+   "text": "集合。"
+  },
+  {
+   "start": 2189.55,
+   "text": "这个意思啊。"
+  },
+  {
+   "start": 2190.47,
+   "text": "也就是说，it is not possible to collect all objects。"
+  },
+  {
+   "start": 2194.44,
+   "text": "呃，with those purpose into one set。"
+  },
+  {
+   "start": 2198.06,
+   "text": "换句话说。"
+  },
+  {
+   "start": 2199.66,
+   "text": "就是说有一些属性呢。"
+  },
+  {
+   "start": 2202.03,
+   "text": "你没有办法。"
+  },
+  {
+   "start": 2203.69,
+   "text": "啊，用这些属性来把所有的对象。"
+  },
+  {
+   "start": 2207.5,
+   "text": "收集到一个集合里面去。"
+  },
+  {
+   "start": 2209.48,
+   "text": "确实有一些属性。"
+  },
+  {
+   "start": 2211.5,
+   "text": "走吧，比如说。"
+  },
+  {
+   "start": 2212.94,
+   "text": "有一些属性就是说他自己不是他自己的。"
+  },
+  {
+   "start": 2216.14,
+   "text": "呃，要素。"
+  },
+  {
+   "start": 2217.26,
+   "text": "这是一个属性。"
+  },
+  {
+   "start": 2218.38,
+   "text": "但是你没办法用这个属性来定义一个新的集合。"
+  },
+  {
+   "start": 2223.02,
+   "text": "你如果这样定义的话，那定义出来的这个集合是个非法的集合是不成立的集合。"
+  },
+  {
+   "start": 2229.0,
+   "text": "懂了吧。"
+  },
+  {
+   "start": 2229.8,
+   "text": "就是确实有一些集合，它没法用来定义集合，有一些属性啊有一些属性没法用来定义集合。"
+  },
+  {
+   "start": 2237.42,
+   "text": "明白吗？"
+  },
+  {
+   "start": 2238.15,
+   "text": "但是没办法。"
+  },
+  {
+   "start": 2239.15,
+   "text": "甚至我们就可以说无产阶级就类似于这么一个。"
+  },
+  {
+   "start": 2243.15,
+   "text": "无产阶级啊就是或者否定性，无产阶级就现实的激进的否定性。这个属性它没有办法用来定义那个。"
+  },
+  {
+   "start": 2251.08,
+   "text": "sets有 you can。"
+  },
+  {
+   "start": 2252.91,
+   "text": "你没办法用来定义集合。"
+  },
+  {
+   "start": 2255.21,
+   "text": "这个他反正是革命理论了，不跟你们扯了啊。"
+  },
+  {
+   "start": 2258.99,
+   "text": "This observation lift that series."
+  },
+  {
+   "start": 2262.35,
+   "text": "Theorists。"
+  },
+  {
+   "start": 2263.72,
+   "text": "呃，with a task of determining the properties which do define it。那么这么一个发现呢，它就。"
+  },
+  {
+   "start": 2270.83,
+   "text": "留给。"
+  },
+  {
+   "start": 2271.91,
+   "text": "集合论家们一个任务。"
+  },
+  {
+   "start": 2274.99,
+   "text": "啊。"
+  },
+  {
+   "start": 2275.75,
+   "text": "就是要弄明白。"
+  },
+  {
+   "start": 2277.19,
+   "text": "就是要决定。"
+  },
+  {
+   "start": 2278.57,
+   "text": "要弄清楚。"
+  },
+  {
+   "start": 2279.85,
+   "text": "哪些属性要刻画清楚，哪些属性可以用来定义集合，哪些不行，对不对？你要。"
+  },
+  {
+   "start": 2287.21,
+   "text": "你要你至少你得说清楚哪些属性可以用来定义即合。"
+  },
+  {
+   "start": 2291.15,
+   "text": "上面的那个属性就肯定不行，上面的属性就是它的子级都是或者它里面的。"
+  },
+  {
+   "start": 2297.51,
+   "text": "他自己的要素都是不是他的子级的，他自己的要素。"
+  },
+  {
+   "start": 2301.35,
+   "text": "啊，是。"
+  },
+  {
+   "start": 2303.31,
+   "text": "不包含自己为要素的集合。"
+  },
+  {
+   "start": 2307.53,
+   "text": "那么这个属性就没有办法定义集合。"
+  },
+  {
+   "start": 2310.89,
+   "text": "那么集合论家就得去弄清楚哪些属性可以用来定义集合，哪些属性不能用来定义集合。"
+  },
+  {
+   "start": 2316.65,
+   "text": "Unfortunatelynate, no way how to dothis is known,但是。"
+  },
+  {
+   "start": 2320.55,
+   "text": "非常非常不幸的是，没有办法知道怎么来知道这一点啊，no位."
+  },
+  {
+   "start": 2325.32,
+   "text": "怎么来做到这一点？and some result in logic, especiallyially in so called in completeness。"
+  },
+  {
+   "start": 2331.31,
+   "text": "呃，sal。"
+  },
+  {
+   "start": 2333.03,
+   "text": "尤其是这个不完备性定理啊。"
+  },
+  {
+   "start": 2335.53,
+   "text": "被这个。"
+  },
+  {
+   "start": 2336.91,
+   "text": "歌德尔所发现的kit哥。"
+  },
+  {
+   "start": 2339.66,
+   "text": "狗操你狗狗你妈德语不知道怎么念，这被这狗逼发现了这个。"
+  },
+  {
+   "start": 2345.16,
+   "text": "啊。"
+  },
+  {
+   "start": 2348.07,
+   "text": "这个定理。"
+  },
+  {
+   "start": 2349.93,
+   "text": "他就已经告诉你做不到这点了，sem to indicate that."
+  },
+  {
+   "start": 2353.9,
+   "text": "或者他看上去好像在表明呃complete answer is not even possible。"
+  },
+  {
+   "start": 2360.23,
+   "text": "想要弄清楚哪些属性可以可以。"
+  },
+  {
+   "start": 2363.85,
+   "text": "是刻画清楚，搞出一个明确的标准，告诉你哪种。"
+  },
+  {
+   "start": 2367.91,
+   "text": "哪些属性可以用来定义集合的半身？"
+  },
+  {
+   "start": 2371.56,
+   "text": "嗯。"
+  },
+  {
+   "start": 2372.2,
+   "text": "是不可能的。"
+  },
+  {
+   "start": 2373.58,
+   "text": "Thereforeforewe attempt a less lofty go啊，我们就是找一个更轻松的更他妈的蛇皮点，lofty loft就是。"
+  },
+  {
+   "start": 2383.56,
+   "text": "loft就是休闲，你知道吗？"
+  },
+  {
+   "start": 2386.38,
+   "text": "崇告的傲慢呢。"
+  },
+  {
+   "start": 2387.98,
+   "text": "我操，不是的。"
+  },
+  {
+   "start": 2389.74,
+   "text": "loft是什么意思？"
+  },
+  {
+   "start": 2391.82,
+   "text": "屋顶这叫阁楼呀。"
+  },
+  {
+   "start": 2394.12,
+   "text": "lofty也是崇高的。"
+  },
+  {
+   "start": 2399.69,
+   "text": "他的翻译成更高的吗？"
+  },
+  {
+   "start": 2401.83,
+   "text": "管了。"
+  },
+  {
+   "start": 2404.11,
+   "text": "let loveft啊letlo就是不那么高的一个。"
+  },
+  {
+   "start": 2407.34,
+   "text": "那因此我们去尝试一个不那么高的一个一个一个一个一个目标。"
+  },
+  {
+   "start": 2412.14,
+   "text": "就这个上面这个目标太高了，我操我们少一个容易点目标。"
+  },
+  {
+   "start": 2417.19,
+   "text": "We formulate some of the relatively simple properties of used by mathematicians as."
+  },
+  {
+   "start": 2425.07,
+   "text": "actum。"
+  },
+  {
+   "start": 2426.6,
+   "text": "啊，我们来表述一些相对简单的属性啊，一些集合的一些属性啊。"
+  },
+  {
+   "start": 2431.82,
+   "text": "呃，他们被。"
+  },
+  {
+   "start": 2433.39,
+   "text": "数学家。"
+  },
+  {
+   "start": 2434.38,
+   "text": "当做是什么？"
+  },
+  {
+   "start": 2435.69,
+   "text": "当做是。"
+  },
+  {
+   "start": 2437.29,
+   "text": "公里。"
+  },
+  {
+   "start": 2438.31,
+   "text": "公理啊这些属性被数学家用作是公理啊，相对简单的一些属性。"
+  },
+  {
+   "start": 2443.72,
+   "text": "And then take个呃。"
+  },
+  {
+   "start": 2446.03,
+   "text": "然后我们用集合论把这个功力表达出来嘛，and then take care。"
+  },
+  {
+   "start": 2449.96,
+   "text": "就。"
+  },
+  {
+   "start": 2450.86,
+   "text": "check that all呃 sirsfollow logicalic from the，然后我们再来去。"
+  },
+  {
+   "start": 2457.48,
+   "text": "就是说他的意思就是说我既然给出一个标准来描述。"
+  },
+  {
+   "start": 2462.76,
+   "text": "啊，所有可以设立集合的属性，这个我做不到。但是呢我们现在他妈的那数学家都已经当成公理在用的，我来看看它。"
+  },
+  {
+   "start": 2472.97,
+   "text": "这些这些这些属性。"
+  },
+  {
+   "start": 2475.4,
+   "text": "这些我们先用集合论把这些公理表达出来，然后再看看这这些。"
+  },
+  {
+   "start": 2481.1,
+   "text": "这些公理在结合论上。"
+  },
+  {
+   "start": 2483.08,
+   "text": "它作为属性，是不是给出的这集合是不是合法的集合？"
+  },
+  {
+   "start": 2487.05,
+   "text": "先公力搞定了之后，再来看它的盈里啊，再来看他这个说。"
+  },
+  {
+   "start": 2491.24,
+   "text": "啊。"
+  },
+  {
+   "start": 2492.55,
+   "text": "用。"
+  },
+  {
+   "start": 2493.26,
+   "text": "按照逻辑这个逻辑就直接叫形式逻辑啊，按照形式逻辑的方式从这些。"
+  },
+  {
+   "start": 2498.25,
+   "text": "公里当中所引出来的这些引里啊，所定理的这个sorem们它翻译成定理。这些定理呢。"
+  },
+  {
+   "start": 2505.03,
+   "text": "他是不是也是。"
+  },
+  {
+   "start": 2506.79,
+   "text": "也是当做属性，作为属性可以。"
+  },
+  {
+   "start": 2509.8,
+   "text": "给出来的集合是站得住的。"
+  },
+  {
+   "start": 2511.53,
+   "text": "Since the actions are。"
+  },
+  {
+   "start": 2514.6,
+   "text": "ly trueand the。"
+  },
+  {
+   "start": 2516.3,
+   "text": "Ss logically from呃 follow from them。"
+  },
+  {
+   "start": 2519.82,
+   "text": "呃。"
+  },
+  {
+   "start": 2520.87,
+   "text": "the ss are also true啊。"
+  },
+  {
+   "start": 2523.31,
+   "text": "因为呢这个。"
+  },
+  {
+   "start": 2525.29,
+   "text": "很明显就是说。"
+  },
+  {
+   "start": 2527.02,
+   "text": "大家都认为这些公理，数学公理都是明明显就都是真的都是对的。"
+  },
+  {
+   "start": 2532.36,
+   "text": "所以呢。"
+  },
+  {
+   "start": 2533.29,
+   "text": "按照形式逻辑，按照逻辑的方式从当中推演出来这些定理呢，这些定理也是对的啊。"
+  },
+  {
+   "start": 2539.27,
+   "text": "但是可能没那么明显，not necessarilyob。"
+  },
+  {
+   "start": 2543.21,
+   "text": "We end up with a body of truth about sets, which includes, among other things, the basic properties of natural."
+  },
+  {
+   "start": 2550.63,
+   "text": "Ral and real numbers functions and ordersance。"
+  },
+  {
+   "start": 2555.5,
+   "text": "哎嗯。"
+  },
+  {
+   "start": 2556.55,
+   "text": "but就是说呃就果说我们最终会给出呃一系列的这个一系列的真啊，a body of truth一系列的真相了。"
+  },
+  {
+   "start": 2565.9,
+   "text": "关于这个集合。"
+  },
+  {
+   "start": 2568.04,
+   "text": "关于下述集合的一些一系列真相啊，那么。"
+  },
+  {
+   "start": 2573.83,
+   "text": "是哪些集合呢？就包括这个。"
+  },
+  {
+   "start": 2576.43,
+   "text": "呃。"
+  },
+  {
+   "start": 2577.74,
+   "text": "就是说包括基本的这个。"
+  },
+  {
+   "start": 2580.59,
+   "text": "这个。"
+  },
+  {
+   "start": 2582.25,
+   "text": "自然数有理数和实数的他们的这个定义的，其实这是他们定义的啊，自然数实数有理数它的这个属性这些属性。"
+  },
+  {
+   "start": 2591.98,
+   "text": "这个这个property在这里这个是个专门术语，就是刻画那个集合的。"
+  },
+  {
+   "start": 2596.59,
+   "text": "策画那个集合的。"
+  },
+  {
+   "start": 2598.19,
+   "text": "那个共同点就叫property，就叫这个属性。"
+  },
+  {
+   "start": 2601.58,
+   "text": "那么用这个属性。"
+  },
+  {
+   "start": 2603.75,
+   "text": "搞一个集合出来，那在这个在这个集合里面的要素，那就是可以说就是被这个集合所定义的嘛，对不对？"
+  },
+  {
+   "start": 2610.35,
+   "text": "而就一基本的一些属性，就自然数、有理数、实数。"
+  },
+  {
+   "start": 2614.73,
+   "text": "啊，这个。"
+  },
+  {
+   "start": 2616.27,
+   "text": "就是自然的有理的十的函数，自然的有理的十的这个。"
+  },
+  {
+   "start": 2622.25,
+   "text": "呃，这个这个orance啊。"
+  },
+  {
+   "start": 2627.05,
+   "text": "orders就翻译成这个。"
+  },
+  {
+   "start": 2629.9,
+   "text": "数序数序啊叙述或者说。"
+  },
+  {
+   "start": 2633.45,
+   "text": "等等等等，这东西反正都是数学构造的。"
+  },
+  {
+   "start": 2635.82,
+   "text": "啊，我们就可以得到一系列的。"
+  },
+  {
+   "start": 2637.61,
+   "text": "一系列的。"
+  },
+  {
+   "start": 2638.76,
+   "text": "哎。"
+  },
+  {
+   "start": 2639.47,
+   "text": "一系列的这些这些。"
+  },
+  {
+   "start": 2641.67,
+   "text": "由这些东西由这这些东西的属性构成的就集合的它的那个真啊，它到底是真是假，but as far as is known啊。"
+  },
+  {
+   "start": 2650.06,
+   "text": "呃，no predictions."
+  },
+  {
+   "start": 2653.55,
+   "text": "啊，但是就是说。"
+  },
+  {
+   "start": 2654.95,
+   "text": "他不能有矛盾啊。"
+  },
+  {
+   "start": 2656.94,
+   "text": "不能有矛盾。如上所所知，我们能够得到一系列的就是说这些集合但呢。"
+  },
+  {
+   "start": 2663.4,
+   "text": "as far as is known,no con不能有矛盾experience."
+  },
+  {
+   "start": 2668.46,
+   "text": "Has shown that practically all notions used in contemporary mathematics can be defined."
+  },
+  {
+   "start": 2675.63,
+   "text": "就是经验表明。"
+  },
+  {
+   "start": 2677.51,
+   "text": "嗯。"
+  },
+  {
+   "start": 2679.08,
+   "text": "至少在操作上来讲，所有在当代数学当中所使用的那些概念呢，或者说那些点子那些想法，那些乱七八糟玩意呢，它都是可以被定义的。"
+  },
+  {
+   "start": 2690.86,
+   "text": "啊，那里面的所有的这些观念，所有的。"
+  },
+  {
+   "start": 2693.77,
+   "text": "人脑子想出来的那些概念啊。"
+  },
+  {
+   "start": 2696.65,
+   "text": "术语啊什那些东西。"
+  },
+  {
+   "start": 2698.47,
+   "text": "And there are mathematical properties derived in this."
+  },
+  {
+   "start": 2702.31,
+   "text": "xomatic system啊。"
+  },
+  {
+   "start": 2704.14,
+   "text": "并且呢。"
+  },
+  {
+   "start": 2713.29,
+   "text": "也类似的，就是他并且。"
+  },
+  {
+   "start": 2715.91,
+   "text": "那个。"
+  },
+  {
+   "start": 2717.16,
+   "text": "套。"
+  },
+  {
+   "start": 2720.04,
+   "text": "就是。"
+  },
+  {
+   "start": 2721.13,
+   "text": "所有这样。"
+  },
+  {
+   "start": 2722.99,
+   "text": "在这么一个公理化的体系当中，在这么公理体系里面推演出来的数学的属性呢。"
+  },
+  {
+   "start": 2732.71,
+   "text": "已经被展示出来了是吧？啊，也被定义的嘛，是这个意思啊，我这后面是省略了，can be defined，这里省略的can be defined。就意思就是说在这么一公理体系里面的那些数学属性。"
+  },
+  {
+   "start": 2745.16,
+   "text": "啊，那些数学的属性它也是可以被定义的。"
+  },
+  {
+   "start": 2748.33,
+   "text": "王来本。"
+  },
+  {
+   "start": 2753.03,
+   "text": "且就被展示出来的嘛，被展示出来的，就到底它是什么样的属性，它就被展示出来的，在经验当中被展示出来的。"
+  },
+  {
+   "start": 2760.17,
+   "text": "in this sense，在这个意义上。"
+  },
+  {
+   "start": 2762.6,
+   "text": "the extromatic set theory那宫里化的结合论呢 serves as a satisfactory foundation for the other branches of mathmatics."
+  },
+  {
+   "start": 2771.85,
+   "text": "在这个意义上呢那个。"
+  },
+  {
+   "start": 2774.41,
+   "text": "公理化的集合论坛，它就作为一个。"
+  },
+  {
+   "start": 2777.83,
+   "text": "令人满意的一个基础啊，可以为其他所有的数学分支做奠基的一个基础。"
+  },
+  {
+   "start": 2783.85,
+   "text": "我就就是。"
+  },
+  {
+   "start": 2785.45,
+   "text": "集合论就有个有个功能，就是。"
+  },
+  {
+   "start": 2788.71,
+   "text": "，我了看做什么样的。"
+  },
+  {
+   "start": 2790.6,
+   "text": "自然数模型实数模型，然后再把里面的公理都用集科论的方式表示出来。"
+  },
+  {
+   "start": 2796.49,
+   "text": "啊，都用集合的方式把它表示出来。"
+  },
+  {
+   "start": 2799.18,
+   "text": "用集合的方式把这些公理啊，把这些定理啊，把这些数学构造啊都表示出来了之后，看这个集合有没有矛盾，站得住站不住。"
+  },
+  {
+   "start": 2808.36,
+   "text": "对不对？他如果他妈的没矛盾，站得住，那就说明好，你这个你这个你这个公里就站得住，就或者说你能证明你是一直是真的或者怎么样的。"
+  },
+  {
+   "start": 2818.51,
+   "text": "那就可以用来为数学奠击啊。"
+  },
+  {
+   "start": 2821.67,
+   "text": "On other hand,那么另外一方面，we do not claim thatevery true fact about sets can be derived from the ex we present。但是我们并不宣称每一个关于集合的真的事实可以从。"
+  },
+  {
+   "start": 2835.88,
+   "text": "我们所给出的这些公里当中被派生出来。"
+  },
+  {
+   "start": 2839.75,
+   "text": "啊。"
+  },
+  {
+   "start": 2840.81,
+   "text": "The exromatic system is not complete in this sense."
+  },
+  {
+   "start": 2844.07,
+   "text": "就是说这个结合论的公理体系呢并不是在这个意义上是完备的。and we return to the discussion of the question of completeness in the last chapter."
+  },
+  {
+   "start": 2854.67,
+   "text": "并不是说我。"
+  },
+  {
+   "start": 2856.49,
+   "text": "每一个他的意思就是说我们给出的这个集合论的这个公理体系啊，或者说这些公理呢并不意味着就是说所有的真所有的数学当中的。"
+  },
+  {
+   "start": 2868.65,
+   "text": "真的事实。"
+  },
+  {
+   "start": 2870.22,
+   "text": "比如说什么。"
+  },
+  {
+   "start": 2871.91,
+   "text": "原来没。"
+  },
+  {
+   "start": 2872.84,
+   "text": "某某一个数学定理。"
+  },
+  {
+   "start": 2875.53,
+   "text": "都一定是可以从这个。"
+  },
+  {
+   "start": 2877.74,
+   "text": "比就如是你从最基本的数学公理，然后到他定理，到他引里什么这些乱七八糟的里面推出来的。"
+  },
+  {
+   "start": 2883.82,
+   "text": "没有啊。"
+  },
+  {
+   "start": 2885.64,
+   "text": "所以他并不是在这个意义上是完备的，在这个意义上讲，或者说他不是完备的。"
+  },
+  {
+   "start": 2890.15,
+   "text": "这功率体系并不是完备的，它并不能够涵盖一切的真命题，一切的数学真命题。"
+  },
+  {
+   "start": 2895.66,
+   "text": "那么对于完备性的这么一个讨论呢，他会在最后一章来进行。"
+  },
+  {
+   "start": 2900.97,
+   "text": "就贪得无厌嘛，贪得无厌。他它这个功率体系就相当于它玩游戏，你按照这个套路玩。"
+  },
+  {
+   "start": 2907.56,
+   "text": "你按照这个套路玩，你玩出来的肯定都是成就，都是都是这个游戏里面，反正都是这个好的剧情的都玩到了。但是不意味着你所有的。"
+  },
+  {
+   "start": 2916.81,
+   "text": "你要收集到的好的剧情，好的这个要素，你通过这种套路去玩，全能给它玩出来，对不对？你这个可以达到全。"
+  },
+  {
+   "start": 2924.2,
+   "text": "全全收藏全成就。"
+  },
+  {
+   "start": 2926.86,
+   "text": "没这种说法，对不对？"
+  },
+  {
+   "start": 2928.11,
+   "text": "他的意思就是说我们玩的这一招没办法给你搞成全全成就了。"
+  },
+  {
+   "start": 2932.97,
+   "text": "全卡牌收集不行的，但是可以让你他妈的这个杀上天梯榜前前十名那没问题。"
+  },
+  {
+   "start": 2939.75,
+   "text": "简单就就让你去理解啊。"
+  },
+  {
+   "start": 2942.83,
+   "text": "那么。"
+  },
+  {
+   "start": 2943.72,
+   "text": "那么第二节他就讨论这个属性。"
+  },
+  {
+   "start": 2946.22,
+   "text": "In the preing section, we introduced sets as collections of objects having some property in common."
+  },
+  {
+   "start": 2952.11,
+   "text": "在接下来的这一节呢，我们会。"
+  },
+  {
+   "start": 2955.15,
+   "text": "啊。"
+  },
+  {
+   "start": 2955.91,
+   "text": "把集合。"
+  },
+  {
+   "start": 2957.93,
+   "text": "把它什么introduce，把它。"
+  },
+  {
+   "start": 2960.62,
+   "text": "介绍进来，把它引入进来。"
+  },
+  {
+   "start": 2962.76,
+   "text": "把它当成是。"
+  },
+  {
+   "start": 2964.68,
+   "text": "在之前的啊说错了啊，在之前的那一节里面，我们已经把集合它作为。"
+  },
+  {
+   "start": 2970.15,
+   "text": "拥有。"
+  },
+  {
+   "start": 2971.31,
+   "text": "啊。"
+  },
+  {
+   "start": 2971.98,
+   "text": "共同的某种属性的一系列对象啊，那么？"
+  },
+  {
+   "start": 2976.65,
+   "text": "啊，这个这些对象所组成的一个系列啊，组成的一个一个集体，那么就是集合。"
+  },
+  {
+   "start": 2982.22,
+   "text": "那我 the notion ofper呃mi some呃。"
+  },
+  {
+   "start": 2986.22,
+   "text": "所以这个。"
+  },
+  {
+   "start": 2988.91,
+   "text": "主性呢这个这个概念呢它就需要一部分呢需要这个。"
+  },
+  {
+   "start": 2993.96,
+   "text": "需要mer应个值得啊需要值得进行分析啊。"
+  },
+  {
+   "start": 2998.92,
+   "text": "值得啊他这发言值得值得加以分析。"
+  },
+  {
+   "start": 3002.89,
+   "text": "那当然他有一个意思优点的意思。"
+  },
+  {
+   "start": 3004.97,
+   "text": "some properties commonlymonly。"
+  },
+  {
+   "start": 3007.08,
+   "text": "呃，Considerin everyday life are so vague that they can hardly be admitted in个 mathematical theory."
+  },
+  {
+   "start": 3014.31,
+   "text": "许多在日常生活当中啊普遍的被。"
+  },
+  {
+   "start": 3018.79,
+   "text": "呃，考虑到被被被。"
+  },
+  {
+   "start": 3021.03,
+   "text": "会被想起来的一些属性啊。"
+  },
+  {
+   "start": 3023.43,
+   "text": "啊，他。"
+  },
+  {
+   "start": 3024.2,
+   "text": "如此的模糊含混，以至于他们。"
+  },
+  {
+   "start": 3028.3,
+   "text": "很难在。"
+  },
+  {
+   "start": 3030.25,
+   "text": "数学理论中被承认，比如说屁股大。"
+  },
+  {
+   "start": 3033.61,
+   "text": "屁股大就没有办法被当成一个数学理论当中的一个一个属性来刻画数那个数学对象，对不对？"
+  },
+  {
+   "start": 3041.67,
+   "text": "来。"
+  },
+  {
+   "start": 3042.38,
+   "text": "来来建构数学集合。"
+  },
+  {
+   "start": 3044.2,
+   "text": "因为他太模糊了。"
+  },
+  {
+   "start": 3045.8,
+   "text": "屁股多大就大，对不对？"
+  },
+  {
+   "start": 3047.66,
+   "text": "啊，这个臀围和腰围占比的这不多大算大呀，对不对？"
+  },
+  {
+   "start": 3051.91,
+   "text": "不清楚呀。"
+  },
+  {
+   "start": 3053.1,
+   "text": "那么conside for example,那么举例而言，我们来考虑一下the set of all the great twentiethth centuryam Americanican nobles。"
+  },
+  {
+   "start": 3060.87,
+   "text": "那么考虑一下，就是说。"
+  },
+  {
+   "start": 3063.27,
+   "text": "啊，20世纪美国小说啊所有的美国小说，伟大的美国小说的一个集合。那么这这个什么什么叫他妈的伟大的美国小说？2世纪美伟大的美国小说。"
+  },
+  {
+   "start": 3075.31,
+   "text": "啊，这个这个很模糊，你知道吗？包括20纪，你那说说说这个作家出生在20世纪，他出生在。"
+  },
+  {
+   "start": 3081.99,
+   "text": "1899年算不算呢？"
+  },
+  {
+   "start": 3084.27,
+   "text": "对不对？"
+  },
+  {
+   "start": 3085.51,
+   "text": "不是？"
+  },
+  {
+   "start": 3087.08,
+   "text": "或者说他是割脐带的时候，是11900年。"
+  },
+  {
+   "start": 3090.99,
+   "text": "或者1901年什么什么什么，还是他那个什么。"
+  },
+  {
+   "start": 3094.63,
+   "text": "呃，喊出第一声，还是他从那个。"
+  },
+  {
+   "start": 3097.48,
+   "text": "这个铲道在划出来的一瞬间，到底怎么算，是不是这个都是很模糊的，是不是？"
+  },
+  {
+   "start": 3102.28,
+   "text": "Differentffer persons。"
+  },
+  {
+   "start": 3103.95,
+   "text": "呃， judgmentments as to what constitute a greater literary worker differ so much."
+  },
+  {
+   "start": 3109.96,
+   "text": "就是说在这个逼呢，他是个数学家，所以他水平不够高啊。"
+  },
+  {
+   "start": 3114.03,
+   "text": "他会说什么？因为这个什么伟大的文学作品啊，什么是一个伟大文学作品的？这个标准是很模糊的那我告诉你什么是20世纪的标准也很模糊，对不对？"
+  },
+  {
+   "start": 3125.0,
+   "text": "二世的标准也很模糊。"
+  },
+  {
+   "start": 3126.99,
+   "text": "时区的划分是不是？"
+  },
+  {
+   "start": 3129.0,
+   "text": "你他妈的那你说我们按照时区的划分，那你在这个时区的那个划分的那些那条线上面。"
+  },
+  {
+   "start": 3136.01,
+   "text": "然后说这个。"
+  },
+  {
+   "start": 3138.09,
+   "text": "这个到底这是几点，你这又很模糊，你知道吗？你是这个。"
+  },
+  {
+   "start": 3142.63,
+   "text": "对不对？你这个手机在这里是收到了那个信号的是。"
+  },
+  {
+   "start": 3147.05,
+   "text": "那边信号发出来的还是什么怎么，还是你显示屏上显示到还是人读取到这个时间数，算是这个这个时间本身的确定都是很很模糊的，是不是？"
+  },
+  {
+   "start": 3160.33,
+   "text": "那反正就是懂了这么意思了，就是说这种自然语言啊，日常语言当中所所描述这种属性的，它就是很含混的。"
+  },
+  {
+   "start": 3168.62,
+   "text": "there is no呃 generally accepted way how to decide whether given book is oris not an element of the set很难。所以呢就不存在一个普遍被接受的方式呃去决定。"
+  },
+  {
+   "start": 3180.87,
+   "text": "呃，一本。"
+  },
+  {
+   "start": 3182.41,
+   "text": "书它是还不是这个集合的这个要素啊。"
+  },
+  {
+   "start": 3186.51,
+   "text": "他到底是不是2世纪美国伟大小说，他妈的不能确定。"
+  },
+  {
+   "start": 3190.67,
+   "text": "for an even more startling example呃，更starling对妈更明明显的吧。"
+  },
+  {
+   "start": 3197.67,
+   "text": "带着啥。"
+  },
+  {
+   "start": 3198.95,
+   "text": "更令人吃惊的鲜亮的starling一个更鲜亮的一个例例子是。"
+  },
+  {
+   "start": 3204.59,
+   "text": "我们就考虑。"
+  },
+  {
+   "start": 3205.87,
+   "text": "s of those natural numbers, which could be written down in。"
+  },
+  {
+   "start": 3210.41,
+   "text": "对吧。"
+  },
+  {
+   "start": 3214.89,
+   "text": "这个怎么。"
+  },
+  {
+   "start": 3217.9,
+   "text": "notation。"
+  },
+  {
+   "start": 3219.43,
+   "text": "十进制啊。"
+  },
+  {
+   "start": 3221.42,
+   "text": "这个呀十进技术法。"
+  },
+  {
+   "start": 3223.4,
+   "text": "就是说。"
+  },
+  {
+   "start": 3224.71,
+   "text": "呃，考虑这么一个集合，就是所有自然数，它可以用十进制计数法写出来自然数。"
+  },
+  {
+   "start": 3231.21,
+   "text": "啊，那么。"
+  },
+  {
+   "start": 3232.68,
+   "text": "它加括号了，这类可以什么叫可以酷？我们意味着就是说someone could actually do it with paper and pencil，就是能够用纸和笔写下来的。"
+  },
+  {
+   "start": 3242.7,
+   "text": "对不对？"
+  },
+  {
+   "start": 3243.63,
+   "text": "Clearlylyze can be so written down，他说很明显的零可以写下来，但是他妈的其实零也写不下，你没有办法写一个完美的零，you understandstand你只能你那个铅笔划一圈，你用放大镜去看它那个也是裂开来的，是不是它甚至不能不能完美的在一个平面上。"
+  },
+  {
+   "start": 3261.0,
+   "text": "所以他这个这个是数学家，他没有什么哲学功底啊，不不管了，我们不是那么抠牛角尖的人。"
+  },
+  {
+   "start": 3267.37,
+   "text": "那是很明显，零是可以写下来，if numberumb n can be written down。"
+  },
+  {
+   "start": 3271.21,
+   "text": "Then surely numberumb。"
+  },
+  {
+   "start": 3272.91,
+   "text": "N plus one could be also be written，它这里就会有个矛盾了。"
+  },
+  {
+   "start": 3277.9,
+   "text": "懂了吧？如果一个数可以被写下来。"
+  },
+  {
+   "start": 3280.65,
+   "text": "那么。"
+  },
+  {
+   "start": 3281.45,
+   "text": "比这个数大一个大一，那也可以写下来，可以轻而易举写下来，那也无穷无尽了。"
+  },
+  {
+   "start": 3288.07,
+   "text": "啊，那么imagineothersomewhatfa writer。"
+  },
+  {
+   "start": 3291.47,
+   "text": "all the person capable，那你只要去想象另外一个写的更快。"
+  },
+  {
+   "start": 3295.72,
+   "text": "啊，某种。"
+  },
+  {
+   "start": 3296.65,
+   "text": "我怎么样，反正我swhat，他不管怎么样，他能够写得更快的一个一个人。"
+  },
+  {
+   "start": 3301.55,
+   "text": "或者说这么一个人，他能够。"
+  },
+  {
+   "start": 3304.3,
+   "text": "啊，写这么一个数，写的稍微快一点点，写的快一点点。这个人那只要N能够被写下来。比如说99999亿999亿的991次方。如果有一个人能把这个数写下来。"
+  },
+  {
+   "start": 3316.59,
+   "text": "那么比较大大一下大一点的一个人也能把它写下来。"
+  },
+  {
+   "start": 3320.68,
+   "text": "那么就会导致一切的数都能被写下来的。"
+  },
+  {
+   "start": 3323.56,
+   "text": "Therefore, by the familiar principle of."
+  },
+  {
+   "start": 3327.18,
+   "text": "那么通过一个。"
+  },
+  {
+   "start": 3328.97,
+   "text": "比较熟悉的这么一个。"
+  },
+  {
+   "start": 3332.62,
+   "text": "induction啊inductionever natural number通过归纳法了。"
+  },
+  {
+   "start": 3343.82,
+   "text": "这里翻译成什么好呢？"
+  },
+  {
+   "start": 3348.43,
+   "text": "通过归纳法呀，才就我们你这里翻译成归纳法了。"
+  },
+  {
+   "start": 3351.69,
+   "text": "通过归纳法的这个原理啊，当时用过粉白脸就是。"
+  },
+  {
+   "start": 3355.47,
+   "text": "大家所熟悉的归纳法的原理。那么每一个自然数都可以被写下来的，但是很明显是不对的，对不对？你如果一个超级大的数写你妈呀写死。"
+  },
+  {
+   "start": 3363.98,
+   "text": "把这也。"
+  },
+  {
+   "start": 3365.07,
+   "text": "planly observed to write down say。"
+  },
+  {
+   "start": 3368.49,
+   "text": "看这个。"
+  },
+  {
+   "start": 3369.64,
+   "text": "这个次方不知道怎么说啊。"
+  },
+  {
+   "start": 3372.27,
+   "text": "四方英语怎么说？"
+  },
+  {
+   "start": 3381.23,
+   "text": "四方的英语powerer。"
+  },
+  {
+   "start": 3382.95,
+   "text": "power power power。"
+  },
+  {
+   "start": 3385.0,
+   "text": "呃，N次方。"
+  },
+  {
+   "start": 3387.53,
+   "text": "N power n呢是这样说的吗？"
+  },
+  {
+   "start": 3392.3,
+   "text": "你看这个中中文互联网的吗？"
+  },
+  {
+   "start": 3395.15,
+   "text": "N次方英语怎么说？"
+  },
+  {
+   "start": 3397.19,
+   "text": "好，点错了，在网页里面。"
+  },
+  {
+   "start": 3399.66,
+   "text": "Ns power啊Ns power。"
+  },
+  {
+   "start": 3401.61,
+   "text": "power to the power of to the power of应该这样说。"
+  },
+  {
+   "start": 3405.45,
+   "text": "ten to the power of ten to the power of ten啊ten power ten power什么in。"
+  },
+  {
+   "start": 3410.51,
+   "text": "呃， chemical notationwo required to follow。"
+  },
+  {
+   "start": 3414.03,
+   "text": "one by完全写不下来了，他要要。"
+  },
+  {
+   "start": 3417.61,
+   "text": "连续写300年，这个这个傻逼，你真的去算这个东西吗？"
+  },
+  {
+   "start": 3421.77,
+   "text": "at rate of per second,如果你每秒钟写一个0，那是手财每秒钟写一个0。"
+  },
+  {
+   "start": 3426.99,
+   "text": "我如果写快一点，一秒钟写写10个零，我只要写30年。"
+  },
+  {
+   "start": 3432.43,
+   "text": "啊，什么差不多这么意思啊，就是那就很很荒谬了，对不对？你这样搞的话就很荒谬了。"
+  },
+  {
+   "start": 3437.8,
+   "text": "P is caused by the weak meaning of."
+  },
+  {
+   "start": 3440.84,
+   "text": "那么这个问题。"
+  },
+  {
+   "start": 3442.19,
+   "text": "他就是是。"
+  },
+  {
+   "start": 3444.01,
+   "text": "因为这个coded能够。"
+  },
+  {
+   "start": 3446.28,
+   "text": "啊，他这个情态动词嘛？"
+  },
+  {
+   "start": 3448.59,
+   "text": "啊，他这个情态情态动词。"
+  },
+  {
+   "start": 3451.72,
+   "text": "他这个。"
+  },
+  {
+   "start": 3454.38,
+   "text": "他的用法他的意也是比较含混的。"
+  },
+  {
+   "start": 3457.13,
+   "text": "就bo similarim difficult。那么要避免类似的这个困境呢，我们现在。"
+  },
+  {
+   "start": 3462.03,
+   "text": "啊。"
+  },
+  {
+   "start": 3463.66,
+   "text": "我们现在必须就是说非常清楚的描述我们用一个属性到底在。"
+  },
+  {
+   "start": 3468.75,
+   "text": "在意味着什么？"
+  },
+  {
+   "start": 3470.06,
+   "text": "啊，only clear."
+  },
+  {
+   "start": 3471.72,
+   "text": "呃，mathematic propertiesallow只有清楚明白。你看这里就是说分析哲学他喜欢的清楚明白来了，对？"
+  },
+  {
+   "start": 3478.7,
+   "text": "因为他是工作工作上的困难所导致的，没办法。"
+  },
+  {
+   "start": 3483.63,
+   "text": "啊。"
+  },
+  {
+   "start": 3484.81,
+   "text": "只有清楚明白的数学性的这些描述被允许啊，数学性的这些属性被描被允许。"
+  },
+  {
+   "start": 3490.92,
+   "text": "非常幸运的是，this properties are sufficient啊。"
+  },
+  {
+   "start": 3494.63,
+   "text": "非常幸运是这样的属性呢它是蛮多的，蛮充足的for for expression of all mathematical。"
+  },
+  {
+   "start": 3501.51,
+   "text": "呃，fax他足够。"
+  },
+  {
+   "start": 3503.75,
+   "text": "来表达基基本上所有的在这里哦就要加个引号了，基本上所有的数学试试都可以。"
+  },
+  {
+   "start": 3509.83,
+   "text": "都可以用这些清楚明白的数学属性来来来刻画啊。"
+  },
+  {
+   "start": 3515.53,
+   "text": "Our exposition in this section is formal."
+  },
+  {
+   "start": 3519.18,
+   "text": "那我们的这个推演啊。"
+  },
+  {
+   "start": 3520.97,
+   "text": "Its in trouble."
+  },
+  {
+   "start": 3522.7,
+   "text": "我们在这里这个。"
+  },
+  {
+   "start": 3524.55,
+   "text": "这个推理啊阐事啊。"
+  },
+  {
+   "start": 3526.89,
+   "text": "我们在在这一节里面，这些阐试不是非正式的readers who would like to see how this topic can be studied from a more。"
+  },
+  {
+   "start": 3535.56,
+   "text": "rigorous  rigorous , rigorous point of view cancon燥三 book on mathematicalthematic logic。"
+  },
+  {
+   "start": 3541.35,
+   "text": "就这果还要更严格的来讨论这个问题。上述问题的话，那你就可以看一些数学哲学，或者你看分析哲学一些书。"
+  },
+  {
+   "start": 3548.71,
+   "text": "嗯。"
+  },
+  {
+   "start": 3549.58,
+   "text": "他就会有一个更加严格的一个观点啊。"
+  },
+  {
+   "start": 3553.58,
+   "text": "用从一个更严格的观点当中来研究这个问题啊，这个这个话题可以更严格的去研究呃basic sale radical property ismembership property。那么最基本的一个。"
+  },
+  {
+   "start": 3567.18,
+   "text": "集合论的一个属性就是membership。"
+  },
+  {
+   "start": 3571.27,
+   "text": "啊，成员性啊就是它叫要素性。"
+  },
+  {
+   "start": 3574.63,
+   "text": "啊，什么属于什么这个。"
+  },
+  {
+   "start": 3576.84,
+   "text": "这这个是最基本的。"
+  },
+  {
+   "start": 3578.38,
+   "text": "因为。"
+  },
+  {
+   "start": 3579.15,
+   "text": "因为就是集合就被定义成，就是说他这个集合里面有。"
+  },
+  {
+   "start": 3583.63,
+   "text": "呃，一些他的成员啊，或者有他的这个要素了。所以他的最基本的属性就是membership。"
+  },
+  {
+   "start": 3590.15,
+   "text": "啊，你什么属性你都没有，但至少你有这个membership, you know."
+  },
+  {
+   "start": 3594.25,
+   "text": "啊，你有这个会员资格叫membership。"
+  },
+  {
+   "start": 3597.8,
+   "text": "什么属性都没有，至少你是这个。"
+  },
+  {
+   "start": 3599.85,
+   "text": "嗯。"
+  },
+  {
+   "start": 3600.49,
+   "text": "只要你有一个集合，你集合里面的东西都具有一个属性，就membership。it's a member of this。"
+  },
+  {
+   "start": 3606.54,
+   "text": "对不对？什么什么is a member of什么什么，which we dont denote by这个属于be to这么一个。"
+  },
+  {
+   "start": 3614.57,
+   "text": "这么一个这个标记，soX belong toY readX is an element of y orX is member of y orX belongs toY。"
+  },
+  {
+   "start": 3623.05,
+   "text": "The letters X andY in these expressions are。"
+  },
+  {
+   "start": 3626.76,
+   "text": "ri你看其实说集合论呢，它这这个思维和社会学是非常。"
+  },
+  {
+   "start": 3631.56,
+   "text": "非常非常紧密的。"
+  },
+  {
+   "start": 3633.55,
+   "text": "you望3。"
+  },
+  {
+   "start": 3638.15,
+   "text": "是非常紧密的。因为。"
+  },
+  {
+   "start": 3639.88,
+   "text": "是。"
+  },
+  {
+   "start": 3640.43,
+   "text": "因为这个。"
+  },
+  {
+   "start": 3641.77,
+   "text": "革命里面讨论的很重要的话题，也就是这个话题。"
+  },
+  {
+   "start": 3645.83,
+   "text": "装3。"
+  },
+  {
+   "start": 3651.02,
+   "text": "就是说无感机到底是不是。"
+  },
+  {
+   "start": 3653.13,
+   "text": "资产阶级社会的社会成员。"
+  },
+  {
+   "start": 3655.24,
+   "text": "没有。"
+  },
+  {
+   "start": 3656.43,
+   "text": "要塞。"
+  },
+  {
+   "start": 3662.03,
+   "text": "我希望大家在学结论的时候，不要忘记这个。"
+  },
+  {
+   "start": 3667.56,
+   "text": "就是说这个现代资本主义社会它里面的一个认同困境啊，认同困境。"
+  },
+  {
+   "start": 3672.43,
+   "text": "啊，认同困境。"
+  },
+  {
+   "start": 3675.79,
+   "text": "无感机归根结底在其中啊是。"
+  },
+  {
+   "start": 3680.55,
+   "text": "他没有足够的。"
+  },
+  {
+   "start": 3683.31,
+   "text": "哎呀。"
+  },
+  {
+   "start": 3684.23,
+   "text": "靠我掏耳屎，一边掏耳屎，一边讲什么革命理论。"
+  },
+  {
+   "start": 3688.07,
+   "text": "算不行。"
+  },
+  {
+   "start": 3695.47,
+   "text": "就说你在学习这些。"
+  },
+  {
+   "start": 3697.74,
+   "text": "这些工具性的东西的时候，呃，它虽然有很多行业的所谓客观中立的一些工具性假设。但是你要意识到。"
+  },
+  {
+   "start": 3706.15,
+   "text": "这样的东西并不是完全干净的。"
+  },
+  {
+   "start": 3708.94,
+   "text": "嗯。"
+  },
+  {
+   "start": 3710.35,
+   "text": "这种。"
+  },
+  {
+   "start": 3711.15,
+   "text": "完全这个标准化的这结构论内在都有很多资资资本主义的意时态。"
+  },
+  {
+   "start": 3716.17,
+   "text": "前设啊，但是并不因为它它就是大独草，不不也不是这个意思，它能用。好吧，那么就要继续看啊，就是说集合论有高阶版本，高级版本就是融合了结构主义辩证法的高级版本拉康的体系啊这种。"
+  },
+  {
+   "start": 3731.53,
+   "text": "他就讲究的是符号学发声学。"
+  },
+  {
+   "start": 3733.87,
+   "text": "那么这个这种集合论呢，它是没有符号学发声学的，他先给你预设好符号系统。"
+  },
+  {
+   "start": 3742.67,
+   "text": "预设好了这个从属性嘛。"
+  },
+  {
+   "start": 3744.59,
+   "text": "membership嘛。"
+  },
+  {
+   "start": 3746.06,
+   "text": "belong,belong belongers对不对？"
+  },
+  {
+   "start": 3755.18,
+   "text": "来，我们继续看吧啊继续看。"
+  },
+  {
+   "start": 3756.81,
+   "text": "那么。"
+  },
+  {
+   "start": 3758.35,
+   "text": "这个X和Y在这些在这些表表达式当中的这个X和Y呢。"
+  },
+  {
+   "start": 3764.33,
+   "text": "这个字母呢它们是变缘。"
+  },
+  {
+   "start": 3766.51,
+   "text": "variariables。"
+  },
+  {
+   "start": 3767.79,
+   "text": "然后they stand for这个deote，他们就是说他们代表，或者说他们。"
+  },
+  {
+   "start": 3772.91,
+   "text": "表示dnote就表示了。"
+  },
+  {
+   "start": 3775.56,
+   "text": "标记迹象。"
+  },
+  {
+   "start": 3777.64,
+   "text": "doteote上面不是有那个什么十进制技术法吗？"
+  },
+  {
+   "start": 3781.83,
+   "text": "啊，实践是技术法。"
+  },
+  {
+   "start": 3784.71,
+   "text": "这个。"
+  },
+  {
+   "start": 3786.95,
+   "text": "camo不对，deimal decimal notation notation就是记计术法记记的办法。"
+  },
+  {
+   "start": 3794.06,
+   "text": "啊，所以这里就是说这个他们代表或者他们就是记下来。"
+  },
+  {
+   "start": 3798.51,
+   "text": "记下來。"
+  },
+  {
+   "start": 3801.64,
+   "text": "那个。"
+  },
+  {
+   "start": 3802.76,
+   "text": "或者他们就是他们用来。"
+  },
+  {
+   "start": 3805.42,
+   "text": "标记那个unspecified。"
+  },
+  {
+   "start": 3808.94,
+   "text": "非特定的任意的集合。"
+  },
+  {
+   "start": 3812.01,
+   "text": "所以他们就是变缘啊，它就变缘。"
+  },
+  {
+   "start": 3814.67,
+   "text": "XY代表任意集合，不确定的是哪一个的集合。"
+  },
+  {
+   "start": 3819.63,
+   "text": "Abitory啊，然后。"
+  },
+  {
+   "start": 3821.32,
+   "text": "Thepro。"
+  },
+  {
+   "start": 3823.02,
+   "text": "是有五段的意思啊，在这里是任意的意思啊，任意的集合thepro。"
+  },
+  {
+   "start": 3828.75,
+   "text": "X belongs toY holds or does not hold depending on setsdenoted byX andY啊，到底这个X是不是属于Y。"
+  },
+  {
+   "start": 3838.95,
+   "text": "他能站得住，或者说他站不住，他完全取决于啊。"
+  },
+  {
+   "start": 3843.88,
+   "text": "这个X和Y它代表的是哪个集合啊？X和Y代表的是哪个集合denoted by。"
+  },
+  {
+   "start": 3850.44,
+   "text": "XY它记得是到底是哪个结有，所但是变缘不确定的。"
+  },
+  {
+   "start": 3853.93,
+   "text": "we sometimes sayX belongs toY is the property of X andY我们有的时候会说。"
+  },
+  {
+   "start": 3860.07,
+   "text": "X属于Y呢，它是一个。"
+  },
+  {
+   "start": 3862.95,
+   "text": "X的属性X和Y的属性啊，X和Y的属性。"
+  },
+  {
+   "start": 3866.6,
+   "text": "X除于Y就是X它有个属性，它它属于Y。"
+  },
+  {
+   "start": 3870.28,
+   "text": "是吧。"
+  },
+  {
+   "start": 3871.02,
+   "text": "我们也可以说就是Y有一个属性，就是说有一个X属于它。"
+  },
+  {
+   "start": 3875.34,
+   "text": "大致X和Y的一个属性啊。"
+  },
+  {
+   "start": 3877.9,
+   "text": "this reader is surely familiar。"
+  },
+  {
+   "start": 3881.29,
+   "text": "The reader is surely familiar with this informal way of speech from other branches of mathematics."
+  },
+  {
+   "start": 3887.27,
+   "text": "呃，这个读者呢。"
+  },
+  {
+   "start": 3889.8,
+   "text": "啊，对于这这样一种。"
+  },
+  {
+   "start": 3892.71,
+   "text": "非正式的。"
+  },
+  {
+   "start": 3894.25,
+   "text": "说法啊从其他。"
+  },
+  {
+   "start": 3897.16,
+   "text": "其他数学分支而来的这种非正式的这种说法呢是非常熟悉的非常熟悉的。"
+  },
+  {
+   "start": 3903.37,
+   "text": "For example。"
+  },
+  {
+   "start": 3904.46,
+   "text": "M is less thanN is the property ofMNN啊这种它。"
+  },
+  {
+   "start": 3909.03,
+   "text": "就说这是一种非正式说法。"
+  },
+  {
+   "start": 3911.75,
+   "text": "懂吗？这个we指的不是集合集合论家啊，这里的we指的就是普通人啊，一般的人一般的人有时候会说X属于Y是X和Y的属性，但这是是一个不正式的一种说法。"
+  },
+  {
+   "start": 3923.66,
+   "text": "啊，举个例子，比如说M小于N。"
+  },
+  {
+   "start": 3926.41,
+   "text": "它是一个M和N的一个属性。"
+  },
+  {
+   "start": 3928.59,
+   "text": "thelaM andN are variable是denotingunspecified numbers。"
+  },
+  {
+   "start": 3933.39,
+   "text": "那么M和N呢，它是。"
+  },
+  {
+   "start": 3936.07,
+   "text": "呃，用来。"
+  },
+  {
+   "start": 3937.71,
+   "text": "这个标记deote，或者说用来。"
+  },
+  {
+   "start": 3941.35,
+   "text": "不喜欢把这个顶do翻译成指指称，你知道吗？就翻译成什么比较好？"
+  },
+  {
+   "start": 3946.22,
+   "text": "标记啊标记我喜欢把它翻译成标记啊，标志指示或者表示翻译成表示，它是用来表示。"
+  },
+  {
+   "start": 3954.22,
+   "text": "这个。"
+  },
+  {
+   "start": 3955.21,
+   "text": "不确定的树的一些变缘。"
+  },
+  {
+   "start": 3957.55,
+   "text": "啊。"
+  },
+  {
+   "start": 3958.89,
+   "text": "someMNN have this property,有的M和N有这个属性啊，有的没有这个属性。比如说2。"
+  },
+  {
+   "start": 3967.21,
+   "text": "小于4，那所以二和四有这个属性，但是呢三和二就不具有这个属性。"
+  },
+  {
+   "start": 3971.79,
+   "text": "All other set theoretical properties can be stated in the term of."
+  },
+  {
+   "start": 3976.49,
+   "text": "呃，mebership with the help ofro。"
+  },
+  {
+   "start": 3979.79,
+   "text": "所有其他的。"
+  },
+  {
+   "start": 3982.06,
+   "text": "集合论的属性呢都可以。"
+  },
+  {
+   "start": 3984.94,
+   "text": "啊。"
+  },
+  {
+   "start": 3986.6,
+   "text": "都可以用这个。"
+  },
+  {
+   "start": 3988.62,
+   "text": "啊，用这个逻辑手段，在逻辑手段的帮助下，逻辑工具逻辑方式就形式逻辑的。"
+  },
+  {
+   "start": 3994.95,
+   "text": "啊。"
+  },
+  {
+   "start": 3995.82,
+   "text": "帮助一下或者梳理逻辑帮助持下。"
+  },
+  {
+   "start": 3998.15,
+   "text": "的。"
+  },
+  {
+   "start": 4000.46,
+   "text": "啊，然后通过什么通过这个。"
+  },
+  {
+   "start": 4004.23,
+   "text": "从属性membership来表达出来。"
+  },
+  {
+   "start": 4006.99,
+   "text": "啊，所有的机合论都是什么属于什么什么不属于什么什么属于什么，且什么属于什么。"
+  },
+  {
+   "start": 4012.94,
+   "text": "对吧他就是集合论里面的。"
+  },
+  {
+   "start": 4015.4,
+   "text": "可以说他这个基本除了其他的那些逻辑算算子之外，逻辑。"
+  },
+  {
+   "start": 4020.2,
+   "text": "逻辑的那些。"
+  },
+  {
+   "start": 4021.58,
+   "text": "如果那么并且。"
+  },
+  {
+   "start": 4024.78,
+   "text": "不是什么。"
+  },
+  {
+   "start": 4026.89,
+   "text": "除了逻辑算。"
+  },
+  {
+   "start": 4028.23,
+   "text": "除了逻辑算服之外，集合论里面只有一个算服。"
+  },
+  {
+   "start": 4031.69,
+   "text": "他就是属于。"
+  },
+  {
+   "start": 4033.32,
+   "text": "啊，就是这个membership，它是最基本的对吧？它就是说所有其他的结合论属性都可以。"
+  },
+  {
+   "start": 4039.31,
+   "text": "都可以。"
+  },
+  {
+   "start": 4040.65,
+   "text": "加那个这那逻辑算符只包括相同identity。"
+  },
+  {
+   "start": 4046.15,
+   "text": "然后呢，逻辑连接词。"
+  },
+  {
+   "start": 4049.07,
+   "text": "和逻辑量词就是它只包括数逻辑那几个基本的。"
+  },
+  {
+   "start": 4054.54,
+   "text": "同一性啊，还有就是说他才那个什么。"
+  },
+  {
+   "start": 4059.18,
+   "text": "就是其实只只要两个就行了，这个logical connects只要两个就行了。"
+  },
+  {
+   "start": 4065.51,
+   "text": "就是飞和并且，反正他任意两个可以推出其他的嘛。"
+  },
+  {
+   "start": 4069.77,
+   "text": "以及这个quifier。"
+  },
+  {
+   "start": 4071.88,
+   "text": "那并不是所有并不是每每就是说这个。"
+  },
+  {
+   "start": 4075.56,
+   "text": "逻辑连接词哪些可以推出哪些，你们自己可以去画个表啊，它可以推推推出来的。其实它就是一个。"
+  },
+  {
+   "start": 4082.79,
+   "text": "逻辑连接词的功能其实就是一个那个。"
+  },
+  {
+   "start": 4087.02,
+   "text": "就是一个。"
+  },
+  {
+   "start": 4088.55,
+   "text": "就是一个那个就是一个。"
+  },
+  {
+   "start": 4092.55,
+   "text": "就是个矩阵啊，逻辑连接词功能就是个矩阵。"
+  },
+  {
+   "start": 4096.97,
+   "text": "明白吧？就是个矩阵。"
+  },
+  {
+   "start": 4098.86,
+   "text": "啊。"
+  },
+  {
+   "start": 4101.0,
+   "text": "就是。"
+  },
+  {
+   "start": 4102.44,
+   "text": "就是个二进制矩阵。"
+  },
+  {
+   "start": 4104.65,
+   "text": "所谓逻辑连接词就是二进制矩阵。"
+  },
+  {
+   "start": 4107.4,
+   "text": "啊，二进制矩阵就是。"
+  },
+  {
+   "start": 4109.51,
+   "text": "就是A如果是一。"
+  },
+  {
+   "start": 4112.11,
+   "text": "就是110。"
+  },
+  {
+   "start": 4113.77,
+   "text": "呃，101什么1000100010就懂了吧，这是个二进制矩阵。"
+  },
+  {
+   "start": 4121.58,
+   "text": "他只有33元。"
+  },
+  {
+   "start": 4125.16,
+   "text": "三元数组的二进制矩阵，你这不给意思，你懂吗？"
+  },
+  {
+   "start": 4128.52,
+   "text": "然后和这个量词量词量词加同一同一率啊，这这这个identity叫相等。"
+  },
+  {
+   "start": 4134.41,
+   "text": "他只要这些逻辑符号。"
+  },
+  {
+   "start": 4136.59,
+   "text": "逻辑运算再加上一个。"
+  },
+  {
+   "start": 4139.08,
+   "text": "包含再加上一个membership，这个就是属约。"
+  },
+  {
+   "start": 4142.54,
+   "text": "他就他就能够推出所有的集合论的属性了。"
+  },
+  {
+   "start": 4145.99,
+   "text": "然后呢，weopen speak of one and same set in different contexts。"
+  },
+  {
+   "start": 4150.47,
+   "text": "texAnd find it convenient to denote it by different variables."
+  },
+  {
+   "start": 4155.02,
+   "text": "那么我们。"
+  },
+  {
+   "start": 4156.33,
+   "text": "我我们就是结合论家常会讨论一个。"
+  },
+  {
+   "start": 4159.85,
+   "text": "和同一个集合。"
+  },
+  {
+   "start": 4162.09,
+   "text": "但是在不同的语境下讨论一个同一个集合。"
+  },
+  {
+   "start": 4165.83,
+   "text": "然后发现啊。"
+  },
+  {
+   "start": 4168.81,
+   "text": "发现可以用不同的电源来来来指代它呃，来标记它。"
+  },
+  {
+   "start": 4173.19,
+   "text": "啊。"
+  },
+  {
+   "start": 4173.8,
+   "text": "就是用不同边缘来标记它。"
+  },
+  {
+   "start": 4175.72,
+   "text": "we used the identity sign.那么这种情况之下啊，我们就会用这个等于号来表明他们这两个。"
+  },
+  {
+   "start": 4184.27,
+   "text": "两个变体啊，这个翻译成变体啊，两个变缘了就是说两这两个变缘。"
+  },
+  {
+   "start": 4189.55,
+   "text": "啊，他实际上是。"
+  },
+  {
+   "start": 4193.32,
+   "text": "这个。"
+  },
+  {
+   "start": 4193.96,
+   "text": "variariables翻译成啥？"
+  },
+  {
+   "start": 4195.79,
+   "text": "我在这里翻译成变源不太好啊，它不是什么运算员啊。"
+  },
+  {
+   "start": 4199.95,
+   "text": "它不是变量，反正是花这本它就是就是。"
+  },
+  {
+   "start": 4203.31,
+   "text": "有的时候我们会用X表示这个，有的时候用Y表示这个。但是它其实是同一个，那我们就用等于号来表示啊，我们就用等于号来来标记它是同一个。so we write x equals to y if x is the same."
+  },
+  {
+   "start": 4218.76,
+   "text": "identical这个这个不能翻译成eals two啊， equals two可能要用三个横杠啊。"
+  },
+  {
+   "start": 4224.46,
+   "text": "不是不，这这这里要。"
+  },
+  {
+   "start": 4226.54,
+   "text": "我。"
+  },
+  {
+   "start": 4227.37,
+   "text": "what。"
+  },
+  {
+   "start": 4229.0,
+   "text": "不管这个可能就是说这个是标记问题啊，就是说X is identical withX啊，这个念这个这个等于号念成。"
+  },
+  {
+   "start": 4236.27,
+   "text": "他不是数学里面的那个相等号。"
+  },
+  {
+   "start": 4238.83,
+   "text": "啊，他就是等同号，这个应该是一个等同号。"
+  },
+  {
+   "start": 4242.6,
+   "text": "你就是说X。"
+  },
+  {
+   "start": 4243.85,
+   "text": "in identicalent with。"
+  },
+  {
+   "start": 4245.29,
+   "text": "Y啊ifXA is the same set asYXA identical withY or X也可以念成 equal equal t啊，不管了。"
+  },
+  {
+   "start": 4253.61,
+   "text": "呃，in the next example, we is some obvious facts about identity。那么下面举了一些例子啊，就是A。"
+  },
+  {
+   "start": 4260.23,
+   "text": "X等于X。"
+  },
+  {
+   "start": 4261.64,
+   "text": "啊，exident with这个是这个是。"
+  },
+  {
+   "start": 4264.87,
+   "text": "这个就是一个逻辑公式啊，不对同一同一律的，然后if。"
+  },
+  {
+   "start": 4268.71,
+   "text": "如果X等于Y，那么Y等于X啊，它就对称性了啊。"
+  },
+  {
+   "start": 4272.36,
+   "text": "FX就是它可传递性啊。"
+  },
+  {
+   "start": 4275.31,
+   "text": "反过来也是一样的啊，如果X和Y是相等的嘛，Y和X也相等的。"
+  },
+  {
+   "start": 4279.69,
+   "text": "啊，然后他可以。"
+  },
+  {
+   "start": 4281.0,
+   "text": "就可以可传，这是可传逆性，这对称性。"
+  },
+  {
+   "start": 4284.3,
+   "text": "啊，如果X等于YY等于Z，那么X等于Z啊。如果X等于YX属于属于Z，那么Y也属于Z啊。"
+  },
+  {
+   "start": 4292.3,
+   "text": "这个就是一个集合关系的。"
+  },
+  {
+   "start": 4294.28,
+   "text": "集合关系的一个也被传递过去了。"
+  },
+  {
+   "start": 4296.68,
+   "text": "啊，XOY是相等的。"
+  },
+  {
+   "start": 4298.79,
+   "text": "那么你写X属于Y，你就相当于X属于Z，相当于写Y也属于Z啊，都是一样的。"
+  },
+  {
+   "start": 4305.1,
+   "text": "这个都是用直观就行了，你都不用论证的嘛。这个你要证明他妈的就证个屁啊，我靠。"
+  },
+  {
+   "start": 4311.02,
+   "text": "如果X等于。"
+  },
+  {
+   "start": 4312.36,
+   "text": "能于玩那么。"
+  },
+  {
+   "start": 4313.61,
+   "text": "啊，这个不说了啊，一样的，就是把它倒过来一下，倒过来一下。如果有个东西属于它，那么。"
+  },
+  {
+   "start": 4318.44,
+   "text": "呃，有个东西会属于。"
+  },
+  {
+   "start": 4320.2,
+   "text": "他所等同的那个东西啊，。"
+  },
+  {
+   "start": 4323.05,
+   "text": "啊，这个logic connectives can be used to construct more complicated properties。"
+  },
+  {
+   "start": 4328.39,
+   "text": "呃，from simpler。"
+  },
+  {
+   "start": 4331.72,
+   "text": "呃，on。"
+  },
+  {
+   "start": 4332.94,
+   "text": "那个逻辑连接词呢可以被用来去构造更复杂的一些啊一些属性。"
+  },
+  {
+   "start": 4339.75,
+   "text": "啊，就是从那些简单的属性里面。"
+  },
+  {
+   "start": 4342.38,
+   "text": "来搞出一些更复杂的属性。"
+  },
+  {
+   "start": 4344.75,
+   "text": "Theyy are expressions likenta."
+  },
+  {
+   "start": 4347.56,
+   "text": "啊，什么什么and什么什么if什么什么hen什么什么and什么if and only if就是非什么什么，并且什么。如果则什么什么以及当前紧张什么什么。那么举个例子啊。"
+  },
+  {
+   "start": 4359.88,
+   "text": "呃，X属于Y或者Y属于Z is the property ofX andY。"
+  },
+  {
+   "start": 4364.36,
+   "text": "啊，举了个例子啊。"
+  },
+  {
+   "start": 4367.66,
+   "text": "它是xy的一个属性。"
+  },
+  {
+   "start": 4369.71,
+   "text": "然后。"
+  },
+  {
+   "start": 4372.01,
+   "text": "就是哦了，他就跟你讲这个哦了啊，用O来构造出一个结合论的一个属性啊。"
+  },
+  {
+   "start": 4379.72,
+   "text": "这个al是包不包含？"
+  },
+  {
+   "start": 4382.51,
+   "text": "包不包含？"
+  },
+  {
+   "start": 4383.75,
+   "text": "同时相等的。如果说。"
+  },
+  {
+   "start": 4385.74,
+   "text": "就他有的这个货，他是有的货他是包括他都成立的情况的。这个货不知道他包不包括啊。"
+  },
+  {
+   "start": 4394.25,
+   "text": "啊，那就看了看他有没有写清楚了。"
+  },
+  {
+   "start": 4396.87,
+   "text": "他有的版本上有没有？"
+  },
+  {
+   "start": 4398.73,
+   "text": "就说这个比如这个例子X属于Y或者Y属于X，那你包不包括X属于Y，且Y属于X，就是X等于Y那种情况。"
+  },
+  {
+   "start": 4408.75,
+   "text": "嗯。"
+  },
+  {
+   "start": 4410.95,
+   "text": "不管了，n这。"
+  },
+  {
+   "start": 4412.23,
+   "text": "那就并非X属于Ynot x belongs toYand notY belongs toX啊。"
+  },
+  {
+   "start": 4417.93,
+   "text": "呃，no哦一摸。"
+  },
+  {
+   "start": 4420.75,
+   "text": "ideio medical enlish。"
+  },
+  {
+   "start": 4423.34,
+   "text": "或者一个更。"
+  },
+  {
+   "start": 4424.87,
+   "text": "但是。"
+  },
+  {
+   "start": 4425.58,
+   "text": "A点麦更傻逼吗？"
+  },
+  {
+   "start": 4429.32,
+   "text": "更惯用啊更惯用的英语，或者用更惯用的英语方式，X is not an element of y andY is not an element of X.it also property of x."
+  },
+  {
+   "start": 4438.28,
+   "text": "andY。"
+  },
+  {
+   "start": 4439.18,
+   "text": "也是个。"
+  },
+  {
+   "start": 4440.46,
+   "text": "啊，也可以当成是xY的一个属性啊。"
+  },
+  {
+   "start": 4445.87,
+   "text": "就是Y不是X不是Y的要素，Y不是X的要素啊，这也可以。"
+  },
+  {
+   "start": 4451.69,
+   "text": "也可以被建构成为是XY的一个属性。ifX equals is equals toY thenX。"
+  },
+  {
+   "start": 4459.05,
+   "text": "belongs to z, if and only if y belongs toZ is the property。"
+  },
+  {
+   "start": 4463.24,
+   "text": "呃，of xY andZ。"
+  },
+  {
+   "start": 4466.28,
+   "text": "这个是这个是对的呀，对不对？"
+  },
+  {
+   "start": 4468.3,
+   "text": "这个只不过说把上面。"
+  },
+  {
+   "start": 4470.09,
+   "text": "啊。"
+  },
+  {
+   "start": 4471.59,
+   "text": "啊，就是把这句话啊。"
+  },
+  {
+   "start": 4473.87,
+   "text": "把这句话把这句话拿过来，就把这句话。"
+  },
+  {
+   "start": 4476.62,
+   "text": "那么点2.一里面这个D拿过来。"
+  },
+  {
+   "start": 4479.08,
+   "text": "这个这个这句话里面就包含了if then。"
+  },
+  {
+   "start": 4483.5,
+   "text": "if and only if他把它变成if and only if。"
+  },
+  {
+   "start": 4488.39,
+   "text": "这里只给了一个if then，他并没有说if and only if，对不对？"
+  },
+  {
+   "start": 4492.46,
+   "text": "他没有说这个反，如果说当前紧张的话，那就是右边可以推过来。"
+  },
+  {
+   "start": 4497.07,
+   "text": "就是说。"
+  },
+  {
+   "start": 4498.79,
+   "text": "啊。"
+  },
+  {
+   "start": 4499.85,
+   "text": "所以它是有问题的是吧？if and only if。"
+  },
+  {
+   "start": 4502.31,
+   "text": "不是不是不管了。"
+  },
+  {
+   "start": 4504.59,
+   "text": "当前紧张不是右边可以退股了，当前紧张意思就是说。"
+  },
+  {
+   "start": 4508.68,
+   "text": "呃。"
+  },
+  {
+   "start": 4510.57,
+   "text": "就是他可以推向他。如果他不成立的话，那么他也不成立。"
+  },
+  {
+   "start": 4515.24,
+   "text": "这是if and only if。"
+  },
+  {
+   "start": 4517.83,
+   "text": "如果他不成立的话，那么他也不成立。"
+  },
+  {
+   "start": 4520.65,
+   "text": "不管，这不这个不是说让你在这里研究这些命题到底是。"
+  },
+  {
+   "start": 4524.97,
+   "text": "他就是我来告诉你。"
+  },
+  {
+   "start": 4526.79,
+   "text": "加上逻辑连接词，再加上这个等于关系，它可以给出一些更复杂的一些啊。"
+  },
+  {
+   "start": 4534.38,
+   "text": "结合论的一个属性，X is not an element of XX不是X的要素啊。"
+  },
+  {
+   "start": 4540.23,
+   "text": "或者或者我们可以表示表示并非。"
+  },
+  {
+   "start": 4543.34,
+   "text": "X啊属于Xis the property of X。然后we writeX doesn't belong当 toY instead of分就是说。"
+  },
+  {
+   "start": 4550.86,
+   "text": "为了表技术的方式。"
+  },
+  {
+   "start": 4553.74,
+   "text": "直接把这个note把这个否定词啊。"
+  },
+  {
+   "start": 4556.84,
+   "text": "放到后面放到后面去啊，就是说。"
+  },
+  {
+   "start": 4560.23,
+   "text": "而不是写写并非X属于Y，而是直接是X不属于Y，然后X不等于Y。"
+  },
+  {
+   "start": 4567.79,
+   "text": "而不是写成并非X等于Y啊，也把这个否定词移到这个等号上面去。"
+  },
+  {
+   "start": 4573.0,
+   "text": "然后第三部分的quifierifies for all and for everyand there is there existsprovide additional logical means。"
+  },
+  {
+   "start": 4581.32,
+   "text": "那么。"
+  },
+  {
+   "start": 4582.31,
+   "text": "量词呢量词它就会提供啊。"
+  },
+  {
+   "start": 4586.15,
+   "text": "更进一步的逻辑含义啊。"
+  },
+  {
+   "start": 4588.2,
+   "text": "就是更多的逻辑含义。adition那额外的逻辑含义。"
+  },
+  {
+   "start": 4592.33,
+   "text": "就是量词就两个了，一个全程量词，还有一个就存在量词。"
+  },
+  {
+   "start": 4596.94,
+   "text": "那么mathematical practice。"
+  },
+  {
+   "start": 4599.5,
+   "text": "Shows that all mathematical facts can be expressed in the very restricted language we just described."
+  },
+  {
+   "start": 4606.03,
+   "text": "那么数学实践已经表明，所有的数学事实可以。"
+  },
+  {
+   "start": 4611.18,
+   "text": "也非常。"
+  },
+  {
+   "start": 4612.94,
+   "text": "严格的非常restricted，非常限定的一个语言，就是用数据逻辑来表达。"
+  },
+  {
+   "start": 4619.47,
+   "text": "啊，我们刚刚所描述的那种语言来表达，but that this language does not allow vague expressions like the one at the beginning of the section.但是这样一种语言的数逻辑语言并不允许那些。"
+  },
+  {
+   "start": 4633.8,
+   "text": "模糊的表表述就是模糊表述，就是我们正如这一节开头所提出的一些描模糊的那表述。比如说。"
+  },
+  {
+   "start": 4641.26,
+   "text": "能够啊哎不加。"
+  },
+  {
+   "start": 4643.4,
+   "text": "比如说什么什么。"
+  },
+  {
+   "start": 4645.03,
+   "text": "伟大的美国小说什么的屌东西。"
+  },
+  {
+   "start": 4648.33,
+   "text": "那么let us look at some examples of properties which involve。"
+  },
+  {
+   "start": 4652.55,
+   "text": "point然后我们举些例子，它包含这个量词的一些例子啊。"
+  },
+  {
+   "start": 4656.14,
+   "text": "然后说example举个例子，there exist Y belong to X啊。"
+  },
+  {
+   "start": 4660.59,
+   "text": "就是there exists why belong to x就存在Y属于。"
+  },
+  {
+   "start": 4665.0,
+   "text": "有存在Y属于X。"
+  },
+  {
+   "start": 4667.11,
+   "text": "forever X belongs to。"
+  },
+  {
+   "start": 4669.64,
+   "text": "我呃for every y belongs toX对于每一个属于。"
+  },
+  {
+   "start": 4674.35,
+   "text": "X的Y。"
+  },
+  {
+   "start": 4675.66,
+   "text": "都有一个Z啊，这个Z属于X。"
+  },
+  {
+   "start": 4679.18,
+   "text": "并且Z属于Y啊，他也是这种表达。"
+  },
+  {
+   "start": 4682.12,
+   "text": "there existZ."
+  },
+  {
+   "start": 4684.07,
+   "text": "呃， suchuch thaty belong toX andZ."
+  },
+  {
+   "start": 4686.86,
+   "text": "呃， does not belong toY啊。"
+  },
+  {
+   "start": 4689.19,
+   "text": "存在Z这个Z属于X，但是Z不属于Y啊。"
+  },
+  {
+   "start": 4693.55,
+   "text": "choose or facility of。"
+  },
+  {
+   "start": 4695.79,
+   "text": "Aob depend on the set他要继继续讨论这个东西呢，那么。"
+  },
+  {
+   "start": 4701.39,
+   "text": "诶。"
+  },
+  {
+   "start": 4702.54,
+   "text": "这一句啊。"
+  },
+  {
+   "start": 4704.07,
+   "text": "存在Y属于X。"
+  },
+  {
+   "start": 4707.69,
+   "text": "A的它的是真还是假？很明显。"
+  },
+  {
+   "start": 4711.34,
+   "text": "啊，它取决于。"
+  },
+  {
+   "start": 4713.35,
+   "text": "这个。"
+  },
+  {
+   "start": 4714.41,
+   "text": "由变缘X。"
+  },
+  {
+   "start": 4716.62,
+   "text": "做。"
+  },
+  {
+   "start": 4718.09,
+   "text": "标记的所标志所所所所所所指的这个集合完全取决于X。"
+  },
+  {
+   "start": 4724.81,
+   "text": "完全取决X就取决于这个X到底里面有没有Y了。"
+  },
+  {
+   "start": 4728.11,
+   "text": "啊，这句话到是对还是错？其实归根这里取决于X里面到底有没有Y。"
+  },
+  {
+   "start": 4733.42,
+   "text": "For example, if X is set of all Americanan president after。"
+  },
+  {
+   "start": 4737.51,
+   "text": "呃，seventeen eighty nine对，seventeen eighty nine."
+  },
+  {
+   "start": 4741.13,
+   "text": "就如果X是一个所有美国总统1789年之后，美国总统的一个集合。"
+  },
+  {
+   "start": 4747.27,
+   "text": "嗯。"
+  },
+  {
+   "start": 4748.17,
+   "text": "那么A就是错的了。"
+  },
+  {
+   "start": 4750.15,
+   "text": "很明显你们A没有Y呀，A里面不存在Y了，是吧？"
+  },
+  {
+   "start": 4756.62,
+   "text": "这个这这个。"
+  },
+  {
+   "start": 4758.15,
+   "text": "就是。"
+  },
+  {
+   "start": 4759.69,
+   "text": "啊，1789年之前啊，就还存在啊，there exist why belongs to X就是很明显的，因为这人都死了，是不是是这个意思吧？我对。"
+  },
+  {
+   "start": 4768.55,
+   "text": "他的意思就是A就很明显，你找不到一个。"
+  },
+  {
+   "start": 4771.85,
+   "text": "这个这个这个是个空集合，他的意思就是这是个空集合。"
+  },
+  {
+   "start": 4775.18,
+   "text": "gennderally，但是这个是个是个数学家不聪明的嘛，数学家不是特别聪明。那我说这个集合里面是一些人的名字或这些人的历史，历史上的这些人，作为一个死人或者共同体想象当中的。"
+  },
+  {
+   "start": 4785.77,
+   "text": "共同体回忆当中的这些人记录下来这些人。"
+  },
+  {
+   "start": 4789.96,
+   "text": "generallyA is true if x has some element and false if x is empty啊，就如果这个X。"
+  },
+  {
+   "start": 4796.75,
+   "text": "啊。"
+  },
+  {
+   "start": 4799.53,
+   "text": "如果这个X它是个空集合的话，它就完全就错了。如果它这个X它是不是空集，那这个A。"
+  },
+  {
+   "start": 4808.01,
+   "text": "你。"
+  },
+  {
+   "start": 4808.87,
+   "text": "存在就是它里面有要素，这个玩因为这个Y它是个变源，它不特指的不特定的。"
+  },
+  {
+   "start": 4815.08,
+   "text": "不特定的。"
+  },
+  {
+   "start": 4816.46,
+   "text": "啊，所以只要这个X里面不这个X不是空极，那么都可以说这个A是对的，都可以说它是对的，反正至少它是可以是对的。"
+  },
+  {
+   "start": 4823.66,
+   "text": "他是对的。"
+  },
+  {
+   "start": 4825.1,
+   "text": "因为你没有对Y进行进一步的刻画，明白吗？there existsY belongs toX。"
+  },
+  {
+   "start": 4829.83,
+   "text": "只要这个Xis not empty set，只要它不是一个空集。"
+  },
+  {
+   "start": 4834.03,
+   "text": "那么。"
+  },
+  {
+   "start": 4834.86,
+   "text": "就可以说A是对的，因为你没有对Y进行进一步的描述。如果你对Y进行进一步的描述，那你就说那我们看看到底X里面有没有具体的哪哪种Y。"
+  },
+  {
+   "start": 4844.84,
+   "text": "那如果没有对Y进行进一步描述，只要这个X不是一个空集，只要这里逗号X is not."
+  },
+  {
+   "start": 4851.43,
+   "text": "an empty set.那么这句话就永远是对的，因为你没有说Y到底是啥，Y，只要是任意一个什么狗屁玩意就行了。"
+  },
+  {
+   "start": 4859.56,
+   "text": "没什吗？我只要是认一个什么狗屁东西就可以了。"
+  },
+  {
+   "start": 4864.62,
+   "text": "然后we say thatA is the property of x that。"
+  },
+  {
+   "start": 4867.95,
+   "text": "哦 thatA depends on the parametermeter X啊，我们就会说。"
+  },
+  {
+   "start": 4873.42,
+   "text": "呃。"
+  },
+  {
+   "start": 4874.51,
+   "text": "A是一个。"
+  },
+  {
+   "start": 4876.75,
+   "text": "呃，X的一个属性，或者我们说A取决于。"
+  },
+  {
+   "start": 4881.48,
+   "text": "这个X的parmeter。"
+  },
+  {
+   "start": 4883.82,
+   "text": "徐，他啥橘他在这个。"
+  },
+  {
+   "start": 4886.15,
+   "text": "又翻译成什么？"
+  },
+  {
+   "start": 4887.72,
+   "text": "学它的参数啊。"
+  },
+  {
+   "start": 4890.41,
+   "text": "取它的范围。"
+  },
+  {
+   "start": 4894.31,
+   "text": "变量啊，这里这里这牌没得。"
+  },
+  {
+   "start": 4897.45,
+   "text": "这par在这里翻译成变量啊。"
+  },
+  {
+   "start": 4900.14,
+   "text": "或尔摩斯就说诶。"
+  },
+  {
+   "start": 4901.51,
+   "text": "A。"
+  },
+  {
+   "start": 4903.02,
+   "text": "或者我我们就可以说这个A是X的一个属性，或者我们说A。"
+  },
+  {
+   "start": 4908.81,
+   "text": "取决于变量X。"
+  },
+  {
+   "start": 4911.53,
+   "text": "就说A这个这个命题啊，或者说这个A这么一个集合，whatever。"
+  },
+  {
+   "start": 4917.45,
+   "text": "A这么一个属性啊，A这个属性它取决于变量X。"
+  },
+  {
+   "start": 4922.63,
+   "text": "因为X决定了A的是真是假。"
+  },
+  {
+   "start": 4925.9,
+   "text": "如果X是空集，那它就是假。如果X不是空集，那它就是真。"
+  },
+  {
+   "start": 4929.87,
+   "text": "所以A这个这个属性。"
+  },
+  {
+   "start": 4932.14,
+   "text": "他就取决于这个。"
+  },
+  {
+   "start": 4933.83,
+   "text": "变量X。"
+  },
+  {
+   "start": 4935.15,
+   "text": "参数X啊取决于这翻译成参数比较好的。"
+  },
+  {
+   "start": 4938.09,
+   "text": "它就取决于参数Xsimularly。"
+  },
+  {
+   "start": 4940.94,
+   "text": "B is the property of x类似的B也是一个X的一个属性andC is the property of X andY."
+  },
+  {
+   "start": 4949.51,
+   "text": "然后C是X和Y的一个属性。因为C的话，它是取决于X和Y这两个。"
+  },
+  {
+   "start": 4956.36,
+   "text": "明白吧？"
+  },
+  {
+   "start": 4957.8,
+   "text": "啊。"
+  },
+  {
+   "start": 4958.95,
+   "text": "那B的话，它是就只取决于这个。"
+  },
+  {
+   "start": 4966.22,
+   "text": "嗯。"
+  },
+  {
+   "start": 4970.19,
+   "text": "B这个又只取决于X这一个，它这它是证明的嘛，。"
+  },
+  {
+   "start": 4976.94,
+   "text": "Notice also thatY is not a parameter in a since it does not make sense to inqui inqui whether a is true for some particular set one啊。"
+  },
+  {
+   "start": 4985.64,
+   "text": "我们要注意到，就是说why is not parameter in aY。"
+  },
+  {
+   "start": 4990.57,
+   "text": "并不是A里面的一个参数。"
+  },
+  {
+   "start": 4993.32,
+   "text": "因为你这里把Y换成其他的这个。"
+  },
+  {
+   "start": 4996.46,
+   "text": "什么狗屁玩意儿。"
+  },
+  {
+   "start": 4997.64,
+   "text": "就是你换个字母这这句话。"
+  },
+  {
+   "start": 5000.2,
+   "text": "并没有实质性影响，你明白吧？"
+  },
+  {
+   "start": 5002.7,
+   "text": "你换个字母。"
+  },
+  {
+   "start": 5005.42,
+   "text": "并没有直疑响。"
+  },
+  {
+   "start": 5006.99,
+   "text": "我不知道你们能不能理解啊，就是说。"
+  },
+  {
+   "start": 5009.19,
+   "text": "这ABC这三个东西都是用来干嘛？都是用来刻画一个集合的。"
+  },
+  {
+   "start": 5015.15,
+   "text": "都是用来刻画一个集合的。"
+  },
+  {
+   "start": 5019.11,
+   "text": "明白吗？它是用来刻画一个集合。"
+  },
+  {
+   "start": 5022.35,
+   "text": "刻画一堆要素的，或者说它是用来刻画一堆要素，刻画一个集合的。"
+  },
+  {
+   "start": 5028.01,
+   "text": "那如果我用A来进行一个刻画的话，那我刻画出来的是什么？"
+  },
+  {
+   "start": 5032.14,
+   "text": "刻画出来的就是一堆有要素的集合构成的集合。"
+  },
+  {
+   "start": 5037.55,
+   "text": "明白吧？"
+  },
+  {
+   "start": 5038.41,
+   "text": "我就是我这个东西，这A这句话最最终是用来描述这个X的。"
+  },
+  {
+   "start": 5044.17,
+   "text": "到底这个玩什么狗屁玩跟我没关系。"
+  },
+  {
+   "start": 5047.59,
+   "text": "明白吧？他所以A这句话只是用来限定X，或者只是用来描述X。"
+  },
+  {
+   "start": 5052.52,
+   "text": "就是说我会有一个集合，比如说you。"
+  },
+  {
+   "start": 5054.86,
+   "text": "又这个集合里面有一堆X1X2X3XX5X6X7。"
+  },
+  {
+   "start": 5061.19,
+   "text": "啊，这些X。"
+  },
+  {
+   "start": 5063.05,
+   "text": "他都有一个共同的一个属性，就是说。"
+  },
+  {
+   "start": 5065.42,
+   "text": "啊，他。"
+  },
+  {
+   "start": 5067.02,
+   "text": "这些X都有都有都有都有Y属于这个X到底这个Y比就说X里面有个YE。"
+  },
+  {
+   "start": 5073.51,
+   "text": "呃，X一里面有个Y，它或者它就反正只要里面有东西就行。"
+  },
+  {
+   "start": 5077.74,
+   "text": "啊，就是说就是。"
+  },
+  {
+   "start": 5079.85,
+   "text": "飞空。"
+  },
+  {
+   "start": 5080.87,
+   "text": "飞空的集合构成的集合。"
+  },
+  {
+   "start": 5083.88,
+   "text": "他的。"
+  },
+  {
+   "start": 5084.94,
+   "text": "里面的要素的共同点就是这句话A啊。"
+  },
+  {
+   "start": 5088.71,
+   "text": "非空集合。"
+  },
+  {
+   "start": 5090.41,
+   "text": "飞空集合的共同点。"
+  },
+  {
+   "start": 5094.19,
+   "text": "就是A啊，就是说他他有要素，就是他有要素。"
+  },
+  {
+   "start": 5098.63,
+   "text": "啊，所以这个A它是用来。"
+  },
+  {
+   "start": 5101.23,
+   "text": "刻画X的用来描述X的跟Y没什么关系。Y去你妈的啊。"
+  },
+  {
+   "start": 5105.87,
+   "text": "那么因为Y它只是一个符号用来标记用的懂吧？它只是一个符号，它没有指向什么呢，它也没有约束什么什么东西。"
+  },
+  {
+   "start": 5113.71,
+   "text": "他没有指向，也没有约束什么的。"
+  },
+  {
+   "start": 5116.07,
+   "text": "那么B也是的，B这句话里面同样。"
+  },
+  {
+   "start": 5118.92,
+   "text": "它只刻画了X啊，对于每一个就是说。"
+  },
+  {
+   "start": 5122.67,
+   "text": "我B这句话是用来刻画这个集合，你别看这个X写在后面，但实际上它是用来刻画这个X的。"
+  },
+  {
+   "start": 5129.26,
+   "text": "他就是说。"
+  },
+  {
+   "start": 5130.51,
+   "text": "我现在要要。"
+  },
+  {
+   "start": 5132.14,
+   "text": "要描述一堆集合，一堆X这些X是什么样的？就是说它的每一个要素。"
+  },
+  {
+   "start": 5139.02,
+   "text": "这些X的每一个要素就是说。"
+  },
+  {
+   "start": 5141.58,
+   "text": "假如有一个集合X，那么它的每一个要素必须。"
+  },
+  {
+   "start": 5144.91,
+   "text": "啊，必须是。"
+  },
+  {
+   "start": 5149.03,
+   "text": "地一句是这样的，它的每一个要素就是说如果。"
+  },
+  {
+   "start": 5152.52,
+   "text": "他有另外一个要素。"
+  },
+  {
+   "start": 5154.6,
+   "text": "它有某一个要素存在一个要素，属于X，那么这个要素就要属于Y。"
+  },
+  {
+   "start": 5160.91,
+   "text": "吗那么到底Y是什么角度，你他不管呢，因为他并没有刻画Y。"
+  },
+  {
+   "start": 5164.81,
+   "text": "他只是对X提出了一个要求。"
+  },
+  {
+   "start": 5166.99,
+   "text": "第二句话也是的，他对X提出了一个要求，就是说。"
+  },
+  {
+   "start": 5170.15,
+   "text": "你的每一个要素要要要满足X的每一个要素，Y要满足一个特性。就是说如果有Z。"
+  },
+  {
+   "start": 5177.9,
+   "text": "属于X，那么Z也得属于Y。"
+  },
+  {
+   "start": 5180.94,
+   "text": "懂了吗？这个这个这这。"
+  },
+  {
+   "start": 5182.83,
+   "text": "这个构造是很烦的，就比如说。"
+  },
+  {
+   "start": 5185.67,
+   "text": "呃。"
+  },
+  {
+   "start": 5186.6,
+   "text": "就是X，你把X想象成是一个大盒子，大盒子里面有很多小盒子，这些小盒子每一个小盒子就是就是歪了。"
+  },
+  {
+   "start": 5194.67,
+   "text": "每一个小盒子都是玩。"
+  },
+  {
+   "start": 5196.43,
+   "text": "那么他每一个小盒子要符合什么什么标准呢，就是说。"
+  },
+  {
+   "start": 5201.0,
+   "text": "呃，你这个大盒子里面的任何一个。"
+  },
+  {
+   "start": 5204.55,
+   "text": "另外的就存在。"
+  },
+  {
+   "start": 5206.67,
+   "text": "存在一个不需要每一个，只要你那边存在一个小盒子。"
+  },
+  {
+   "start": 5211.24,
+   "text": "这个小盒子它是大盒子的要素。"
+  },
+  {
+   "start": 5213.83,
+   "text": "它是整个大盒子要素，它同时也是每一个小盒子的要素。"
+  },
+  {
+   "start": 5219.37,
+   "text": "懂了吧？"
+  },
+  {
+   "start": 5220.07,
+   "text": "那么这个在逻辑上是不太可能的，对不对？"
+  },
+  {
+   "start": 5223.18,
+   "text": "就你要证明了证明了。"
+  },
+  {
+   "start": 5225.64,
+   "text": "明白？就是这个B也是对于这个X，对于这个大盒子大盒子。"
+  },
+  {
+   "start": 5230.51,
+   "text": "到底怎样的一个要求？"
+  },
+  {
+   "start": 5232.33,
+   "text": "所以他们会说这个B啊只只刻画了X，你明吗？"
+  },
+  {
+   "start": 5236.36,
+   "text": "这个这个B只约束了X啊。"
+  },
+  {
+   "start": 5239.85,
+   "text": "，然后这个C呢它既约束了X，也约束了Y啊。"
+  },
+  {
+   "start": 5243.5,
+   "text": "既约束了X，也约束了Y。"
+  },
+  {
+   "start": 5247.56,
+   "text": "然后他我们就看这边的，就是说。"
+  },
+  {
+   "start": 5250.54,
+   "text": "就说。"
+  },
+  {
+   "start": 5252.49,
+   "text": "就是就是A这个A这个属性呢，它并没有。"
+  },
+  {
+   "start": 5259.21,
+   "text": "does not make sense to inqui whether a is true for some particular seller.就是说你去探究A对于某个特定的Y是不是真的，它是没有意义的啊。"
+  },
+  {
+   "start": 5269.51,
+   "text": "然后we use letter why in the quantityifier only for convenience and could as well。"
+  },
+  {
+   "start": 5276.04,
+   "text": "saythere existW belongs toX。"
+  },
+  {
+   "start": 5279.82,
+   "text": "包含在量词里面的。"
+  },
+  {
+   "start": 5281.29,
+   "text": "它就是一个虚的，它这包含在量词里面的一个虚的一个一个调动。"
+  },
+  {
+   "start": 5287.53,
+   "text": "我们也可以不用Y这个字母，可以用W这个字母哦，there exist some elements of X。"
+  },
+  {
+   "start": 5293.07,
+   "text": "我们也可以直接用eles就行了。there existsome elements直接用some elements这个单词来代替Y就行了。"
+  },
+  {
+   "start": 5300.3,
+   "text": "simarlyB is not the property of y of z andC is not property of z啊。"
+  },
+  {
+   "start": 5305.07,
+   "text": "这个东西你都可以可以去。"
+  },
+  {
+   "start": 5306.86,
+   "text": "其实你可以去证明的对吧？就是ABC你都可以。"
+  },
+  {
+   "start": 5311.08,
+   "text": "当成习题去证明，就是说。"
+  },
+  {
+   "start": 5313.87,
+   "text": "就是证明Y可以是任意的一个东西，任意的一个集合。Y可以是任意集合，或者Y可以任意要素。"
+  },
+  {
+   "start": 5321.87,
+   "text": "就是Y本人，然后你可以反证，如果Y是一个特，如果对如果有一个东东西不是Y就你没有，你可以反正反正把把ABC这三个都证出来，其实没必要工作没必要做的。"
+  },
+  {
+   "start": 5333.03,
+   "text": "他就是这样定义的，明白吗？"
+  },
+  {
+   "start": 5335.31,
+   "text": "然后。"
+  },
+  {
+   "start": 5336.11,
+   "text": "al preciseces rules for determining呃 parameters of a given property can easily be formulated。"
+  },
+  {
+   "start": 5343.31,
+   "text": "呃，We rely on the reader's common sense and limit ourselves to."
+  },
+  {
+   "start": 5346.99,
+   "text": "one last examples啊。"
+  },
+  {
+   "start": 5348.62,
+   "text": "然后说。"
+  },
+  {
+   "start": 5349.39,
+   "text": "尽管。"
+  },
+  {
+   "start": 5350.57,
+   "text": "啊。"
+  },
+  {
+   "start": 5351.5,
+   "text": "要决定一个给定的属性，它到底。"
+  },
+  {
+   "start": 5355.11,
+   "text": "啊。"
+  },
+  {
+   "start": 5355.75,
+   "text": "是不是它的参数？"
+  },
+  {
+   "start": 5357.71,
+   "text": "啊。"
+  },
+  {
+   "start": 5358.95,
+   "text": "的那些精确的规则。"
+  },
+  {
+   "start": 5362.22,
+   "text": "可以很容易被表达出来。"
+  },
+  {
+   "start": 5364.68,
+   "text": "可以很容易被形式化的表述出来。"
+  },
+  {
+   "start": 5367.37,
+   "text": "我们还是。"
+  },
+  {
+   "start": 5369.0,
+   "text": "啊，要依靠读者的常识。"
+  },
+  {
+   "start": 5372.87,
+   "text": "并且把我们自己。"
+  },
+  {
+   "start": 5375.47,
+   "text": "and limit ourselves to one last example。我们只举最后一个例子啊，你就你来判断你来判断这种描述这种属性当中。"
+  },
+  {
+   "start": 5384.36,
+   "text": "它里面到底哪个是参数，哪些不是参数这个呃。"
+  },
+  {
+   "start": 5388.62,
+   "text": "这个。"
+  },
+  {
+   "start": 5389.83,
+   "text": "这个很容易很容易表述出来，很容易给他写出来。"
+  },
+  {
+   "start": 5393.16,
+   "text": "但是说这个工作我不做，我只举最后一个例子。"
+  },
+  {
+   "start": 5397.77,
+   "text": "啊，然后那个更多的是让你一个读者用你自己的常识，让你自己的common sense。"
+  },
+  {
+   "start": 5404.04,
+   "text": "读者的comon sense就常识，就是大家都有的通用的一个关能，通用的。"
+  },
+  {
+   "start": 5408.59,
+   "text": "通用的那个里。"
+  },
+  {
+   "start": 5409.71,
+   "text": "干s有有al sense有那基本的头脑。"
+  },
+  {
+   "start": 5412.91,
+   "text": "你自己去判断。"
+  },
+  {
+   "start": 5415.59,
+   "text": "让他给出一个例子，2.4例子。"
+  },
+  {
+   "start": 5418.06,
+   "text": "ABC三个例子是吧？然后这个。"
+  },
+  {
+   "start": 5420.36,
+   "text": "呃喂。"
+  },
+  {
+   "start": 5422.47,
+   "text": "beon丢 x。"
+  },
+  {
+   "start": 5424.68,
+   "text": "还是让你做习T啊。"
+  },
+  {
+   "start": 5427.37,
+   "text": "后hereA is the property of x andY在这里A是。"
+  },
+  {
+   "start": 5431.56,
+   "text": "这个xy的一个属性。"
+  },
+  {
+   "start": 5433.8,
+   "text": "it is true for some pairs of set XY and false for others。"
+  },
+  {
+   "start": 5438.31,
+   "text": "这个在这这里的话就是。"
+  },
+  {
+   "start": 5440.84,
+   "text": "这个就是。"
+  },
+  {
+   "start": 5442.19,
+   "text": "呃呵。"
+  },
+  {
+   "start": 5442.92,
+   "text": "Y和X。"
+  },
+  {
+   "start": 5445.32,
+   "text": "都是他的参数都是他的参数。"
+  },
+  {
+   "start": 5447.5,
+   "text": "因为当你这样说的时候。"
+  },
+  {
+   "start": 5449.42,
+   "text": "你不引入这个量词，直接说Y属于X。"
+  },
+  {
+   "start": 5453.48,
+   "text": "啊，Y属于X。"
+  },
+  {
+   "start": 5454.89,
+   "text": "只有。"
+  },
+  {
+   "start": 5455.98,
+   "text": "他是他他他用来约束的是。"
+  },
+  {
+   "start": 5459.53,
+   "text": "对子对不对？他用用来约束的是YX的对子。"
+  },
+  {
+   "start": 5463.37,
+   "text": "啊。"
+  },
+  {
+   "start": 5463.98,
+   "text": "啊，it is true for some pairs of size XY就是它用来约束是Y和X的集合对。"
+  },
+  {
+   "start": 5470.67,
+   "text": "集合Y和集合X一个集合，另一个集合组成了一个对子。"
+  },
+  {
+   "start": 5474.92,
+   "text": "他这两这两个这一对集合符合。"
+  },
+  {
+   "start": 5478.67,
+   "text": "符合。"
+  },
+  {
+   "start": 5480.17,
+   "text": "一个属于另一个这个关系。"
+  },
+  {
+   "start": 5482.54,
+   "text": "那么他才符合这个描述。"
+  },
+  {
+   "start": 5484.87,
+   "text": "所以它里面参数是两个，对不对？"
+  },
+  {
+   "start": 5487.24,
+   "text": "所以some pair saysXY and force for others，然后B，然后说there is why。"
+  },
+  {
+   "start": 5493.45,
+   "text": "belongs toX。"
+  },
+  {
+   "start": 5497.42,
+   "text": "这个B就是说就是说。"
+  },
+  {
+   "start": 5500.27,
+   "text": "啊，它只是X，这个就是前面讲的啊，就是这个了。the exists y就只不只不过把这个exist换成了is嘛啊。"
+  },
+  {
+   "start": 5509.03,
+   "text": "就是说。"
+  },
+  {
+   "start": 5510.89,
+   "text": "那么这个。"
+  },
+  {
+   "start": 5511.88,
+   "text": "就只是对于X的啊，它只有一个参数，这个参数就是X。"
+  },
+  {
+   "start": 5516.75,
+   "text": "只有一个参主，参住这。"
+  },
+  {
+   "start": 5518.76,
+   "text": "意思就是说他有他有要有要素啊有要素。"
+  },
+  {
+   "start": 5523.63,
+   "text": "只刻画了X啊，它有要素。"
+  },
+  {
+   "start": 5526.22,
+   "text": "你并没有刻画Y呀，刻刻画Y到底这里刻画什么Y呀，没有刻画什么Y。"
+  },
+  {
+   "start": 5531.24,
+   "text": "没有吧。"
+  },
+  {
+   "start": 5533.19,
+   "text": "这个东西只能用来刻画X啊。"
+  },
+  {
+   "start": 5536.71,
+   "text": "就是。"
+  },
+  {
+   "start": 5539.59,
+   "text": "B probably of x node byY while C has no payment那C是个没有要素。"
+  },
+  {
+   "start": 5544.59,
+   "text": "forever x, there is."
+  },
+  {
+   "start": 5546.67,
+   "text": "喂。"
+  },
+  {
+   "start": 5548.3,
+   "text": "对于每一个X而言。"
+  },
+  {
+   "start": 5551.05,
+   "text": "都有一个Y属于X。"
+  },
+  {
+   "start": 5556.07,
+   "text": "It therefore say is therefore either true or false。"
+  },
+  {
+   "start": 5561.71,
+   "text": "嗯。"
+  },
+  {
+   "start": 5564.07,
+   "text": "对于每一个X。"
+  },
+  {
+   "start": 5567.34,
+   "text": "因为这个量词我靠，这个there is y belongs toX。"
+  },
+  {
+   "start": 5572.43,
+   "text": "对于每这个。"
+  },
+  {
+   "start": 5575.75,
+   "text": "对于每一个X每一个什么样的X呢？对不对？他没有说清楚这什么样的X。"
+  },
+  {
+   "start": 5580.97,
+   "text": "都存在一个Y属于X。"
+  },
+  {
+   "start": 5585.64,
+   "text": "forever x there is."
+  },
+  {
+   "start": 5591.91,
+   "text": "这个就是两个量词堆叠啊。"
+  },
+  {
+   "start": 5594.99,
+   "text": "这个C这个东西写出来就是两个两个量词堆一点，明白吗？"
+  },
+  {
+   "start": 5600.78,
+   "text": "就是说你可不可以写成这个X逗号存在Y属于X逗号。"
+  },
+  {
+   "start": 5606.95,
+   "text": "就是C这个你如果学过术语逻辑的话，他就是写了两个量词，后面什么都没有写。"
+  },
+  {
+   "start": 5613.23,
+   "text": "所以它本身都都不能算是一个描述于呢。"
+  },
+  {
+   "start": 5616.23,
+   "text": "你明白吧？"
+  },
+  {
+   "start": 5618.35,
+   "text": "啊。"
+  },
+  {
+   "start": 5621.93,
+   "text": "他本身都。"
+  },
+  {
+   "start": 5624.2,
+   "text": "就是说你你要看到底它有没有参数，你你就要看它能不能写成一个一个一个数据逻辑表达式啊。"
+  },
+  {
+   "start": 5631.88,
+   "text": "数据逻辑表达式。"
+  },
+  {
+   "start": 5648.01,
+   "text": "明白吧？"
+  },
+  {
+   "start": 5652.49,
+   "text": "然后。"
+  },
+  {
+   "start": 5654.86,
+   "text": "therefore either the true false,it is in fact falsepro which have no parameters and aretherefo either true false。那么这样呢没有没有参数的这个。"
+  },
+  {
+   "start": 5667.02,
+   "text": "没有参数的这些属性呢。"
+  },
+  {
+   "start": 5669.45,
+   "text": "他们就。"
+  },
+  {
+   "start": 5670.54,
+   "text": "既不是真的，也不是假的，被叫做statements，就被表叫做statement表述。"
+  },
+  {
+   "start": 5677.64,
+   "text": "嗯。"
+  },
+  {
+   "start": 5678.7,
+   "text": "all mathematical sir arestate啊 truee statements。"
+  },
+  {
+   "start": 5682.99,
+   "text": "然后所有的数学。"
+  },
+  {
+   "start": 5686.57,
+   "text": "他就不取决于。"
+  },
+  {
+   "start": 5688.55,
+   "text": "不吃，就是这个东西的。"
+  },
+  {
+   "start": 5690.63,
+   "text": "没这个东西的真假不取决于X是怎么样，不取于Y怎么样。"
+  },
+  {
+   "start": 5710.67,
+   "text": "forever x there is."
+  },
+  {
+   "start": 5714.92,
+   "text": "这句话这个英语我操，我们不是英语国家的人，就看这个东西也很膈异，你知道吗？"
+  },
+  {
+   "start": 5720.17,
+   "text": "对于所有的X。"
+  },
+  {
+   "start": 5723.66,
+   "text": "there is y原 toX。"
+  },
+  {
+   "start": 5729.55,
+   "text": "我就是这句话你弄不懂，就是在约束这个X还在就是这句话好像就是说。"
+  },
+  {
+   "start": 5738.63,
+   "text": "哎呀，这这个话他妈的令人头疼，你知道为什么吗？因为我不知道是后面这个东西是用来描述这个X的，是不是用来描述这个X的，你吗？"
+  },
+  {
+   "start": 5748.3,
+   "text": "就是限制个X就是对于所有的。"
+  },
+  {
+   "start": 5751.88,
+   "text": "飞空。"
+  },
+  {
+   "start": 5753.35,
+   "text": "飞空集合X。"
+  },
+  {
+   "start": 5755.79,
+   "text": "就CC这个东西你完全就可以变成for every。"
+  },
+  {
+   "start": 5760.04,
+   "text": "empty setsfor everyun emptyty set。"
+  },
+  {
+   "start": 5764.39,
+   "text": "懂吗？so for every on empty set，然后面没得了。"
+  },
+  {
+   "start": 5769.96,
+   "text": "明白吧，forM。"
+  },
+  {
+   "start": 5773.35,
+   "text": "没有了，没话说了，就是C的话就是一句空话，就是每一个飞空集合。"
+  },
+  {
+   "start": 5780.01,
+   "text": "怎么了？"
+  },
+  {
+   "start": 5782.09,
+   "text": "或者说对于每一个集合。"
+  },
+  {
+   "start": 5785.1,
+   "text": "对于每一个。"
+  },
+  {
+   "start": 5787.05,
+   "text": "对于每一个某个东西。"
+  },
+  {
+   "start": 5789.64,
+   "text": "然后。"
+  },
+  {
+   "start": 5790.7,
+   "text": "他是飞空集合。"
+  },
+  {
+   "start": 5792.71,
+   "text": "这不是废话吗？你明白吗？"
+  },
+  {
+   "start": 5794.92,
+   "text": "就是每一个某个东西它是非空集合。"
+  },
+  {
+   "start": 5800.43,
+   "text": "然后怎么样呢？然后后面没有怎么样的，you knowthere is."
+  },
+  {
+   "start": 5804.11,
+   "text": "后面没有怎么样了没有怎么样了。"
+  },
+  {
+   "start": 5811.95,
+   "text": "所以他没有办法用来这个他这句话就是不能够他不取决于任何一个东西啊。"
+  },
+  {
+   "start": 5818.15,
+   "text": "他没有真没有假可言啊，没有真没有假可言。"
+  },
+  {
+   "start": 5824.97,
+   "text": "你举个例子，如果这里X是空级的话，如果X是空极的话。"
+  },
+  {
+   "start": 5829.16,
+   "text": "那么there is那这个。"
+  },
+  {
+   "start": 5832.07,
+   "text": "X空气的话，他就。"
+  },
+  {
+   "start": 5834.38,
+   "text": "他就它就不是for every x了，你明白吗？他就不能for那个空极就不含不包含在前面这个X里面。"
+  },
+  {
+   "start": 5841.83,
+   "text": "同不包含在前面这个X里面。那么说这句话，这句话对于。"
+  },
+  {
+   "start": 5847.27,
+   "text": "就是。"
+  },
+  {
+   "start": 5847.98,
+   "text": "就这句话就没有办法让X这个空极。"
+  },
+  {
+   "start": 5852.62,
+   "text": "明白吧？你如果举个例子就是说for every x there is y belongs toX。"
+  },
+  {
+   "start": 5857.55,
+   "text": "然后。"
+  },
+  {
+   "start": 5858.44,
+   "text": "诶，如果X是。"
+  },
+  {
+   "start": 5860.81,
+   "text": "比如说像B这种情况，你可以用。如果X是空集，那么B就是错。"
+  },
+  {
+   "start": 5866.6,
+   "text": "对不对？如果X不是空集，那么B就是对。"
+  },
+  {
+   "start": 5870.41,
+   "text": "他能判定他的是是对是错。"
+  },
+  {
+   "start": 5873.71,
+   "text": "也就是说，空集不具有这个属性。"
+  },
+  {
+   "start": 5876.65,
+   "text": "而飞空级具有这个属性。"
+  },
+  {
+   "start": 5879.66,
+   "text": "对吧B可以用来，所以说B它有一个参数就是X了。"
+  },
+  {
+   "start": 5883.82,
+   "text": "啊，就是X如果X是空级，那么这个就就可以说是X的一个属性呃，不是非空级。那么这这个B就是X的属性。如果它它是是空级的话，那这个B就不是它的一个属性。那么对这这句话呢，我操。"
+  },
+  {
+   "start": 5898.54,
+   "text": "你要如果B。"
+  },
+  {
+   "start": 5899.66,
+   "text": "是。"
+  },
+  {
+   "start": 5901.0,
+   "text": "如果这个这个X。"
+  },
+  {
+   "start": 5903.08,
+   "text": "是空级的话，那这个这句话跟他妈X有屁关系都没有？"
+  },
+  {
+   "start": 5907.37,
+   "text": "他就。"
+  },
+  {
+   "start": 5909.42,
+   "text": "他预先排除掉了。"
+  },
+  {
+   "start": 5911.53,
+   "text": "他就是那个那个那个空极就不在那个everryax里面，你明白？他预先把它排除掉了。"
+  },
+  {
+   "start": 5921.55,
+   "text": "啊，他预先把它排除掉了。"
+  },
+  {
+   "start": 5933.42,
+   "text": "然后你你反过来就说for every x，它如果说X是是一个是一个非空级，there is."
+  },
+  {
+   "start": 5942.54,
+   "text": "你又不能说他对，你知道吗？你又不能说他对，you understand for every X there is因为。"
+  },
+  {
+   "start": 5947.63,
+   "text": "如果X就是。"
+  },
+  {
+   "start": 5954.09,
+   "text": "哎呀，这个这。"
+  },
+  {
+   "start": 5955.79,
+   "text": "这个C怎么说呢？它只是个。"
+  },
+  {
+   "start": 5958.28,
+   "text": "whatever只是一个限定啊。"
+  },
+  {
+   "start": 5961.07,
+   "text": "如果X是。"
+  },
+  {
+   "start": 5962.99,
+   "text": "这里这这里是要算的。"
+  },
+  {
+   "start": 5974.63,
+   "text": "对于每一个飞空级。"
+  },
+  {
+   "start": 5979.72,
+   "text": "存在Y爱属于对于每一个空集存在Y爱属于空集。"
+  },
+  {
+   "start": 5985.07,
+   "text": "forever。"
+  },
+  {
+   "start": 5990.03,
+   "text": "如果他是空级的话。"
+  },
+  {
+   "start": 6004.46,
+   "text": "there他就他就不符合这个描述了。你这我会觉得C这个东西它会会出现这种状况forever X如果这里是。"
+  },
+  {
+   "start": 6014.57,
+   "text": "后面这句话就根本没法写出来哎。"
+  },
+  {
+   "start": 6017.45,
+   "text": "不管了不管了，玩这边。"
+  },
+  {
+   "start": 6019.47,
+   "text": "呃all mass,we sometimes wish to refer to an arbitrary onspec property.有的时候我们想要去援引一个任意的不确定的一个属性。we use."
+  },
+  {
+   "start": 6031.02,
+   "text": "包的。"
+  },
+  {
+   "start": 6032.11,
+   "text": "bolderface capitalital。"
+  },
+  {
+   "start": 6034.38,
+   "text": "呃，Letters to denote statements and properties and if convenient。"
+  },
+  {
+   "start": 6039.88,
+   "text": "list some or all of their pair。"
+  },
+  {
+   "start": 6042.99,
+   "text": "matters啊。"
+  },
+  {
+   "start": 6044.14,
+   "text": "就是说。"
+  },
+  {
+   "start": 6045.19,
+   "text": "我们有的时候如果想要我们会用这个加粗的字母啊。"
+  },
+  {
+   "start": 6050.86,
+   "text": "加粗的字母。"
+  },
+  {
+   "start": 6053.03,
+   "text": "而且是大写字母啊。"
+  },
+  {
+   "start": 6056.3,
+   "text": "加粗的首字母。"
+  },
+  {
+   "start": 6058.44,
+   "text": "boold face。"
+  },
+  {
+   "start": 6060.17,
+   "text": "初脸手字母所谓的face，我操翻译成什么？"
+  },
+  {
+   "start": 6064.14,
+   "text": "出体黑体啊。"
+  },
+  {
+   "start": 6065.83,
+   "text": "我们会用这个黑体首字母。"
+  },
+  {
+   "start": 6068.17,
+   "text": "来指示。"
+  },
+  {
+   "start": 6069.9,
+   "text": "一些statements and purposes。"
+  },
+  {
+   "start": 6074.38,
+   "text": "啊。"
+  },
+  {
+   "start": 6075.53,
+   "text": "只是一些属性或者说一些表表表达式啊表达式。"
+  },
+  {
+   "start": 6079.82,
+   "text": "啊，如果方便的话，我们会把某些或者它的所有的参数啊在括号里面都写出来。soAX stands for any purposes of the parameter parametermeter X。"
+  },
+  {
+   "start": 6093.07,
+   "text": "AX就代表着任何一个有参数X的一个属性。"
+  },
+  {
+   "start": 6097.55,
+   "text": "举个例子。"
+  },
+  {
+   "start": 6099.02,
+   "text": "AB啊或者C啊，甚至2.3里面的CAB。"
+  },
+  {
+   "start": 6104.94,
+   "text": "AB或者2.3里面的这个C啊。"
+  },
+  {
+   "start": 6108.14,
+   "text": "只要列出一个就行了，不是要全部列出来。"
+  },
+  {
+   "start": 6112.11,
+   "text": "呃。"
+  },
+  {
+   "start": 6114.25,
+   "text": "EXY is the property of problem."
+  },
+  {
+   "start": 6117.19,
+   "text": "meterter X andY比如说2.3里面的这个C这个例子。"
+  },
+  {
+   "start": 6121.42,
+   "text": "或者说。"
+  },
+  {
+   "start": 6122.63,
+   "text": "2.4里面的这个OA in example。"
+  },
+  {
+   "start": 6126.03,
+   "text": "关你破。"
+  },
+  {
+   "start": 6127.08,
+   "text": "啊，2.4里面A这个例子。"
+  },
+  {
+   "start": 6129.64,
+   "text": "对他这个，然后那个D。"
+  },
+  {
+   "start": 6132.65,
+   "text": "他是又举了第四个例子X。"
+  },
+  {
+   "start": 6136.33,
+   "text": "属于Y或者X等于Y，或者Y属于Xin general,PXY什么什么Z is a。"
+  },
+  {
+   "start": 6142.44,
+   "text": "Probody whose choose or facility depends on parameters XY."
+  },
+  {
+   "start": 6148.39,
+   "text": "They and possiblys others。"
+  },
+  {
+   "start": 6150.73,
+   "text": "一般来讲，然后PXY什么什么，它就是P这个这个表达式呢，它代表的是一个属性。"
+  },
+  {
+   "start": 6158.99,
+   "text": "那么它的真或假取决于它后面的参数啊。"
+  },
+  {
+   "start": 6163.21,
+   "text": "以及其他可能的参数。"
+  },
+  {
+   "start": 6165.1,
+   "text": "We said repeatedly that all塞."
+  },
+  {
+   "start": 6168.2,
+   "text": "relic properties can be expressed in our restricted language。我们反复强调，就是说所有的集合论的属性都可以用我们的这种。"
+  },
+  {
+   "start": 6178.31,
+   "text": "呃，被严格限制的这种语言来表达。"
+  },
+  {
+   "start": 6181.64,
+   "text": "他仅仅是由这个。"
+  },
+  {
+   "start": 6183.43,
+   "text": "呃。"
+  },
+  {
+   "start": 6185.74,
+   "text": "这个。"
+  },
+  {
+   "start": 6187.08,
+   "text": "这个。"
+  },
+  {
+   "start": 6187.95,
+   "text": "成员性就是membership，就属于啊属于的属性和逻辑的方式。"
+  },
+  {
+   "start": 6193.67,
+   "text": "和其他的那些逻逻辑运算方式啊，逻辑方法。"
+  },
+  {
+   "start": 6197.0,
+   "text": "所构成。"
+  },
+  {
+   "start": 6198.19,
+   "text": "无论如何，但是呢 as the呃 development persists and more and more complicated seriess arepro。那么由于。"
+  },
+  {
+   "start": 6206.41,
+   "text": "这个结合论越来越发展，然后越来越复杂的一些定理被提出被证明被给出啊。"
+  },
+  {
+   "start": 6213.64,
+   "text": "It is practical to game names to."
+  },
+  {
+   "start": 6216.07,
+   "text": "Vious。"
+  },
+  {
+   "start": 6217.13,
+   "text": "practical properties大家这可就是说去。"
+  },
+  {
+   "start": 6220.94,
+   "text": "为一些。"
+  },
+  {
+   "start": 6222.63,
+   "text": "各式各样的。"
+  },
+  {
+   "start": 6223.95,
+   "text": "啊，特个。"
+  },
+  {
+   "start": 6225.16,
+   "text": "特殊的特别的一些。"
+  },
+  {
+   "start": 6227.47,
+   "text": "一些属性呢。"
+  },
+  {
+   "start": 6229.48,
+   "text": "呃。"
+  },
+  {
+   "start": 6230.25,
+   "text": "给他命名。"
+  },
+  {
+   "start": 6231.5,
+   "text": "提供一个特殊的名字。"
+  },
+  {
+   "start": 6233.45,
+   "text": "啊，是。"
+  },
+  {
+   "start": 6234.7,
+   "text": "比较。"
+  },
+  {
+   "start": 6235.66,
+   "text": "是很很实际的就比较。"
+  },
+  {
+   "start": 6238.03,
+   "text": "很具有操作性啊，这个这个这是its practical，就是可可以这样做。"
+  },
+  {
+   "start": 6242.83,
+   "text": "it is也就是说to define new properties，也就是去去定义一些新的属性。"
+  },
+  {
+   "start": 6248.36,
+   "text": "A new symbol is then introduced definedian to denote the property in question."
+  },
+  {
+   "start": 6253.0,
+   "text": "就会有一个新的符号。"
+  },
+  {
+   "start": 6254.73,
+   "text": "被引入进来啊，被定义成。"
+  },
+  {
+   "start": 6257.23,
+   "text": "啊，去。"
+  },
+  {
+   "start": 6258.22,
+   "text": "被用来去。"
+  },
+  {
+   "start": 6259.69,
+   "text": "标记这么一个。"
+  },
+  {
+   "start": 6261.51,
+   "text": "啊，这相应的一个属性。we can view it as a short send."
+  },
+  {
+   "start": 6266.15,
+   "text": "嗯。"
+  },
+  {
+   "start": 6267.72,
+   "text": "for the explicit of formulation但就用来做一个什么？"
+  },
+  {
+   "start": 6272.27,
+   "text": "作为一个它的一个缩写。"
+  },
+  {
+   "start": 6274.47,
+   "text": "用来做缩写。"
+  },
+  {
+   "start": 6278.54,
+   "text": "horhand啊就是短手嘛，就是用来做手。"
+  },
+  {
+   "start": 6281.99,
+   "text": "为他的。"
+  },
+  {
+   "start": 6284.3,
+   "text": "就是。"
+  },
+  {
+   "start": 6284.91,
+   "text": "Explicit把它。"
+  },
+  {
+   "start": 6286.41,
+   "text": "他可以有个清晰这个表达，但是我们可以把。"
+  },
+  {
+   "start": 6289.58,
+   "text": "可以用一个新符号拿来做一个缩写，拿来做这个属性的一个缩写。"
+  },
+  {
+   "start": 6293.96,
+   "text": "他就举例子啊举例子就是说子级关系，the property of being a subsetid is defined by。"
+  },
+  {
+   "start": 6299.75,
+   "text": "啊，他就子级关系X。"
+  },
+  {
+   "start": 6302.06,
+   "text": "这个念叫什么？is a subset of y if and only if every element of x is an element of y啊。"
+  },
+  {
+   "start": 6309.1,
+   "text": "就如果X的所有要素都是Y的所有要素的话，那么它就它的自机X is subset of y。"
+  },
+  {
+   "start": 6315.5,
+   "text": "Is the property of X and Y, We can use it in more complicated formulations and whenever desirable replacer."
+  },
+  {
+   "start": 6323.95,
+   "text": "啊。"
+  },
+  {
+   "start": 6328.17,
+   "text": "就是说replace x is subject of y by its definition。"
+  },
+  {
+   "start": 6333.03,
+   "text": "就可以用来。"
+  },
+  {
+   "start": 6334.09,
+   "text": "用我们如。"
+  },
+  {
+   "start": 6335.43,
+   "text": "在那些更复杂的情况之下呢。"
+  },
+  {
+   "start": 6338.06,
+   "text": "我们。"
+  },
+  {
+   "start": 6339.08,
+   "text": "就。"
+  },
+  {
+   "start": 6339.72,
+   "text": "无论什么情况下，只要你想要，你都可以用它的定义来代替它。"
+  },
+  {
+   "start": 6344.39,
+   "text": "你都可以用它定义定义，就是说它的每一个要素都是Y的每X的每个要素都是Y的每一个要素。"
+  },
+  {
+   "start": 6351.02,
+   "text": "你可以用缩写，但是只要你要用你都可以用它的定义来来来来代代替代替这个缩写，把代把缩写都换又换回成它的定义了。for example,the explicitlic definition of。"
+  },
+  {
+   "start": 6362.63,
+   "text": "呃，ifX is subset of y and y subset of z， thenX is subset of z。"
+  },
+  {
+   "start": 6368.27,
+   "text": "啊，这个东西的它的清楚的定义就会说。"
+  },
+  {
+   "start": 6371.88,
+   "text": "啊，就是把它换一下吧。ifevery element of x is an element of y and呃every element of y is an element of z, thenever element of X is an element of the. It is clear that mathematics."
+  },
+  {
+   "start": 6385.32,
+   "text": "Without definitions would be possible, but exceedingly."
+  },
+  {
+   "start": 6390.03,
+   "text": "classmate classmate就比脚吗？"
+  },
+  {
+   "start": 6395.53,
+   "text": "笨拙。"
+  },
+  {
+   "start": 6398.22,
+   "text": "笨拙就不不好用，对吧？"
+  },
+  {
+   "start": 6400.43,
+   "text": "就很明显就是说数学可以不用定义。"
+  },
+  {
+   "start": 6405.07,
+   "text": "没有定义的数学是。"
+  },
+  {
+   "start": 6407.4,
+   "text": "不可能的，但是有点太笨拙了，就这个太笨拙了，把它写得这样简短，对不对？显得这样太笨拙了。"
+  },
+  {
+   "start": 6413.93,
+   "text": "for another type of definition。"
+  },
+  {
+   "start": 6415.69,
+   "text": "conside the propertyper pX。"
+  },
+  {
+   "start": 6419.05,
+   "text": "那么你要考虑到另外一种定义的方式。"
+  },
+  {
+   "start": 6421.67,
+   "text": "那么。"
+  },
+  {
+   "start": 6422.6,
+   "text": "考虑到那个pX这个属性啊，there existno why."
+  },
+  {
+   "start": 6429.96,
+   "text": "我问。"
+  },
+  {
+   "start": 6430.76,
+   "text": "另外一种定义另外一种定义我们考虑到另一种形式的定义的话。"
+  },
+  {
+   "start": 6435.24,
+   "text": "我不只要。"
+  },
+  {
+   "start": 6436.78,
+   "text": "考虑下数下述这个属性，就是说这个属性PX就是说啊。"
+  },
+  {
+   "start": 6443.21,
+   "text": "there exist no why,那么这个就空极了，这个就是写成写作空集，明白吗？这个PX就是空极了，X空极了。"
+  },
+  {
+   "start": 6450.57,
+   "text": "We provide in section three that."
+  },
+  {
+   "start": 6454.25,
+   "text": "这个这个属性就是说X没有要素了。"
+  },
+  {
+   "start": 6457.45,
+   "text": "X没有要素，没有没有一个要素。there areX no Y belongs toX."
+  },
+  {
+   "start": 6463.08,
+   "text": "也就说。"
+  },
+  {
+   "start": 6464.14,
+   "text": "啊，这。"
+  },
+  {
+   "start": 6465.39,
+   "text": "集合X里面没有Y，也就集合X里面没有。"
+  },
+  {
+   "start": 6468.75,
+   "text": "任意的一个Y就是。"
+  },
+  {
+   "start": 6471.34,
+   "text": "没有要素，GX里面没要素，这是一个属性。"
+  },
+  {
+   "start": 6474.6,
+   "text": "那么我们在第三节里面。"
+  },
+  {
+   "start": 6476.62,
+   "text": "会证明there exist assetex such that pX。"
+  },
+  {
+   "start": 6483.18,
+   "text": "就是说会证明存在一个集合。"
+  },
+  {
+   "start": 6485.48,
+   "text": "这个集合会使得这个px会使得这个属性成立。"
+  },
+  {
+   "start": 6489.83,
+   "text": "there existun set x with no elements就存在一个集合，它的这个集合是没有要素的。"
+  },
+  {
+   "start": 6495.69,
+   "text": "然后。"
+  },
+  {
+   "start": 6496.46,
+   "text": "在第三节里面也会证明there exist at most one set x such that pX it is。"
+  },
+  {
+   "start": 6503.98,
+   "text": "啊，就是说最多有一个。"
+  },
+  {
+   "start": 6507.88,
+   "text": "集合X它符合PX。"
+  },
+  {
+   "start": 6510.79,
+   "text": "啊，它具有PX的这个属现，也就是这唯一的这一个集合就是空集了，只有一个集合。也就是说，如果PX并且PX一撇，如果X满足P。"
+  },
+  {
+   "start": 6521.23,
+   "text": "啊，PX。"
+  },
+  {
+   "start": 6522.38,
+   "text": "啊。"
+  },
+  {
+   "start": 6523.11,
+   "text": "然后X一撇也满足这个pX的话，那么X和X一撇是同一个集合。"
+  },
+  {
+   "start": 6529.1,
+   "text": "如果集合X满足px集合一撇X。"
+  },
+  {
+   "start": 6532.68,
+   "text": "啊，也满足。"
+  },
+  {
+   "start": 6534.54,
+   "text": "X的话，这个X一撇。"
+  },
+  {
+   "start": 6537.13,
+   "text": "念做什么？"
+  },
+  {
+   "start": 6538.86,
+   "text": "这个。"
+  },
+  {
+   "start": 6563.18,
+   "text": "我这个。"
+  },
+  {
+   "start": 6564.55,
+   "text": "没文化。"
+  },
+  {
+   "start": 6573.99,
+   "text": "prime是吧？"
+  },
+  {
+   "start": 6575.56,
+   "text": "ど特。"
+  },
+  {
+   "start": 6579.02,
+   "text": "X prime。"
+  },
+  {
+   "start": 6580.43,
+   "text": "半念X prime。"
+  },
+  {
+   "start": 6584.52,
+   "text": "写号。"
+  },
+  {
+   "start": 6585.83,
+   "text": "X primedouble prime triple prime prime好了。"
+  },
+  {
+   "start": 6589.13,
+   "text": "X prime也满足P，那么这X和X prime就同一个啊。"
+  },
+  {
+   "start": 6593.07,
+   "text": "ifX has no elements and。"
+  },
+  {
+   "start": 6595.11,
+   "text": "那么它这个东西就可以给你把定义在复制粘贴进去，复制粘样。如果X没有要素，并且X prime也没有要素，那么XX prime是同一个。"
+  },
+  {
+   "start": 6607.75,
+   "text": "那么A和B一起就表示出了一个事实，就是说有一个独一无二的集合X。"
+  },
+  {
+   "start": 6614.79,
+   "text": "啊，他也他。"
+  },
+  {
+   "start": 6616.46,
+   "text": "只有这个独一无二的X这个集合，才有PX的这么一个属性。"
+  },
+  {
+   "start": 6620.75,
+   "text": "thewe can then give the set name，那么我们就可以。"
+  },
+  {
+   "start": 6624.17,
+   "text": "给他一个名字，他独一无二的嘛，给他一个名字。"
+  },
+  {
+   "start": 6627.08,
+   "text": "啊，这个名字就叫做empty set啊，empty set就空集 and use it in more complicated expressions。然后。"
+  },
+  {
+   "start": 6634.83,
+   "text": "在一个更复杂多的。"
+  },
+  {
+   "start": 6636.71,
+   "text": "表达。"
+  },
+  {
+   "start": 6637.55,
+   "text": "当中去使用它。"
+  },
+  {
+   "start": 6641.0,
+   "text": "然后the full minutes ofze。"
+  },
+  {
+   "start": 6644.11,
+   "text": "呃，，不是不是m set is subset of。"
+  },
+  {
+   "start": 6648.04,
+   "text": "嗯哼。"
+  },
+  {
+   "start": 6650.99,
+   "text": "所以他就是说。"
+  },
+  {
+   "start": 6652.17,
+   "text": "空级是Z的子集，它的完全的意义是the set x, which has no elements is the subset of z."
+  },
+  {
+   "start": 6661.16,
+   "text": "啊，他的意思就是说。"
+  },
+  {
+   "start": 6662.95,
+   "text": "没有要素的集合X是Z这个集合的字集。we occasionally refer toMT set as constantt defined by the propertyP啊。"
+  },
+  {
+   "start": 6672.87,
+   "text": "我们偶尔会指向。"
+  },
+  {
+   "start": 6676.27,
+   "text": "啊，我们偶偶尔会援引这个空集，它作为一个常量啊它作为一个常量。"
+  },
+  {
+   "start": 6682.06,
+   "text": "他就是被这个。"
+  },
+  {
+   "start": 6683.5,
+   "text": "P所定义的被这个属性P所定义的一个常量。"
+  },
+  {
+   "start": 6686.83,
+   "text": "A constantstant。"
+  },
+  {
+   "start": 6688.23,
+   "text": "一个常数一个不是常数的，就是常长东西的。"
+  },
+  {
+   "start": 6691.88,
+   "text": "长员，我操，因为你们是先。"
+  },
+  {
+   "start": 6694.95,
+   "text": "绝大部分人是先学这个先学先学数学再学。"
+  },
+  {
+   "start": 6700.3,
+   "text": "数理逻辑的。"
+  },
+  {
+   "start": 6701.9,
+   "text": "明白，所以你就会把constant翻译成常亮。"
+  },
+  {
+   "start": 6704.68,
+   "text": "vari翻译成变量。"
+  },
+  {
+   "start": 6707.27,
+   "text": "其实他就是一个他就是一个。"
+  },
+  {
+   "start": 6710.63,
+   "text": "它就是个不是计算了，它是个思辨的圆，思辨的一个单位，思辨的一个东西。"
+  },
+  {
+   "start": 6717.58,
+   "text": "我这里就跟一份一个。"
+  },
+  {
+   "start": 6720.23,
+   "text": "如果发现如果用。"
+  },
+  {
+   "start": 6721.8,
+   "text": "tager辩证法的方式来来描述constant就是一个很长者。"
+  },
+  {
+   "start": 6726.12,
+   "text": "一个很长者。"
+  },
+  {
+   "start": 6727.85,
+   "text": "啊vari这是一个可变者可变者。"
+  },
+  {
+   "start": 6731.79,
+   "text": "褶用褶啊，不要用量，他妈的他不是个量呀，我操。"
+  },
+  {
+   "start": 6736.23,
+   "text": "它这个运算运算的源，对不对？或者它是一个思考的源，它甚至不是算的。"
+  },
+  {
+   "start": 6741.87,
+   "text": "对不对？"
+  },
+  {
+   "start": 6742.76,
+   "text": "他这个思考的一个原。"
+  },
+  {
+   "start": 6746.89,
+   "text": "所以在这里翻译长源啊，他这个是长圆不不。"
+  },
+  {
+   "start": 6751.15,
+   "text": "变不变缘。"
+  },
+  {
+   "start": 6754.95,
+   "text": "那么我们就可以把它当成这个长长长长。"
+  },
+  {
+   "start": 6758.51,
+   "text": "一个不不变的东西啊。"
+  },
+  {
+   "start": 6761.9,
+   "text": "for our last example of a definition, consider the property Q XYZ of。"
+  },
+  {
+   "start": 6767.59,
+   "text": "呃。"
+  },
+  {
+   "start": 6768.46,
+   "text": "XYNZ啊，那么对于我们最后一个。"
+  },
+  {
+   "start": 6771.59,
+   "text": "关于一个定义的一个例子，我们最后举个例子就是我们考虑。"
+  },
+  {
+   "start": 6775.21,
+   "text": "一个。"
+  },
+  {
+   "start": 6776.27,
+   "text": "一个属性Q它有3个3个parmetersxYZ啊。"
+  },
+  {
+   "start": 6783.05,
+   "text": "它是xyz的一个属性。"
+  },
+  {
+   "start": 6785.0,
+   "text": "就是说forever you。"
+  },
+  {
+   "start": 6786.7,
+   "text": "U belong toZ if and only if."
+  },
+  {
+   "start": 6789.45,
+   "text": "you belong to x andU belongs toY。"
+  },
+  {
+   "start": 6792.71,
+   "text": "对于每一个you来讲。"
+  },
+  {
+   "start": 6795.24,
+   "text": "啊，you属于Z当前紧张。"
+  },
+  {
+   "start": 6798.63,
+   "text": "呃，又属于X，并且又属于Y。"
+  },
+  {
+   "start": 6802.57,
+   "text": "啊，也就是说这个U必须是X和Y的公共要素。那么。"
+  },
+  {
+   "start": 6807.85,
+   "text": "也就是说他这个意思就是说Z是这样一个Z是这样一个。"
+  },
+  {
+   "start": 6813.74,
+   "text": "Z是这样一个集合，它必须有一个自己的要素，会是另外两个集合的公共要素。"
+  },
+  {
+   "start": 6821.13,
+   "text": "怎么吧？"
+  },
+  {
+   "start": 6821.96,
+   "text": "那么X和Y是这样的一个集合X。"
+  },
+  {
+   "start": 6825.67,
+   "text": "X。"
+  },
+  {
+   "start": 6827.15,
+   "text": "需要和就是说。"
+  },
+  {
+   "start": 6829.0,
+   "text": "X要得和另外一个集合有一个公共要素。"
+  },
+  {
+   "start": 6834.54,
+   "text": "明白了吗？"
+  },
+  {
+   "start": 6835.79,
+   "text": "X得和另外一个集合有。"
+  },
+  {
+   "start": 6837.58,
+   "text": "而Z是它的每一个要素都是另外两个集合类公共要素。所以所以这个属性它刻画了三个集合，对不对？它描述了三个集合。"
+  },
+  {
+   "start": 6847.43,
+   "text": "描述了。"
+  },
+  {
+   "start": 6848.27,
+   "text": "其实他是描述了两种集合了。"
+  },
+  {
+   "start": 6851.24,
+   "text": "这在这里面来讲，X和Y是平等的了。某种意义上讲，you能。"
+  },
+  {
+   "start": 6855.88,
+   "text": "XY某种一养是平的。"
+  },
+  {
+   "start": 6857.9,
+   "text": "平等的Z和。"
+  },
+  {
+   "start": 6859.63,
+   "text": "XY是一类描述。"
+  },
+  {
+   "start": 6861.87,
+   "text": "Z是另外一类描述，但是xyZ在这个里面都被描述了。"
+  },
+  {
+   "start": 6866.19,
+   "text": "都被刻画了。"
+  },
+  {
+   "start": 6867.27,
+   "text": "是不是？"
+  },
+  {
+   "start": 6868.71,
+   "text": "xY就是说。"
+  },
+  {
+   "start": 6870.28,
+   "text": "啊，他妈了瓜子的。"
+  },
+  {
+   "start": 6872.55,
+   "text": "我有要素是另外一个集合的要素。"
+  },
+  {
+   "start": 6877.87,
+   "text": "或者甚至说是另外两个集合的要素，whatever。"
+  },
+  {
+   "start": 6880.81,
+   "text": "啊，是反正是他是。"
+  },
+  {
+   "start": 6882.79,
+   "text": "另外。"
+  },
+  {
+   "start": 6883.79,
+   "text": "结结合要素。"
+  },
+  {
+   "start": 6885.1,
+   "text": "就行了，反正他你反我的要素能够成为呃两个集合的公共要素，包括我在内的。"
+  },
+  {
+   "start": 6892.27,
+   "text": "另外一个集合的公共要素，那我就是X或者Y。"
+  },
+  {
+   "start": 6895.75,
+   "text": "那么内的话就是说我的所有的所有的要素都得是另外两个集合的公共要素。"
+  },
+  {
+   "start": 6901.93,
+   "text": "另外两个集合的公共要素。"
+  },
+  {
+   "start": 6905.58,
+   "text": "那我们这里要考虑到一句啊。"
+  },
+  {
+   "start": 6908.01,
+   "text": "然后呢within the next section that我们会在下一个下一节里面看到for every x and ythere is this such that的XY there。"
+  },
+  {
+   "start": 6919.02,
+   "text": "我们会看到A就是说。"
+  },
+  {
+   "start": 6920.84,
+   "text": "对于每一个xOY都会存在一个Z啊。"
+  },
+  {
+   "start": 6924.84,
+   "text": "满足Q满足这个。"
+  },
+  {
+   "start": 6927.37,
+   "text": "下一节下一节里面就会证明啊。"
+  },
+  {
+   "start": 6930.31,
+   "text": "就会证明对于每一个X对于任何一个Y来讲。"
+  },
+  {
+   "start": 6934.95,
+   "text": "都会存在一个Z。"
+  },
+  {
+   "start": 6937.16,
+   "text": "好。"
+  },
+  {
+   "start": 6939.27,
+   "text": "满足这个。"
+  },
+  {
+   "start": 6941.48,
+   "text": "xYZ。"
+  },
+  {
+   "start": 6942.6,
+   "text": "XYZ。"
+  },
+  {
+   "start": 6945.99,
+   "text": "xyZ。"
+  },
+  {
+   "start": 6950.31,
+   "text": "然后for every xny。"
+  },
+  {
+   "start": 6952.91,
+   "text": "嗯。"
+  },
+  {
+   "start": 6954.12,
+   "text": "这个东西还是蛮好证明的吧。"
+  },
+  {
+   "start": 6958.51,
+   "text": "还是蛮好之名的吧。"
+  },
+  {
+   "start": 6966.47,
+   "text": "で。"
+  },
+  {
+   "start": 6967.47,
+   "text": "Only and."
+  },
+  {
+   "start": 6972.3,
+   "text": "他下一集看到怎么证明了，不管了，他这个东西算是一个结合论的一个公理啊，集合论公理for every X and Y if这个我们来看一下吧，there is this such。"
+  },
+  {
+   "start": 6984.84,
+   "text": "嗯。"
+  },
+  {
+   "start": 7012.75,
+   "text": "就是说如就是说因为他这里是当前紧张呀。"
+  },
+  {
+   "start": 7016.43,
+   "text": "他如果举个例子啊，如果XY没有公共要素，没有公共要素的话。"
+  },
+  {
+   "start": 7024.39,
+   "text": "那么。"
+  },
+  {
+   "start": 7025.55,
+   "text": "前面就不成立啊，对不对？他就是他并不是说一定要他有对吗？它是当前紧当if and only if就是说只要他有的话。"
+  },
+  {
+   "start": 7033.93,
+   "text": "只要他有的话，就会有Z。"
+  },
+  {
+   "start": 7037.93,
+   "text": "明白吗？这句话的意思是说，只要。"
+  },
+  {
+   "start": 7040.36,
+   "text": "喂。"
+  },
+  {
+   "start": 7042.09,
+   "text": "当前几单Y和这有公共要素。那么。"
+  },
+  {
+   "start": 7045.96,
+   "text": "就存在一个Z。"
+  },
+  {
+   "start": 7047.63,
+   "text": "这个是可以证明的。"
+  },
+  {
+   "start": 7049.13,
+   "text": "你就能找你就能搞一个构造一个Z出来Z里面就反正都是XY的这个交集了。"
+  },
+  {
+   "start": 7056.14,
+   "text": "然后for every XYFQXYZandQXYZ1撇hen就说。"
+  },
+  {
+   "start": 7062.99,
+   "text": "那个。"
+  },
+  {
+   "start": 7064.11,
+   "text": "B的话，他的意思就是说。"
+  },
+  {
+   "start": 7066.86,
+   "text": "交集的唯一性，两个集合。如果它有交集，那个集那个交集就是只能是同一个交集，它不能得有两个交集，就这么意思啊。"
+  },
+  {
+   "start": 7075.53,
+   "text": "啊，forever X andY there exist at most one z."
+  },
+  {
+   "start": 7079.15,
+   "text": "such thatQXYZ啊。"
+  },
+  {
+   "start": 7081.55,
+   "text": "然后conditions A and B。"
+  },
+  {
+   "start": 7086.25,
+   "text": "which have to be proved whenever this type of definition is used guarantee that for every accident y, there is a unique set they such that Q XY."
+  },
+  {
+   "start": 7095.11,
+   "text": "就说A和B这两个条件。"
+  },
+  {
+   "start": 7098.19,
+   "text": "就是A保证了肯定有交。"
+  },
+  {
+   "start": 7100.43,
+   "text": "就是说。"
+  },
+  {
+   "start": 7101.55,
+   "text": "要么没交集，要么有交集嘛。如果有交集的话。"
+  },
+  {
+   "start": 7105.0,
+   "text": "他一定会这个叫就。"
+  },
+  {
+   "start": 7107.11,
+   "text": "就是。"
+  },
+  {
+   "start": 7107.85,
+   "text": "A保证了如果有公共元素，那么这个公共元素可以构成一个交集。"
+  },
+  {
+   "start": 7113.48,
+   "text": "他成为一个集子，对不对？"
+  },
+  {
+   "start": 7115.5,
+   "text": "啊，A就保证了。"
+  },
+  {
+   "start": 7117.03,
+   "text": "如果公共元素，那它就有要有交集，必保证的。如果他有交集，那就是只有一个交集，只有同一个交集。"
+  },
+  {
+   "start": 7123.66,
+   "text": "啊，所以呢A和B这两个条件在一起。"
+  },
+  {
+   "start": 7127.21,
+   "text": "啊，他保证了。"
+  },
+  {
+   "start": 7129.58,
+   "text": "对于每一个sY，他有一个。"
+  },
+  {
+   "start": 7131.79,
+   "text": "有一个独一无二的机子Z啊，来满足QXYZwe can then introduce a name C,那么我们就可以。"
+  },
+  {
+   "start": 7139.98,
+   "text": "啊。"
+  },
+  {
+   "start": 7140.81,
+   "text": "给他引入一个名字，也就是说。"
+  },
+  {
+   "start": 7142.83,
+   "text": "X交B啊啊X交呃X交Y啊A交B的就是我们。"
+  },
+  {
+   "start": 7147.5,
+   "text": "for this unit set啊就来。"
+  },
+  {
+   "start": 7150.35,
+   "text": "为这么一个独独特的这个Z这个集合给大家一个名字就是。"
+  },
+  {
+   "start": 7155.63,
+   "text": "哎，X交Y。"
+  },
+  {
+   "start": 7157.8,
+   "text": "啊，X15，然后andco。"
+  },
+  {
+   "start": 7160.49,
+   "text": "这个字intersection啊就是X and y intersectionction ofXX andY好你妈长啊，你懂我了？intersection。"
+  },
+  {
+   "start": 7169.0,
+   "text": "X intoY你妈的可不可以就这样简单念。"
+  },
+  {
+   "start": 7172.97,
+   "text": "简单案念。"
+  },
+  {
+   "start": 7174.51,
+   "text": "或者所以的话就是QXYthe intersection of x andY holds，所以它站得住，we refer to这个玩意 as。"
+  },
+  {
+   "start": 7182.86,
+   "text": "oppereration defined by the propertyq这个东西怎么念啊？intersection啊，interction啊就交集的。"
+  },
+  {
+   "start": 7191.69,
+   "text": "他就是这里逐层的给你定义了。"
+  },
+  {
+   "start": 7194.44,
+   "text": "啊，逐层的给你定义了集合论里面的一些基本的。他现在告诉你。"
+  },
+  {
+   "start": 7199.59,
+   "text": "嗯，我讲了两个小时吧。"
+  },
+  {
+   "start": 7201.93,
+   "text": "正好两个小时。"
+  },
+  {
+   "start": 7203.4,
+   "text": "不到到这里，他逐动给你定义到什么叫做属性啊，结合论的一些基本的基本的一些构造啊，什么叫属性，什么叫表述啊，什么什么什。"
+  },
+  {
+   "start": 7214.73,
+   "text": "啊，这东西。"
+  },
+  {
+   "start": 7216.39,
+   "text": "你说 stand。"
+  },
+  {
+   "start": 7217.55,
+   "text": "嗯。"
+  },
+  {
+   "start": 7219.24,
+   "text": "那我们今天就。"
+  },
+  {
+   "start": 7221.35,
+   "text": "就讲到这边啊，今天就讲到这里。"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T09:37:50.069Z",
+ "updated": "2026-12-29T12:25:52.792Z",
  "total": 222,
- "done": 0,
+ "done": 106,
  "failed": 0,
  "pipes": [
   {
@@ -9,504 +9,504 @@
    "date": "2024-03-10",
    "sources": "040+041",
    "rep": "041.【红色幻想乡】2024-3-10俄军与保守务实主义外交 去无声_1466261749_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 2,
    "date": "2024-05-03",
    "sources": "078+079",
    "rep": "078.【红色幻想乡】2024-5-3哈马斯法塔赫、机动与消耗_1530408823_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 3,
    "date": "2024-05-09",
    "sources": "082+083",
    "rep": "082.【红色幻想乡】2024-5-9胜利日_1539861434_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 4,
    "date": "2024-05-12",
    "sources": "085",
    "rep": "085.【红色幻想乡】2024-5-12第二次哈尔科夫 去无声_1543427821_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 5,
    "date": "2024-06-07",
    "sources": "099",
    "rep": "099.【红色幻想乡】2024-6-7IDF：真的假的，现在北伐？去无声_1575041486_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 6,
    "date": "2024-06-09",
    "sources": "102",
    "rep": "102.【红色幻想乡】2024-6-9特别读书回 去无声_1578606150_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 7,
    "date": "2024-06-14",
    "sources": "103+104",
    "rep": "104.【红色幻想乡】2024-6-14加利利投石机_核潜艇重返哈瓦那 去无声_1582619904_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 8,
    "date": "2024-07-14",
    "sources": "116",
    "rep": "116.【红色幻想乡】2024-7-14上播上播_1615584299_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 9,
    "date": "2024-07-24",
    "sources": "123+124",
    "rep": "123.【红色幻想乡】2024-7-24百京宣言 去无声_1626512880_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 10,
    "date": "2024-09-10",
    "sources": "152",
    "rep": "152.【红色幻想乡】2024-9-10去无声 做最优质的星际战士_25825708860_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 11,
    "date": "2024-10-17",
    "sources": "175",
    "rep": "175.【红色幻想乡】2024-10-17去无声 紧急上播_26345669805_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 12,
    "date": "2024-10-27",
    "sources": "184+185",
    "rep": "184.【红色幻想乡】2024-10-27实体的报复续！阿尔及利亚篇_26499088398_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 13,
    "date": "2024-11-01",
    "sources": "186+187",
    "rep": "186.【红色幻想乡】2024-11-1解读2025财年美军采购案_26575766038_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 14,
    "date": "2024-11-03",
    "sources": "188+189",
    "rep": "189.【红色幻想乡】2024-11-3去无声 德黑兰见闻录（实时）_26606898074_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 15,
    "date": "2024-11-05",
    "sources": "191",
    "rep": "191.【红色幻想乡】2024-11-5去无声 德黑兰见闻录（实时）_26636453659_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 16,
    "date": "2024-11-09",
    "sources": "192+193",
    "rep": "193.【红色幻想乡】2024-11-9请问是 德黑兰见闻录之观察与思考_26701532927_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 17,
    "date": "2024-11-14",
    "sources": "196+197",
    "rep": "196.【红色幻想乡】2024-11-14珠海航展专业日_26770015638_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 18,
    "date": "2024-12-27",
    "sources": "214+215",
    "rep": "215.【红色幻想乡B号机形态】2024-12-27下水！合集 · P2 没有去无声_27571847902_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 19,
    "date": "2025-04-03",
    "sources": "273+274",
    "rep": "274.【红色幻想乡B号机形态】2025-4-3 vvvv军力统计解析 · P2 没有去无声_29225783053_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 20,
    "date": "2025-04-20",
    "sources": "283+284",
    "rep": "284.【红色幻想乡B号机形态】2025-4-20去无声 欧洲智库看欧洲军工与俄军（续） · P2 没有去无声_29536030455_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 21,
    "date": "2025-05-25",
    "sources": "294+295",
    "rep": "295.【红色铁锤】2025-5-25 去无声 俄欧军工与日自伙食 · P2 没有去无声_30160455176_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 22,
    "date": "2025-06-01",
    "sources": "296+297",
    "rep": "297.【红色铁锤】2025年6月1日去无声 乌乌敌后破坏与乌乌军工动员 · P2 没有去无声_30281041598_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 23,
    "date": "2025-06-06",
    "sources": "298+299",
    "rep": "298.【红色铁锤】2025年6月6日去无声 每周美海军 俄乌伤亡阶段性统计 ZZZ · P1 去无声_30367288845_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 24,
    "date": "2025-06-08",
    "sources": "300",
    "rep": "300.【红色幻想乡B号机形态】2025年6月8日去无声 堂堂复活！_30404248710_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 25,
    "date": "2025-06-11",
    "sources": "301+302",
    "rep": "302.【红色幻想乡B号机形态】2025年6月11日去无声 第二岛链发生啥了？ · P2 没有去无声_30451105990_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 26,
    "date": "2025-06-14",
    "sources": "305+306",
    "rep": "306.【红色幻想乡B号机形态】2025年6月14日去无声 特拉维夫之夜 · P2 【红色幻想乡B号机形态】2025年6月14日 特拉维夫之夜_30484464247_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 27,
    "date": "2025-06-27",
    "sources": "311+312",
    "rep": "312.【红色幻想乡B号机形态】2025年6月27日去无声 1234 · P2 没有去无声_30741496409_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 28,
    "date": "2025-06-29",
    "sources": "313",
    "rep": "313.【红色幻想乡B号机形态】2025年6月29日去无声 俄军夏季大反攻_30771905745_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 29,
    "date": "2025-07-04",
    "sources": "314+315",
    "rep": "315.【红色幻想乡B号机形态】2025年7月4日去无声 俄军夏季大反攻 · P2 没有去无声_30859330914_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 30,
    "date": "2025-07-11",
    "sources": "318",
    "rep": "318.【红色幻想乡B号机形态】2025年7月11日去无声 军费案续续 菲律宾与美军_30997087957_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 31,
    "date": "2025-07-18",
    "sources": "321+322",
    "rep": "322.【红色幻想乡B号机形态】2025年7月18日去无声 本子 防务书 · P2 没有去无声_31140283495_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 32,
    "date": "2025-07-20",
    "sources": "325",
    "rep": "325.【红色幻想乡B号机形态】2025年7月20日 绝区零！2.1剧情_31184062099_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 33,
    "date": "2025-07-25",
    "sources": "326+327",
    "rep": "327.【红色幻想乡B号机形态】2025年7月25日 杂谈 · P2 没有去无声_31290754393_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 34,
    "date": "2025-07-27",
    "sources": "328+329",
    "rep": "329.【红色幻想乡B号机形态】2025年7月27日去无声 柬泰纸面战力与打满全场的俄军动员兵回忆 · P2 没有去无声_31334991849_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 35,
    "date": "2025-07-30",
    "sources": "330+331",
    "rep": "330.【红色幻想乡B号机形态】2025年7月30日 法法印太战略？与打满全场的俄军动员兵回忆 · P1 去无声_31396659646_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 36,
    "date": "2025-08-01",
    "sources": "332",
    "rep": "332.【红色幻想乡B号机形态】2025年8月1日 法法印太战略？八一快乐！_31445680852_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 37,
    "date": "2025-08-13",
    "sources": "336",
    "rep": "336.【红色幻想乡B号机形态】2025年8月13日法法印太战略下？ · P1 去无声_31683775603_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 38,
    "date": "2025-08-22",
    "sources": "340",
    "rep": "340.【红色幻想乡B号机形态】2025年8月22日 去无声_31905154749_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 39,
    "date": "2025-08-24",
    "sources": "341",
    "rep": "341.【红色幻想乡B号机形态】2025年8月24日去无声 将军的极尽哀荣_英国智库看双普会_31936874927_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 40,
    "date": "2025-08-31",
    "sources": "343",
    "rep": "343.【红色幻想乡B号机形态】2025年8月31日去无声 杂谈_32086691317_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 41,
    "date": "2025-09-07",
    "sources": "344",
    "rep": "344.【红色幻想乡B号机形态】2025年9月7日去无声 阅兵与外军反应 数风流人物_32247907551_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 42,
    "date": "2025-09-09",
    "sources": "345",
    "rep": "345.【红色幻想乡B号机形态】2025年9月9日去无声 IAF空袭多哈_32295157906_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 43,
    "date": "2025-09-12",
    "sources": "346",
    "rep": "346.【红色幻想乡B号机形态】2025年9月12日去无声 杂谈 枪手 IAF_32359058092_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 44,
    "date": "2025-09-13",
    "sources": "347",
    "rep": "347.【红色幻想乡B号机形态】2025年9月13日去无声 杂谈 ZZZ主线摸鱼直播！_32378849770_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 45,
    "date": "2025-09-14",
    "sources": "348",
    "rep": "348.【红色幻想乡B号机形态】2025年9月14日去无声 俄军迫击炮兵回忆录_32398837466_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 46,
    "date": "2025-09-23",
    "sources": "351",
    "rep": "351.【红色幻想乡B号机形态】2025年9月23日去无声 电弹起飞新未来——中美航母舰载机编队_32597345181_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 47,
    "date": "2025-09-26",
    "sources": "352",
    "rep": "352.【红色幻想乡B号机形态】2025年9月26日去无声 迫击炮兵回忆录 美军装甲载具战备率_32673629713_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 48,
    "date": "2025-09-28",
    "sources": "353",
    "rep": "353.【红色幻想乡B号机形态】2025年9月28日去无声 东大西大无人机_32722191279_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 49,
    "date": "2025-10-11",
    "sources": "358",
    "rep": "358.【红色幻想乡B号机形态】2025年10月11日去无声 美军炸药厂爆炸_33013303427_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 50,
    "date": "2025-10-13",
    "sources": "359",
    "rep": "359.【红色幻想乡B号机形态】2025年10月13日战地6主线 西方国家的朋友们做出回答！_33065141151_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 51,
    "date": "2025-10-24",
    "sources": "361",
    "rep": "361.红色幻想乡B号机形态2025-10-24去无声 加勒比海战云飘 澳大利亚有啥招_33379847908_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 52,
    "date": "2025-10-26",
    "sources": "362",
    "rep": "362.红色幻想乡B号机形态2025-10-26去无声 加勒比海战云飘 澳大利亚有啥招 纳垢美军_33442431929_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 53,
    "date": "2025-10-31",
    "sources": "363",
    "rep": "363.红色幻想乡B号机形态 2025-10-31去无声 加勒比海战云飘 我比洛马飞的高_33585038389_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 54,
    "date": "2025-11-02",
    "sources": "364",
    "rep": "364.红色幻想乡B号机形态2025-11-2去无声 我比洛马飞的高（续）_33657849580_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 55,
    "date": "2025-11-14",
    "sources": "368",
    "rep": "368.红色幻想乡B号机形态2025-11-14去无声 海陆空天新发展 风云变幻旧世界_34020199458_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 56,
    "date": "2025-11-20",
    "sources": "370",
    "rep": "370.红色幻想乡B号机形态2025-11-20去无声 新闻杂谈_34160051660_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 57,
    "date": "2025-11-21",
    "sources": "371",
    "rep": "371.红色幻想乡B号机形态2025-11-21去无声 大国动员史（1 美国篇）_34191050241_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 58,
    "date": "2025-11-23",
    "sources": "372",
    "rep": "372.红色幻想乡B号机形态2025-11-23去无声_34230829445_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 59,
    "date": "2025-11-28",
    "sources": "374",
    "rep": "374.红色幻想乡B号机形态2025-11-28去无声 日自弯弯法法美美军备展望以及乌乌谈判_34358562506_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 60,
    "date": "2025-11-30",
    "sources": "375",
    "rep": "375.红色幻想乡B号机形态2025-11-30去无声 弯弯美军展望以及委_34417215080_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 61,
    "date": "2025-12-05",
    "sources": "377",
    "rep": "377.红色幻想乡B号机形态2025-12-5去无声 展望强敌未来发展！（续）_34544354656_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 62,
    "date": "2025-12-07",
    "sources": "378",
    "rep": "378.红色幻想乡B号机形态2025-12-7去无声 展望强敌未来发展！（续）_34592591098_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 63,
    "date": "2025-12-10",
    "sources": "379",
    "rep": "379.红色幻想乡B号机形态2025-12-10去无声 海排长与 2025安全报告_34659830404_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 64,
    "date": "2025-12-12",
    "sources": "380",
    "rep": "380.红色幻想乡B号机形态2025-12-12去无声 2025安全报告 后续_34712847255_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 65,
    "date": "2025-12-17",
    "sources": "382",
    "rep": "382.红色幻想乡B号机形态2025-12-17去无声 展望强敌未来发展！_34840315130_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 66,
    "date": "2025-12-19",
    "sources": "383",
    "rep": "383.红色幻想乡B号机形态 2025-12-19去无声 展望强敌未来发展！_34860698991_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 67,
    "date": "2025-12-26",
    "sources": "386",
    "rep": "386.红色幻想乡B号机形态2025-12-26去无声 归来了集装箱武装船！_35012348315_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 68,
    "date": "2025-12-31",
    "sources": "389",
    "rep": "389.红色幻想乡B号机形态2025-12-31去无声 跨年聊！_35121726034_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 69,
    "date": "2026-01-30",
    "sources": "400",
    "rep": "400.红色幻想乡B号机形态2026-1-30去无声 杂谈 不得不ZZZ了_35749757032_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 70,
    "date": "2026-02-01",
    "sources": "401",
    "rep": "401.红色幻想乡B号机形态2026-2-1去无声_35777874080_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 71,
    "date": "2026-02-05",
    "sources": "404",
    "rep": "404.红色幻想乡B号机形态2026-2-5去无声 杂谈 得完结ZZZ2.5主线了_35862219131_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 72,
    "date": "2026-02-06",
    "sources": "405",
    "rep": "405.红色幻想乡B号机形态2026-2-6去无声 杂谈 得完结ZZZ2.5主线了 · P1 红色幻想乡B号机形态2026-2-6去无声 杂谈_35885679337_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 73,
@@ -520,49 +520,49 @@
    "date": "2026-02-11",
    "sources": "408",
    "rep": "408.红色幻想乡B号机形态2026-2-11去无声 拉片伊朗革命史与巴列维军工_36012756530_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 75,
    "date": "2026-02-15",
    "sources": "411",
    "rep": "411.红色幻想乡B号机形态2026-2-15去无声 杂谈与和平军团强大 · P2 红色幻想乡B号机形态2026-2-15游戏_36102213267_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 76,
    "date": "2026-02-16",
    "sources": "412",
    "rep": "412.红色幻想乡B号机形态2026-2-16去无声 大家新年快乐！有小专题！ · P1 红色幻想乡B号机形态2026-2-16去无声 大家新年快乐！有小专题！_36141140329_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 77,
    "date": "2026-02-20",
    "sources": "414",
    "rep": "414.红色幻想乡B号机形态2026-2-20去无声 大家新年快乐依然有小专题！波斯湾阴云 · P1 红色幻想乡B号机形态2026-2-20去无声 大家新年快乐依然有小专题！波斯湾阴云_36206608885_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 78,
    "date": "2026-02-20",
    "sources": "415",
    "rep": "415.红色幻想乡B号机形态2026-2-20去无声 大家新年快乐依然有小专题！波斯湾阴云 · P2 红色幻想乡B号机形态2026-2-20游戏_36206805362_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 79,
    "date": "2026-02-22",
    "sources": "416",
    "rep": "416.红色幻想乡B号机形态2026-2-22去无声 大家新年快乐依然有小专题！波斯湾战云_36237740327_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 80,
    "date": "2026-02-25",
    "sources": "417",
    "rep": "417.红色幻想乡B号机形态2026-2-25去无声 224四周年 大国动员史 自由讨论_36329030220_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 81,
@@ -597,168 +597,168 @@
    "date": "2026-03-02",
    "sources": "423",
    "rep": "423.红色幻想乡B号机形态2026-3-2去无声 第3天 让波斯湾燃烧！_36428646414_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 86,
    "date": "2026-03-03",
    "sources": "424",
    "rep": "424.红色幻想乡B号机形态2026-3-3去无声 元宵快乐！第4天 让波斯湾沸腾！_36447585136_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 87,
    "date": "2026-03-07",
    "sources": "426",
    "rep": "426.红色幻想乡B号机形态2026-3-7去无声 第7天 耐心、决心与钢铁_36549299864_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 88,
    "date": "2026-03-08",
    "sources": "427",
    "rep": "427.红色幻想乡B号机形态2026-3-8去无声 第8天 韧性、耐性与火药_36577282483_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 89,
    "date": "2026-03-09",
    "sources": "428",
    "rep": "428.红色幻想乡B号机形态2026-3-9去无声 第10天 新的开始_36600611060_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 90,
    "date": "2026-03-11",
    "sources": "429",
    "rep": "429.红色幻想乡B号机形态2026-3-11去无声 第12天 萨德走了_36639018804_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 91,
    "date": "2026-03-13",
    "sources": "430",
    "rep": "430.红色幻想乡B号机形态2026-3-13去无声 第14天 疲劳与忍耐 美军的软肋_36690527975_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 92,
    "date": "2026-03-15",
    "sources": "431",
    "rep": "431.红色幻想乡B号机形态2026-3-15去无声 第16天 坚韧与耐心 冲突外溢_36740465315_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 93,
    "date": "2026-03-20",
    "sources": "434",
    "rep": "434.红色幻想乡2026-3-20去无声 第21天 F-35倾覆 陆战队加码_36870555877_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 94,
    "date": "2026-03-25",
    "sources": "438",
    "rep": "438.红色幻想乡2026-3-25去无声 第26天 食叶派正义观 日自……_36997694226_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 95,
    "date": "2026-03-27",
    "sources": "439",
    "rep": "439.红色幻想乡2026-3-27去无声 第28天RUSI_美军持久战怎么这么菜呀_37055693993_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 96,
    "date": "2026-03-31",
    "sources": "441",
    "rep": "441.红色幻想乡2026-3-31去无声 第32天 观众点播专题：未来阵地战_37147052167_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 97,
    "date": "2026-04-01",
    "sources": "442",
    "rep": "442.红色幻想乡2026-4-1去无声 第33天 闲聊_37167958877_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 98,
    "date": "2026-04-02",
    "sources": "443",
    "rep": "443.红色幻想乡2026-4-2去无声 第34天 闲聊_37196139831_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 99,
    "date": "2026-04-03",
    "sources": "444",
    "rep": "444.红色幻想乡2026-4-3去无声 第35天 美军飞行员大逃杀_37227726822_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 100,
    "date": "2026-04-05",
    "sources": "445",
    "rep": "445.红色幻想乡2026-4-5去无声 37天 美军飞行员大逃杀终局？新的开始！_37291233253_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 101,
    "date": "2026-04-07",
    "sources": "446",
    "rep": "446.红色幻想乡2026-4-7去无声 39天 对话沙姆雄狮 如何评价美伊战争_37326620668_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 102,
    "date": "2026-04-08",
    "sources": "447",
    "rep": "447.红色幻想乡B号机形态2026-4-8去无声 40天 这是停火协议？这是战败！_37338875556_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 103,
    "date": "2026-04-08",
    "sources": "448",
    "rep": "448.红色幻想乡2026-4-8晚间场_37355456084_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 104,
    "date": "2026-04-09",
    "sources": "449",
    "rep": "449.红色幻想乡2026-4-9去无声 41天 TACO之TACO的停火谈判_37388288289_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 105,
    "date": "2026-04-11",
    "sources": "451",
    "rep": "451.红色幻想乡B号机形态2026-4-11去无声_37435606783_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 106,
    "date": "2026-04-14",
    "sources": "452",
    "rep": "452.红色幻想乡2026-4-14去无声 停火之停火 封锁之封锁 雪松 · P1 红色幻想乡2026-4-14去无声 停火之停火 封锁之封锁 雪松_37520213579_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 107,
    "date": "2026-04-16",
    "sources": "454",
    "rep": "454.红色幻想乡2026-4-16去无声 黎巴嫩也能停火？_37574083714_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 108,
    "date": "2026-04-17",
    "sources": "455",
    "rep": "455.红色幻想乡B号机形态2026-4-17去无声 黎巴嫩也能停火？_37606001129_zh.srt",
-   "status": "pending"
+   "status": "done"
   },
   {
    "id": 109,
